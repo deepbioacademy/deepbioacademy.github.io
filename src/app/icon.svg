@@ -1,17 +1,9 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
-  <defs>
-    <linearGradient id="dba-fav-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#0D9488"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Gradient Tile -->
-  <rect width="32" height="32" rx="8" fill="url(#dba-fav-grad)"/>
-  
-  <!-- Crisp White Graduation Cap -->
-  <path d="M16 6.5L4.5 12.5L16 18.5L27.5 12.5L16 6.5Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.5 14.5V20.5C8.5 23 11.8 25 16 25C20.2 25 23.5 23 23.5 20.5V14.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M27.5 12.5V20.5" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="7" fill="#226091"/>
+  <g transform="translate(4 4)" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round">
+    <path d="M4 4C4 4 7 6 12 12S20 20 20 20"/>
+    <path d="M20 4C20 4 17 6 12 12S4 20 4 20"/>
+    <path d="M6.5 6.5H4"/><path d="M17.5 6.5H20"/><path d="M6.5 17.5H4"/><path d="M17.5 17.5H20"/>
+    <path d="M9 9H7.5"/><path d="M16.5 9H15"/><path d="M9 15H7.5"/><path d="M16.5 15H15"/>
+  </g>
 </svg>

@@ -198,8 +198,8 @@ export function ColabShowcase() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
-            <FileCode className="w-3.5 h-3.5 text-teal-600" />
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-700">
+            <FileCode className="w-3.5 h-3.5 text-brand-600" />
             <span>Reproducible Cloud Research Notebooks</span>
           </div>
 
@@ -217,10 +217,10 @@ export function ColabShowcase() {
               href={sampleColabUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs sm:text-sm font-bold transition-all shadow-xs"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-800 border border-brand-200 text-xs sm:text-sm font-bold transition-all shadow-xs"
             >
               <span>View Verified Sample Google Colab Notebook</span>
-              <ExternalLink className="w-4 h-4 text-teal-700" />
+              <ExternalLink className="w-4 h-4 text-brand-700" />
             </a>
           </div>
         </div>
@@ -236,7 +236,7 @@ export function ColabShowcase() {
                 onClick={() => setActiveTab(sample.id)}
                 className={`px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all cursor-pointer border flex items-center gap-2 ${
                   isActive
-                    ? "bg-teal-600 border-teal-600 text-white shadow-md shadow-teal-600/20 ring-2 ring-teal-600/20"
+                    ? "bg-brand-600 border-brand-600 text-white shadow-md ring-2 ring-brand-600/20"
                     : "bg-slate-50 border-slate-200/90 text-slate-700 hover:bg-white hover:border-slate-300"
                 }`}
               >
@@ -248,7 +248,7 @@ export function ColabShowcase() {
         </div>
 
         {/* Mock Google Colab Window */}
-        <div className="rounded-2xl sm:rounded-3xl border border-slate-200/90 bg-slate-900 shadow-2xl overflow-hidden text-slate-100">
+        <div className="rounded-2xl sm:rounded-2xl border border-slate-200/90 bg-slate-900 shadow-2xl overflow-hidden text-slate-100">
           {/* Top Colab Title & Status Bar */}
           <div className="bg-slate-950 border-b border-slate-800/80 px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3">
@@ -273,10 +273,10 @@ export function ColabShowcase() {
 
             <div className="flex items-center gap-3 text-xs">
               <div className="hidden sm:flex items-center gap-2 text-slate-400 font-mono text-[11px] bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">
-                <Cpu className="w-3.5 h-3.5 text-teal-400" />
+                <Cpu className="w-3.5 h-3.5 text-brand-400" />
                 <span>RAM: 2.1 / 12.7 GB</span>
                 <span className="text-slate-600">|</span>
-                <Database className="w-3.5 h-3.5 text-cyan-400" />
+                <Database className="w-3.5 h-3.5 text-brand-400" />
                 <span>Disk: 28.4 / 78.2 GB</span>
               </div>
 
@@ -284,7 +284,7 @@ export function ColabShowcase() {
                 href={activeSample.colabUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs transition-colors shadow-xs"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-bold text-xs transition-colors shadow-xs"
               >
                 <Play className="w-3 h-3 fill-current" />
                 <span>Open in Colab</span>
@@ -300,7 +300,7 @@ export function ColabShowcase() {
               <span className="hover:text-slate-200 cursor-pointer">Edit</span>
               <span className="hover:text-slate-200 cursor-pointer">View</span>
               <span className="hover:text-slate-200 cursor-pointer">Insert</span>
-              <span className="hover:text-slate-200 cursor-pointer text-teal-400 font-semibold">
+              <span className="hover:text-slate-200 cursor-pointer text-brand-400 font-semibold">
                 Runtime (GPU Connected)
               </span>
               <span className="hover:text-slate-200 cursor-pointer">Tools</span>
@@ -315,7 +315,7 @@ export function ColabShowcase() {
           <div className="p-4 sm:p-6 lg:p-8 space-y-6">
             {/* Description Box */}
             <div className="p-4 rounded-xl bg-slate-800/60 border border-slate-700/60 flex items-start gap-3">
-              <Sparkles className="w-5 h-5 text-teal-400 flex-shrink-0 mt-0.5" />
+              <Sparkles className="w-5 h-5 text-brand-400 flex-shrink-0 mt-0.5" />
               <div>
                 <h4 className="text-sm font-bold text-slate-100">
                   {activeSample.title}
@@ -330,8 +330,8 @@ export function ColabShowcase() {
             <div className="rounded-xl bg-slate-950 border border-slate-800 overflow-hidden shadow-inner font-mono text-xs sm:text-sm">
               <div className="bg-slate-900/90 px-4 py-2 border-b border-slate-800 flex items-center justify-between text-xs text-slate-400">
                 <div className="flex items-center gap-2">
-                  <Terminal className="w-3.5 h-3.5 text-teal-400" />
-                  <span className="text-teal-300 font-bold">[ In 1 ]:</span>
+                  <Terminal className="w-3.5 h-3.5 text-brand-400" />
+                  <span className="text-brand-300 font-bold">[ In 1 ]:</span>
                   <span className="text-slate-400 text-[11px]">Executable Python Cell</span>
                 </div>
                 <span className="text-[11px] text-emerald-400 font-semibold flex items-center gap-1">
@@ -339,7 +339,7 @@ export function ColabShowcase() {
                 </span>
               </div>
 
-              <pre className="p-4 sm:p-5 overflow-x-auto text-teal-300 leading-relaxed font-mono">
+              <pre className="p-4 sm:p-5 overflow-x-auto text-brand-300 leading-relaxed font-mono">
                 <code>{activeSample.cellCode}</code>
               </pre>
             </div>
@@ -378,7 +378,7 @@ export function ColabShowcase() {
         {/* Feature Highlights Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
-            <div className="w-9 h-9 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold">
+            <div className="w-9 h-9 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-bold">
               <Cpu className="w-5 h-5" />
             </div>
             <h4 className="font-bold text-slate-900 text-sm">Free Cloud GPUs</h4>
@@ -388,7 +388,7 @@ export function ColabShowcase() {
           </div>
 
           <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-2">
-            <div className="w-9 h-9 rounded-xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-bold">
+            <div className="w-9 h-9 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-bold">
               <CheckCircle2 className="w-5 h-5" />
             </div>
             <h4 className="font-bold text-slate-900 text-sm">100% Reproducible</h4>

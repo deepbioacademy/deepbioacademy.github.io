@@ -31,8 +31,8 @@ export function Modules() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider mb-3">
-            <BookOpen className="w-3.5 h-3.5 text-teal-600" />
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-700 mb-3">
+            <BookOpen className="w-3.5 h-3.5 text-brand-600" />
             <span>Curriculum Organization &amp; Learning Modules</span>
           </div>
 
@@ -54,12 +54,12 @@ export function Modules() {
               <div
                 key={mod.number}
                 id={`module-${mod.id}`}
-                className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 p-6 flex flex-col justify-between group"
+                className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-brand-300 transition-all duration-300 p-6 flex flex-col justify-between group"
               >
                 <div>
                   {/* Top Bar: Icon + Module Number Badge */}
                   <div className="flex items-center justify-between">
-                    <div className="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center group-hover:scale-105 group-hover:bg-teal-600 group-hover:text-white transition-all duration-300">
+                    <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
 
@@ -73,7 +73,7 @@ export function Modules() {
                   {/* Title & Short Summary */}
                   <div className="mt-4 mb-4">
                     <div className="flex items-center gap-2 mb-1.5">
-                      <span className="text-[11px] font-bold text-teal-700 uppercase tracking-wide">
+                      <span className="text-[11px] font-bold text-brand-700 uppercase tracking-wide">
                         {mod.tag}
                       </span>
                       <span className="text-slate-300">•</span>
@@ -82,7 +82,7 @@ export function Modules() {
                       </span>
                     </div>
 
-                    <h3 className="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors tracking-tight leading-snug">
+                    <h3 className="text-lg font-bold text-slate-900 group-hover:text-brand-700 transition-colors tracking-tight leading-snug">
                       {mod.title}
                     </h3>
 
@@ -97,7 +97,7 @@ export function Modules() {
                   {mod.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-2 py-0.5 rounded-md bg-slate-50 text-slate-600 text-[11px] font-medium border border-slate-200/60 group-hover:bg-teal-50/50 group-hover:text-teal-800 group-hover:border-teal-100 transition-colors"
+                      className="px-2 py-0.5 rounded-md bg-slate-50 text-slate-600 text-[11px] font-medium border border-slate-200/60 group-hover:bg-brand-50/50 group-hover:text-brand-800 group-hover:border-brand-100 transition-colors"
                     >
                       {tag}
                     </span>

@@ -5,9 +5,9 @@ export default function TakeHomeToolkit() {
     {
       id: "bulk-rnaseq",
       icon: Dna,
-      accent: "text-blue-600",
-      accentBg: "bg-blue-50 border-blue-200",
-      topBorder: "border-t-blue-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Bulk_RNAseq/",
       desc: "End-to-end RNA-seq from raw reads to count tables, DESeq2 differential expression, and GSEA functional pathway analysis.",
       tree: [
@@ -21,9 +21,9 @@ export default function TakeHomeToolkit() {
     {
       id: "bulk-rnaseq-meta",
       icon: BarChart2,
-      accent: "text-teal-600",
-      accentBg: "bg-teal-50 border-teal-200",
-      topBorder: "border-t-teal-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Bulk_Meta/",
       desc: "Multi-cohort transcriptomics meta-analysis combining independent GEO datasets with ComBat batch removal and REM modeling.",
       tree: [
@@ -37,9 +37,9 @@ export default function TakeHomeToolkit() {
     {
       id: "single-cell",
       icon: Terminal,
-      accent: "text-indigo-600",
-      accentBg: "bg-indigo-50 border-indigo-200",
-      topBorder: "border-t-indigo-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Single_Cell/",
       desc: "Single-cell Python workflows: Scanpy QC, DoubletDetection, Harmony integration, UMAP clustering, and cell type annotation.",
       tree: [
@@ -69,9 +69,9 @@ export default function TakeHomeToolkit() {
     {
       id: "bio-ai-ml",
       icon: Cpu,
-      accent: "text-purple-600",
-      accentBg: "bg-purple-50 border-purple-200",
-      topBorder: "border-t-purple-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Bio_AI_ML/",
       desc: "Omics Machine Learning & Deep Learning: feature selection, predictive classifiers, SHAP values, and agentic AI scripts.",
       tree: [
@@ -90,12 +90,12 @@ export default function TakeHomeToolkit() {
         
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-xs font-mono font-bold uppercase tracking-widest">
-            <FolderGit2 className="w-3.5 h-3.5 text-blue-600" /> TAKE-HOME TOOLKIT
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
+            <FolderGit2 className="w-3.5 h-3.5 text-brand-600" /> TAKE-HOME TOOLKIT
           </div>
           
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight">
-            Ready-to-Use <span className="text-blue-600">Research Pipelines</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight">
+            Ready-to-Use <span className="text-brand-600">Research Pipelines</span>
           </h2>
           
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl mx-auto">
@@ -110,7 +110,7 @@ export default function TakeHomeToolkit() {
             return (
               <div 
                 key={tk.id}
-                className={`bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm ${tk.topBorder} border-t-4 flex flex-col justify-between h-full space-y-5 hover:shadow-xl hover:-translate-y-1.5 hover:border-slate-300 transition-all duration-300 group`}
+                className={`bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between h-full space-y-5 hover:shadow-md hover:border-slate-300 transition-all duration-300 group`}
               >
                 <div className="space-y-3">
                   {/* Icon */}
@@ -120,7 +120,7 @@ export default function TakeHomeToolkit() {
 
                   {/* Title & Desc */}
                   <div>
-                    <h3 className="text-sm font-mono font-bold text-slate-950 tracking-tight group-hover:text-blue-600 transition-colors leading-snug">
+                    <h3 className="text-sm font-mono font-bold text-slate-950 tracking-tight group-hover:text-brand-600 transition-colors leading-snug">
                       {tk.title}
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed mt-2 line-clamp-3">

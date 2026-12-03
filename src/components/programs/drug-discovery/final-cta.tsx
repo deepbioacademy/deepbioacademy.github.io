@@ -5,9 +5,9 @@ export function FinalCta() {
   return (
     <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-br from-slate-950 via-teal-950/80 to-slate-950 rounded-2xl sm:rounded-3xl p-6 sm:p-12 text-white shadow-xl relative overflow-hidden">
+        <div className="bg-gradient-to-br from-slate-950 via-brand-950/80 to-slate-950 rounded-2xl sm:rounded-2xl p-6 sm:p-12 text-white shadow-xl relative overflow-hidden">
           <div className="relative z-10 max-w-3xl space-y-5">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs font-bold">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs font-bold">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Ready to Step into In Silico Therapeutics?</span>
             </div>
@@ -25,7 +25,7 @@ export function FinalCta() {
                 href={preRegisterUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white font-semibold text-xs sm:text-sm shadow-md shadow-teal-600/25 transition-all cursor-pointer flex items-center justify-center gap-2 group"
+                className="px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-semibold text-xs sm:text-sm shadow-md transition-all cursor-pointer flex items-center justify-center gap-2 group"
               >
                 <span>Pre-Register Free for Live Cohort</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -35,7 +35,7 @@ export function FinalCta() {
                 href={`mailto:${contactEmail}`}
                 className="px-5 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs sm:text-sm border border-slate-700 transition-all flex items-center justify-center gap-2"
               >
-                <Mail className="w-4 h-4 text-teal-400" />
+                <Mail className="w-4 h-4 text-brand-400" />
                 <span>Contact Mentorship Team</span>
               </a>
             </div>

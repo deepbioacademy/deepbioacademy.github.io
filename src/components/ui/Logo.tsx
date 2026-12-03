@@ -1,48 +1,38 @@
-import React from 'react';
-import { GraduationCap } from 'lucide-react';
+import React from 'react'
 
 interface LogoProps {
-  className?: string;
-  isLight?: boolean;
-  size?: number;
-  iconOnly?: boolean;
+  className?: string
+  isLight?: boolean
 }
 
-export const Logo: React.FC<LogoProps> = ({ 
-  className = "", 
-  isLight = false,
-  size = 32,
-  iconOnly = false
-}) => {
-  const primaryTextColor = isLight ? "text-white" : "text-slate-900";
-  const iconBoxStyle = isLight
-    ? "bg-slate-800 text-cyan-400 border-slate-700 shadow-sm"
-    : "bg-gradient-to-tr from-blue-600 via-indigo-600 to-teal-500 text-white shadow-md shadow-indigo-500/20";
+export const Logo: React.FC<LogoProps> = ({ className = '', isLight = false }) => (
+  <div className={`flex items-center gap-2.5 ${className}`} aria-label="DeepBio Logo">
+    <svg
+      width="30"
+      height="30"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={isLight ? 'text-white' : 'text-brand'}
+    >
+      <path d="M4 4C4 4 7 6 12 12S20 20 20 20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M20 4C20 4 17 6 12 12S4 20 4 20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M6.5 6.5H4" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M17.5 6.5H20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M6.5 17.5H4" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M17.5 17.5H20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M9 9H7.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M16.5 9H15" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M9 15H7.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M16.5 15H15" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+    </svg>
+    <span
+      className={`text-xl font-bold tracking-tight ${isLight ? 'text-white' : 'text-ink'}`}
+      style={{ fontFamily: 'var(--font-sans), system-ui, sans-serif' }}
+    >
+      DeepBio
+    </span>
+  </div>
+)
 
-  return (
-    <div className={`inline-flex items-center gap-3 cursor-pointer select-none pointer-events-auto ${className}`} aria-label="DeepBio Academy">
-      {/* Signature Academic Emblem */}
-      <div className={`flex-shrink-0 flex items-center justify-center p-2 rounded-xl transition-transform duration-200 group-hover:scale-105 ${iconBoxStyle}`}>
-        <GraduationCap style={{ width: size ? size * 0.72 : 22, height: size ? size * 0.72 : 22 }} strokeWidth={2.3} />
-      </div>
-
-      {/* Signature DeepBio Typography - Fully Clickable */}
-      {!iconOnly && (
-        <div className="flex items-center gap-1.5 leading-none cursor-pointer">
-          <span className={`text-xl sm:text-[22px] font-extrabold tracking-tight ${primaryTextColor}`}>
-            DeepBio
-          </span>
-          <span className={`text-xl sm:text-[22px] font-extrabold tracking-tight ${
-            isLight 
-              ? "text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-teal-300"
-              : "text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600"
-          }`}>
-            Academy
-          </span>
-        </div>
-      )}
-    </div>
-  );
-};
-
-export default Logo;
+export default Logo

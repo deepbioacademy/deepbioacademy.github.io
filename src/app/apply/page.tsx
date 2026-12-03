@@ -40,7 +40,7 @@ function ApplyContent() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-brand-100 text-brand-800 text-xs font-bold uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" /> Admissions & Registration Portal
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -66,7 +66,7 @@ function ApplyContent() {
                   onClick={() => setSelectedProgramId(prog.id)}
                   className={`p-4 rounded-2xl text-left border transition-all cursor-pointer flex flex-col justify-between ${
                     isSelected
-                      ? "bg-white border-blue-600 shadow-md ring-2 ring-blue-500/20"
+                      ? "bg-white border-brand-600 shadow-md ring-2 ring-brand-500/20"
                       : "bg-white/80 hover:bg-white border-slate-200"
                   }`}
                 >
@@ -75,7 +75,7 @@ function ApplyContent() {
                       <span className={`text-[10px] font-bold px-2 py-0.5 rounded-md ${prog.accentColor.bg} ${prog.accentColor.text}`}>
                         {prog.duration}
                       </span>
-                      {isSelected && <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0" />}
+                      {isSelected && <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0" />}
                     </div>
                     <h3 className="font-bold text-sm text-slate-900 leading-snug">
                       {prog.shortTitle}
@@ -94,7 +94,7 @@ function ApplyContent() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Left Column: Track Summary */}
-          <div className="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+          <div className="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
             <div>
               <div className="flex items-center gap-2 mb-2">
                 <span className={`text-xs font-bold px-3 py-1 rounded-full ${selectedProg.accentColor.bg} ${selectedProg.accentColor.text}`}>
@@ -114,28 +114,28 @@ function ApplyContent() {
 
             <div className="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100 text-xs">
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-2.5">
-                <Clock className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                <Clock className="w-4 h-4 text-brand-600 flex-shrink-0" />
                 <div>
                   <div className="text-[10px] text-slate-400 uppercase font-semibold">Duration</div>
                   <div className="font-bold text-slate-900">{selectedProg.duration}</div>
                 </div>
               </div>
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-2.5">
-                <Calendar className="w-4 h-4 text-indigo-600 flex-shrink-0" />
+                <Calendar className="w-4 h-4 text-brand-600 flex-shrink-0" />
                 <div>
                   <div className="text-[10px] text-slate-400 uppercase font-semibold">Format</div>
                   <div className="font-bold text-slate-900">{selectedProg.format}</div>
                 </div>
               </div>
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-2.5">
-                <GraduationCap className="w-4 h-4 text-teal-600 flex-shrink-0" />
+                <GraduationCap className="w-4 h-4 text-brand-600 flex-shrink-0" />
                 <div>
                   <div className="text-[10px] text-slate-400 uppercase font-semibold">Level</div>
                   <div className="font-bold text-slate-900">{selectedProg.level}</div>
                 </div>
               </div>
               <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-2.5">
-                <Globe2 className="w-4 h-4 text-purple-600 flex-shrink-0" />
+                <Globe2 className="w-4 h-4 text-brand-600 flex-shrink-0" />
                 <div>
                   <div className="text-[10px] text-slate-400 uppercase font-semibold">Language</div>
                   <div className="font-bold text-slate-900">{selectedProg.language}</div>
@@ -157,9 +157,9 @@ function ApplyContent() {
           </div>
 
           {/* Right Column: Direct Official Google Form Action Card */}
-          <div className="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <div className="flex items-center gap-2 text-blue-700">
+              <div className="flex items-center gap-2 text-brand-700">
                 <FileCheck className="w-5 h-5" />
                 <span className="text-xs font-bold uppercase tracking-wider">Official Registration Form</span>
               </div>
@@ -170,9 +170,9 @@ function ApplyContent() {
                 Admissions for this cohort are handled directly via Google Forms. Please complete the official application form with your background and research interests.
               </p>
 
-              <div className="p-4 rounded-2xl bg-blue-50/60 border border-blue-100 space-y-2 text-xs text-slate-700">
-                <div className="font-bold text-blue-900 flex items-center gap-1.5">
-                  <ShieldCheck className="w-4 h-4 text-blue-600" />
+              <div className="p-4 rounded-2xl bg-brand-50/60 border border-brand-100 space-y-2 text-xs text-slate-700">
+                <div className="font-bold text-brand-900 flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4 text-brand-600" />
                   <span>Admissions Process Overview</span>
                 </div>
                 <ul className="list-disc pl-5 space-y-1 text-slate-600">
@@ -189,7 +189,7 @@ function ApplyContent() {
                   href={selectedProg.applyUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-4 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 hover:from-blue-700 hover:via-indigo-700 hover:to-teal-700 text-white font-bold text-sm shadow-md shadow-blue-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Open Official Google Registration Form</span>
                   <ExternalLink className="w-4 h-4" />
@@ -197,7 +197,7 @@ function ApplyContent() {
               ) : (
                 <Link
                   href={selectedProg.applyUrl}
-                  className="w-full py-4 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 hover:from-blue-700 hover:via-indigo-700 hover:to-teal-700 text-white font-bold text-sm shadow-md shadow-blue-500/25 transition-all flex items-center justify-center gap-2"
+                  className="w-full py-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2"
                 >
                   <span>Proceed to {selectedProg.shortTitle}</span>
                   <ArrowRight className="w-4 h-4" />

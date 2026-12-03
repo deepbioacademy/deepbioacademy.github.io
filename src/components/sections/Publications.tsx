@@ -48,7 +48,7 @@ export default function Publications() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <Award className="w-3.5 h-3.5" /> Peer-Reviewed Research
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
@@ -67,7 +67,7 @@ export default function Publications() {
               href={pub.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-slate-50/70 border border-slate-200/90 rounded-2xl p-6 hover:bg-white hover:shadow-xl hover:border-blue-400 hover:-translate-y-1 transition-all flex flex-col justify-between group"
+              className="bg-slate-50/70 border border-slate-200/90 rounded-2xl p-6 hover:bg-white hover:shadow-md hover:border-brand-400 transition-all flex flex-col justify-between group"
             >
               <div>
                 {/* Paper Preview Graphic */}
@@ -103,7 +103,7 @@ export default function Publications() {
 
                 {/* Journal & Year */}
                 <div className="flex items-center justify-between gap-2 mb-2.5">
-                  <span className="text-xs font-bold text-blue-700 bg-blue-50 border border-blue-100 px-2.5 py-0.5 rounded-md">
+                  <span className="text-xs font-bold text-brand-700 bg-brand-50 border border-brand-100 px-2.5 py-0.5 rounded-md">
                     {pub.journal}
                   </span>
                   <span className="text-xs font-semibold text-slate-500">
@@ -112,13 +112,13 @@ export default function Publications() {
                 </div>
 
                 {/* Title */}
-                <h3 className="font-bold text-slate-900 text-sm sm:text-base leading-snug group-hover:text-blue-700 transition-colors mb-3">
+                <h3 className="font-bold text-slate-900 text-sm sm:text-base leading-snug group-hover:text-brand-700 transition-colors mb-3">
                   {pub.title}
                 </h3>
               </div>
 
               {/* Action link */}
-              <div className="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-bold text-blue-600 group-hover:text-blue-700">
+              <div className="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs font-bold text-brand-600 group-hover:text-brand-700">
                 <span>Read Full Article</span>
                 <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
               </div>
@@ -134,7 +134,7 @@ export default function Publications() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-800 font-bold text-xs shadow-2xs hover:shadow transition-all"
           >
-            <BookOpen className="w-4 h-4 text-blue-600" />
+            <BookOpen className="w-4 h-4 text-brand-600" />
             <span>View Complete Publications Archive on Lead Mentor Website</span>
             <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
           </a>

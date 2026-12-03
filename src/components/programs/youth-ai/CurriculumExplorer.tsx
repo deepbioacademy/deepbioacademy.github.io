@@ -98,7 +98,7 @@ export const CurriculumExplorer: React.FC<CurriculumExplorerProps> = ({
                   onClick={() => setActiveModuleId(mod.id)}
                   className={`flex-1 sm:flex-initial min-w-[100px] sm:min-w-[135px] px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl font-bold text-xs sm:text-sm transition-all cursor-pointer border text-center flex items-center justify-center gap-1.5 touch-manipulation active:scale-95 ${
                     isActive
-                      ? 'bg-indigo-600 border-indigo-600 text-white shadow-sm shadow-indigo-500/20 ring-2 ring-indigo-600/20'
+                      ? 'bg-indigo-600 border-indigo-600 text-white shadow-sm ring-2 ring-indigo-600/20'
                       : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50'
                   }`}
                 >
@@ -111,7 +111,7 @@ export const CurriculumExplorer: React.FC<CurriculumExplorerProps> = ({
         </div>
 
         {/* Module Content Display Area */}
-        <div className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-xs p-5 sm:p-8 lg:p-10 transition-all">
+        <div className="bg-white rounded-2xl sm:rounded-2xl border border-slate-200/90 shadow-xs p-5 sm:p-8 lg:p-10 transition-all">
           
           {/* Module Header Banner */}
           <div className="border-b border-slate-100 pb-5 sm:pb-7 mb-5 sm:mb-7">

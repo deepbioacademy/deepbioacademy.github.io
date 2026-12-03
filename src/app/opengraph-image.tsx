@@ -7,6 +7,26 @@ export const size = {
 };
 export const contentType = "image/png";
 
+// DeepBio brand tokens
+const BRAND = "#226091";
+const BRAND_TINT = "#e3edf6";
+const INK = "#14212d";
+const INK_MUTED = "#4b5b69";
+const HAIRLINE = "#d6dee5";
+
+const MARK_PATHS = [
+  "M4 4C4 4 7 6 12 12S20 20 20 20",
+  "M20 4C20 4 17 6 12 12S4 20 4 20",
+  "M6.5 6.5H4",
+  "M17.5 6.5H20",
+  "M6.5 17.5H4",
+  "M17.5 17.5H20",
+  "M9 9H7.5",
+  "M16.5 9H15",
+  "M9 15H7.5",
+  "M16.5 15H15",
+];
+
 export default async function Image() {
   return new ImageResponse(
     (
@@ -16,118 +36,88 @@ export default async function Image() {
           width: "100%",
           display: "flex",
           flexDirection: "column",
-          alignItems: "flex-start",
-          justifyContent: "space-between",
-          backgroundColor: "#090d16",
-          backgroundImage:
-            "radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.3) 0%, transparent 40%), radial-gradient(circle at 80% 80%, rgba(13, 148, 136, 0.25) 0%, transparent 40%)",
-          padding: "60px 70px",
+          backgroundColor: "#ffffff",
+          padding: "64px 72px",
           fontFamily: "sans-serif",
         }}
       >
-        {/* Top bar: Brand badge & domain */}
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              width: "52px",
-              height: "52px",
-              borderRadius: "14px",
-              background: "linear-gradient(135deg, #2563eb, #0d9488)",
-              color: "#ffffff",
-              fontSize: "26px",
-              fontWeight: "bold",
-            }}
-          >
-            🧬
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
+        {/* Logo */}
+        <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+            {MARK_PATHS.map((d) => (
+              <path key={d} d={d} stroke={BRAND} strokeWidth="2.2" strokeLinecap="round" />
+            ))}
+          </svg>
+          <span style={{ fontSize: "34px", fontWeight: 700, color: INK, letterSpacing: "-0.5px" }}>
+            DeepBio
+          </span>
+        </div>
+
+        {/* Title block */}
+        <div style={{ display: "flex", marginTop: "56px", gap: "28px" }}>
+          <div style={{ width: "6px", borderRadius: "3px", backgroundColor: BRAND }} />
+          <div style={{ display: "flex", flexDirection: "column", maxWidth: "980px" }}>
             <span
               style={{
-                fontSize: "30px",
-                fontWeight: "800",
-                color: "#ffffff",
-                letterSpacing: "-0.5px",
+                fontSize: "18px",
+                fontWeight: 600,
+                color: BRAND,
+                letterSpacing: "2.4px",
+                textTransform: "uppercase",
               }}
             >
               DeepBio Academy
             </span>
             <span
               style={{
-                fontSize: "15px",
-                fontWeight: "600",
-                color: "#38bdf8",
-                letterSpacing: "1px",
-                textTransform: "uppercase",
+                fontSize: "56px",
+                fontWeight: 700,
+                color: INK,
+                lineHeight: 1.12,
+                letterSpacing: "-1px",
+                marginTop: "12px",
               }}
             >
-              deepbioacademy.com
+              Accelerating life science with bioinformatics and AI
+            </span>
+            <span style={{ fontSize: "22px", color: INK_MUTED, lineHeight: 1.45, marginTop: "18px" }}>
+              Training in single-cell and bulk RNA-seq, AI drug discovery (CADD), GROMACS molecular
+              dynamics and multi-omics research.
             </span>
           </div>
         </div>
 
-        {/* Main headline and description */}
-        <div style={{ display: "flex", flexDirection: "column", gap: "16px", maxWidth: "1000px" }}>
-          <h1
-            style={{
-              fontSize: "52px",
-              fontWeight: "900",
-              color: "#ffffff",
-              lineHeight: 1.15,
-              letterSpacing: "-1px",
-              margin: 0,
-            }}
-          >
-            Accelerating Life Science with{" "}
-            <span
-              style={{
-                backgroundImage: "linear-gradient(90deg, #38bdf8, #2dd4bf)",
-                backgroundClip: "text",
-                color: "transparent",
-              }}
-            >
-              Bioinformatics & AI
-            </span>
-          </h1>
-          <p
-            style={{
-              fontSize: "22px",
-              color: "#94a3b8",
-              lineHeight: 1.45,
-              margin: 0,
-              maxWidth: "880px",
-            }}
-          >
-            Comprehensive training in Single-Cell & Bulk RNA-seq, AI Drug Discovery (CADD),
-            GROMACS Molecular Dynamics, and Multi-Omics Research.
-          </p>
-        </div>
-
-        {/* Bottom tags */}
-        <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-          {[
-            "Single-Cell RNA-seq",
-            "AI Drug Discovery",
-            "Nextflow Workflows",
-            "Publications Mentorship",
-          ].map((tag, idx) => (
-            <div
-              key={idx}
-              style={{
-                padding: "8px 18px",
-                borderRadius: "9999px",
-                backgroundColor: "rgba(255, 255, 255, 0.08)",
-                border: "1px solid rgba(255, 255, 255, 0.12)",
-                color: "#e2e8f0",
-                fontSize: "15px",
-                fontWeight: "600",
-              }}
-            >
-              {tag}
-            </div>
-          ))}
+        {/* Tags + footer band */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            marginTop: "auto",
+            paddingTop: "24px",
+            borderTop: `1px solid ${HAIRLINE}`,
+          }}
+        >
+          <div style={{ display: "flex", gap: "10px" }}>
+            {["Single-cell RNA-seq", "AI drug discovery", "Nextflow workflows", "Publication mentorship"].map(
+              (tag) => (
+                <div
+                  key={tag}
+                  style={{
+                    padding: "8px 16px",
+                    borderRadius: "9999px",
+                    backgroundColor: BRAND_TINT,
+                    color: BRAND,
+                    fontSize: "15px",
+                    fontWeight: 600,
+                  }}
+                >
+                  {tag}
+                </div>
+              )
+            )}
+          </div>
+          <span style={{ fontSize: "18px", fontWeight: 600, color: BRAND }}>deepbioacademy.com</span>
         </div>
       </div>
     ),
@@ -136,4 +126,3 @@ export default async function Image() {
     }
   );
 }
-

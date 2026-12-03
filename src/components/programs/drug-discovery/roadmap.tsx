@@ -22,7 +22,7 @@ export function Roadmap() {
           {/* Desktop horizontal roadmap */}
           <div className="hidden lg:block">
             <div className="relative">
-              <div className="absolute left-0 right-0 top-6 h-0.5 bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500" />
+              <div className="absolute left-0 right-0 top-6 h-0.5 bg-gradient-to-r from-brand-600 via-brand-600 to-brand-500" />
               <div className="relative grid grid-cols-9 gap-2">
                 {roadmapStages.map((stage, i) => (
                   <button
@@ -34,8 +34,8 @@ export function Roadmap() {
                     <span
                       className={`relative z-10 flex h-12 w-12 items-center justify-center rounded-full border-2 text-sm font-bold transition-all duration-200 ${
                         active === i
-                          ? "scale-110 border-blue-600 bg-blue-600 text-white shadow-lg shadow-blue-600/30"
-                          : "border-slate-300 bg-white text-slate-600 group-hover:border-blue-500 group-hover:text-blue-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
+                          ? "scale-110 border-brand-600 bg-brand-600 text-white shadow-lg"
+                          : "border-slate-300 bg-white text-slate-600 group-hover:border-brand-500 group-hover:text-brand-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
                       }`}
                     >
                       {i + 1}
@@ -56,7 +56,7 @@ export function Roadmap() {
 
             <div key={active} className="anim-fade-up-fast mt-10">
               <div className="mx-auto max-w-2xl rounded-2xl border border-slate-200 bg-slate-50/70 px-8 py-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900/60">
-                <span className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-sky-400">
+                <span className="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400">
                   Stage {active + 1} of {roadmapStages.length}
                 </span>
                 <h3 className="mt-2 text-xl font-bold text-slate-900 dark:text-white">
@@ -84,7 +84,7 @@ export function Roadmap() {
                   <div
                     className={`rounded-2xl border px-5 py-4 transition-colors ${
                       isActive
-                        ? "border-blue-500 bg-blue-50/60 dark:border-blue-500/40 dark:bg-blue-950/20"
+                        ? "border-brand-500 bg-brand-50/60 dark:border-brand-500/40 dark:bg-brand-950/20"
                         : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/50"
                     }`}
                   >
@@ -92,7 +92,7 @@ export function Roadmap() {
                       <span
                         className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold ${
                           isActive
-                            ? "bg-blue-600 text-white"
+                            ? "bg-brand-600 text-white"
                             : "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
                         }`}
                       >

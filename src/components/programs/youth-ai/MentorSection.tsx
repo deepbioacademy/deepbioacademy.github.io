@@ -175,7 +175,7 @@ export const MentorSection: React.FC<MentorSectionProps> = ({
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-600">
             <Users className="w-3.5 h-3.5 text-indigo-600" />
             <span>Community & Mentorship Network</span>
           </div>
@@ -233,7 +233,7 @@ export const MentorSection: React.FC<MentorSectionProps> = ({
         </div>
 
         {/* Why Mentor With Us (4 Pillars) */}
-        <div className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xs space-y-8">
+        <div className="bg-white rounded-2xl sm:rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-xs space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
               Why Volunteer as an agami.ai Mentor?
@@ -312,7 +312,7 @@ export const MentorSection: React.FC<MentorSectionProps> = ({
         </div>
 
         {/* CTA Box */}
-        <div className="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 rounded-2xl sm:rounded-3xl p-6 sm:p-10 text-white shadow-xl relative overflow-hidden">
+        <div className="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 rounded-2xl sm:rounded-2xl p-6 sm:p-10 text-white shadow-xl relative overflow-hidden">
           <div className="relative z-10 max-w-3xl space-y-4">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-300 text-xs font-bold">
               <HeartHandshake className="w-3.5 h-3.5" />
@@ -330,7 +330,7 @@ export const MentorSection: React.FC<MentorSectionProps> = ({
             <div className="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <button
                 onClick={() => onOpenRegistration('Mentor', 'agami.ai Mentor Application')}
-                className="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-semibold text-xs sm:text-sm shadow-md shadow-indigo-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 group"
+                className="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-semibold text-xs sm:text-sm shadow-md transition-all cursor-pointer flex items-center justify-center gap-2 group"
               >
                 <span>Apply as an agami.ai Mentor</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />

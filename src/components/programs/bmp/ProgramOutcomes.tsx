@@ -4,9 +4,9 @@ export default function ProgramOutcomes() {
   const pathways = [
     {
       icon: GraduationCap,
-      accent: "text-blue-600",
-      accentBg: "bg-blue-50 border-blue-200",
-      topBorder: "border-t-blue-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Funded MS & PhD Admissions",
       subtitle: "USA, Germany, UK, Sweden, Japan & Australia",
       desc: "Top international graduate programs require demonstrable dry-lab experience. You graduate with a verified GitHub portfolio, battle-tested pipelines, and the exact skills professors look for in graduate research assistants.",
@@ -18,9 +18,9 @@ export default function ProgramOutcomes() {
     },
     {
       icon: FileText,
-      accent: "text-teal-600",
-      accentBg: "bg-teal-50 border-teal-200",
-      topBorder: "border-t-teal-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Peer-Reviewed Publications",
       subtitle: "First-author & co-authored genomics manuscripts",
       desc: "Go from consumer of papers to author. Learn to formulate biological hypotheses, run multi-cohort meta-analyses on public datasets (GEO/TCGA), and generate publication-quality figures that reviewers respect.",
@@ -32,9 +32,9 @@ export default function ProgramOutcomes() {
     },
     {
       icon: Briefcase,
-      accent: "text-indigo-600",
-      accentBg: "bg-indigo-50 border-indigo-200",
-      topBorder: "border-t-indigo-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       title: "Industry & Lab Independence",
       subtitle: "Bridge the wet-lab and computational divide",
       desc: "Stop waiting for external bioinformatics collaborators. Process your lab's raw sequencing data in-house, troubleshoot pipelines independently, and become the indispensable dry-lab lead in your department.",
@@ -61,12 +61,12 @@ export default function ProgramOutcomes() {
         
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-xs font-mono font-bold uppercase tracking-widest">
-            <Compass className="w-3.5 h-3.5 text-blue-600" /> CAREER &amp; RESEARCH OUTCOMES
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
+            <Compass className="w-3.5 h-3.5 text-brand-600" /> CAREER &amp; RESEARCH OUTCOMES
           </div>
           
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight">
-            Where This Mentorship <span className="text-blue-600">Takes You</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight">
+            Where This Mentorship <span className="text-brand-600">Takes You</span>
           </h2>
           
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto">
@@ -81,7 +81,7 @@ export default function ProgramOutcomes() {
             return (
               <div
                 key={i}
-                className={`bg-white rounded-3xl p-7 border border-slate-200 shadow-sm ${item.topBorder} border-t-4 flex flex-col justify-between space-y-6 hover:-translate-y-1.5 hover:shadow-xl hover:border-slate-300 transition-all duration-300 group`}
+                className={`bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6 hover:shadow-md hover:border-slate-300 transition-all duration-300 group`}
               >
                 <div className="space-y-4">
                   {/* Icon & Subhead */}
@@ -90,7 +90,7 @@ export default function ProgramOutcomes() {
                       <Icon className="w-5 h-5" />
                     </div>
                     <div>
-                      <h3 className="text-lg sm:text-xl font-bold text-slate-950 tracking-tight group-hover:text-blue-600 transition-colors">
+                      <h3 className="text-lg sm:text-xl font-bold text-slate-950 tracking-tight group-hover:text-brand-600 transition-colors">
                         {item.title}
                       </h3>
                       <div className="text-xs font-medium text-slate-500">
@@ -120,17 +120,17 @@ export default function ProgramOutcomes() {
         </div>
 
         {/* Research Fields Unlocked Strip */}
-        <div className="bg-slate-50 rounded-3xl p-7 sm:p-9 border border-slate-200 space-y-6">
+        <div className="bg-slate-50 rounded-2xl p-7 sm:p-9 border border-slate-200 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-200">
             <div>
               <h3 className="text-lg sm:text-xl font-bold text-slate-950 flex items-center gap-2">
-                <Globe2 className="w-5 h-5 text-blue-600" /> Research Fields You Can Enter Immediately
+                <Globe2 className="w-5 h-5 text-brand-600" /> Research Fields You Can Enter Immediately
               </h3>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
                 The skills in Linux, Python, R, Bulk RNA-seq, Single-Cell, Spatial transcriptomics, and AI apply directly to:
               </p>
             </div>
-            <span className="self-start sm:self-auto px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold font-mono">
+            <span className="self-start sm:self-auto px-3 py-1 rounded-full bg-brand-50 border border-brand-200 text-brand-700 text-xs font-bold">
               6 Core Disciplines
             </span>
           </div>
@@ -139,7 +139,7 @@ export default function ProgramOutcomes() {
             {researchFields.map((field, idx) => (
               <div
                 key={idx}
-                className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs hover:border-blue-300 hover:shadow-sm transition-all"
+                className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs hover:border-brand-300 hover:shadow-sm transition-all"
               >
                 <div className="text-sm font-bold text-slate-900">{field.name}</div>
                 <div className="text-xs text-slate-500 mt-1 leading-snug">{field.desc}</div>

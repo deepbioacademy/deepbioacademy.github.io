@@ -195,7 +195,7 @@ function Card({ m }: { m: Mentee }) {
           {isLong && (
             <button
               onClick={() => setIsExpanded(!isExpanded)}
-              className="text-indigo-600 text-xs font-bold hover:underline focus:outline-none transition-colors"
+              className="text-brand-600 text-xs font-bold hover:underline focus:outline-none transition-colors"
             >
               {isExpanded ? "Show Less" : "Read More"}
             </button>

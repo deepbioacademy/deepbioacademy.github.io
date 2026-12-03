@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Tutorials & Computational Workflows — DeepBio Academy",
+  title: "Tutorials & Computational Workflows",
   description: "Explore free open-source tutorials, Google Colab notebooks, and video series for RNA-seq, single-cell analysis, AlphaFold2, and AI drug discovery.",
 };
 
@@ -27,9 +27,9 @@ const interactiveGuides = [
     description: "The gold-standard workflow for measuring differential gene expression across cell populations — covering QC, pseudo-alignment, DESeq2, and pathway enrichment.",
     href: "/tutorials/bulk-rnaseq",
     tag: "Transcriptomics",
-    badge: "bg-blue-50 text-blue-700 border-blue-200",
+    badge: "bg-brand-50 text-brand-700 border-brand-200",
     tools: ["FastQC", "Salmon", "DESeq2", "clusterProfiler"],
-    icon: <Dna className="w-6 h-6 text-blue-600" />
+    icon: <Dna className="w-6 h-6 text-brand-600" />
   },
   {
     id: "single-cell-analysis",
@@ -37,9 +37,9 @@ const interactiveGuides = [
     description: "Dissect cellular heterogeneity at single-cell resolution. Step-by-step guidance on Cell Ranger output parsing, Seurat/Scanpy normalization, UMAP clustering, and marker annotation.",
     href: "/tutorials/single-cell-analysis",
     tag: "Single-Cell Omics",
-    badge: "bg-indigo-50 text-indigo-700 border-indigo-200",
+    badge: "bg-brand-50 text-brand-700 border-brand-200",
     tools: ["Scanpy", "Seurat", "Harmony", "CellTypist"],
-    icon: <Activity className="w-6 h-6 text-indigo-600" />
+    icon: <Activity className="w-6 h-6 text-brand-600" />
   },
   {
     id: "spatial-transcriptomics",
@@ -47,9 +47,9 @@ const interactiveGuides = [
     description: "Integrate molecular gene expression with intact tissue histopathology using 10x Genomics Visium and spatial analysis frameworks.",
     href: "/tutorials/spatial-transcriptomics",
     tag: "Spatial Biology",
-    badge: "bg-teal-50 text-teal-700 border-teal-200",
+    badge: "bg-brand-50 text-brand-700 border-brand-200",
     tools: ["Seurat Spatial", "Squidpy", "SpatialDE", "Scanpy"],
-    icon: <Layers className="w-6 h-6 text-teal-600" />
+    icon: <Layers className="w-6 h-6 text-brand-600" />
   }
 ];
 
@@ -208,10 +208,10 @@ export default function TutorialsPage() {
         
         {/* Page Hero Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <BookOpen className="w-4 h-4" /> Open-Source Computational Biology Hub
           </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
             Interactive Tutorials &amp; Research Pipelines
           </h1>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
@@ -220,21 +220,21 @@ export default function TutorialsPage() {
         </div>
 
         {/* Global Hub Stats Banner */}
-        <div className="bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div className="bg-white rounded-2xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-slate-900">3 Core</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900">3 Core</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Interactive Guides</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-blue-600">8+</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">8+</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Colab Pipelines</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-teal-600">9+</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">9+</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Video Playlists</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-indigo-600">100%</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">100%</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Free &amp; Open-Source</p>
           </div>
         </div>
@@ -242,8 +242,8 @@ export default function TutorialsPage() {
         {/* Section 1: Interactive Core Guides */}
         <section className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Step-by-Step Walkthroughs</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Step-by-Step Walkthroughs</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Featured Interactive Guides
             </h2>
             <p className="text-sm text-slate-600">
@@ -256,7 +256,7 @@ export default function TutorialsPage() {
               <Link
                 key={guide.id}
                 href={guide.href}
-                className="bg-white rounded-3xl p-7 border-2 border-slate-200/90 shadow-sm hover:shadow-xl hover:border-slate-300 hover:-translate-y-1 transition-all flex flex-col justify-between group"
+                className="bg-white rounded-2xl p-7 border-2 border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-5">
@@ -268,7 +268,7 @@ export default function TutorialsPage() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-extrabold text-slate-900 group-hover:text-blue-700 transition-colors mb-3 leading-snug">
+                  <h3 className="text-xl font-extrabold text-slate-900 group-hover:text-brand-700 transition-colors mb-3 leading-snug">
                     {guide.title}
                   </h3>
 
@@ -285,7 +285,7 @@ export default function TutorialsPage() {
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between text-xs font-bold text-blue-600 group-hover:text-blue-700 pt-3 border-t border-slate-100">
+                <div className="flex items-center justify-between text-xs font-bold text-brand-600 group-hover:text-brand-700 pt-3 border-t border-slate-100">
                   <span>Explore Interactive Guide</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -297,8 +297,8 @@ export default function TutorialsPage() {
         {/* Section 2: Reusable Open-Source Pipelines */}
         <section className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Ready-to-Run Code</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Ready-to-Run Code</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Production-Grade Computational Pipelines
             </h2>
             <p className="text-sm text-slate-600">
@@ -310,11 +310,11 @@ export default function TutorialsPage() {
             {pipelines.map((pipe, i) => (
               <div 
                 key={i} 
-                className="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/90 shadow-2xs hover:shadow-lg hover:border-slate-300 transition-all flex flex-col justify-between space-y-6"
+                className="bg-white rounded-2xl p-7 sm:p-8 border border-slate-200/90 shadow-2xs hover:shadow-lg hover:border-slate-300 transition-all flex flex-col justify-between space-y-6"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="text-[10px] font-bold px-3 py-1 bg-blue-50 text-blue-700 rounded-full border border-blue-200/70 uppercase tracking-wider">
+                    <span className="text-[10px] font-bold px-3 py-1 bg-brand-50 text-brand-700 rounded-full border border-brand-200/70 uppercase tracking-wider">
                       {pipe.category}
                     </span>
                     <span className="text-[11px] font-semibold text-slate-400">Open-Source Asset</span>
@@ -373,10 +373,10 @@ export default function TutorialsPage() {
         </section>
 
         {/* Section 3: Video Lecture Masterclasses */}
-        <section className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-sm space-y-8">
+        <section className="bg-white rounded-2xl p-8 sm:p-12 border border-slate-200/90 shadow-sm space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <p className="text-xs font-bold uppercase tracking-wider text-red-600">Video Masterclasses</p>
-            <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               Curated YouTube Video Courses
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
@@ -391,7 +391,7 @@ export default function TutorialsPage() {
                 href={playlist.playlist}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-6 rounded-2xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:shadow-xl hover:border-slate-300 hover:-translate-y-1 transition-all flex flex-col justify-between group"
+                className="p-6 rounded-2xl bg-slate-50/70 border border-slate-200/80 hover:bg-white hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -426,11 +426,11 @@ export default function TutorialsPage() {
         </section>
 
         {/* Bottom CTA Banner */}
-        <div className="bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl shadow-blue-600/10">
-          <h2 className="text-2xl sm:text-4xl font-black tracking-tight">
+        <div className="bg-slate-900 rounded-2xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
+          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
             Accelerate Your Research with 1-on-1 Mentorship
           </h2>
-          <p className="text-xs sm:text-sm text-blue-100 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xs sm:text-sm text-brand-100 max-w-2xl mx-auto leading-relaxed">
             Take your skills further with direct weekly guidance, live debugging, real-world multi-omics datasets, and personalized career roadmaps.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5">
@@ -443,7 +443,7 @@ export default function TutorialsPage() {
             </Link>
             <Link
               href="/programs"
-              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-blue-700/60 hover:bg-blue-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-700/60 hover:bg-brand-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2"
             >
               <span>Explore All 4 Programs</span>
             </Link>

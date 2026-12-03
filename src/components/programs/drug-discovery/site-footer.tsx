@@ -46,11 +46,11 @@ export function SiteFooter() {
               className="flex items-center gap-3 cursor-pointer group text-left focus:outline-none"
               aria-label="DeepBio Academy - NextGen Drug Discovery"
             >
-              <span className="flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-600 via-cyan-600 to-blue-600 text-white shadow-md shadow-teal-600/20 transition-transform duration-200 group-hover:scale-105">
+              <span className="flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-md transition-transform duration-200 group-hover:scale-105">
                 <Dna className="w-5 h-5 sm:w-6 sm:h-6" strokeWidth={2.4} />
               </span>
               <span className="leading-tight">
-                <span className="block text-base sm:text-lg font-bold tracking-tight text-white group-hover:text-teal-400 transition-colors">
+                <span className="block text-base sm:text-lg font-bold tracking-tight text-white group-hover:text-brand-400 transition-colors">
                   DeepBio Academy
                 </span>
                 <span className="block text-xs sm:text-[13px] font-medium text-slate-400">
@@ -86,7 +86,7 @@ export function SiteFooter() {
                 href={`mailto:${contactEmail}`}
                 className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors font-medium break-all py-1"
               >
-                <Mail className="w-4 h-4 text-teal-400 flex-shrink-0" />
+                <Mail className="w-4 h-4 text-brand-400 flex-shrink-0" />
                 <span>{contactEmail}</span>
               </a>
 
@@ -100,7 +100,7 @@ export function SiteFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Facebook"
-                    className="w-9 h-9 sm:w-8 sm:h-8 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 flex items-center justify-center transition-all hover:text-blue-400 hover:bg-blue-500/10"
+                    className="w-9 h-9 sm:w-8 sm:h-8 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 flex items-center justify-center transition-all hover:text-brand-400 hover:bg-brand-500/10"
                   >
                     <FacebookIcon />
                   </a>
@@ -109,7 +109,7 @@ export function SiteFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
-                    className="w-9 h-9 sm:w-8 sm:h-8 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 flex items-center justify-center transition-all hover:text-sky-400 hover:bg-sky-500/10"
+                    className="w-9 h-9 sm:w-8 sm:h-8 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 flex items-center justify-center transition-all hover:text-brand-400 hover:bg-brand-500/10"
                   >
                     <LinkedInIcon />
                   </a>

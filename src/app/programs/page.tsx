@@ -29,11 +29,11 @@ export default function ProgramsDirectoryPage() {
   const getProgramIcon = (id: string) => {
     switch (id) {
       case "bmp":
-        return <Dna className="w-6 h-6 text-blue-700" />;
+        return <Dna className="w-6 h-6 text-brand-700" />;
       case "drug-discovery":
-        return <FlaskConical className="w-6 h-6 text-teal-700" />;
+        return <FlaskConical className="w-6 h-6 text-brand-700" />;
       case "nocode-ai":
-        return <Bot className="w-6 h-6 text-purple-700" />;
+        return <Bot className="w-6 h-6 text-brand-700" />;
       case "agami-ai":
       case "youth-ai":
         return <GraduationCap className="w-6 h-6 text-pink-700" />;
@@ -45,27 +45,27 @@ export default function ProgramsDirectoryPage() {
   const getCardAccentLine = (id: string) => {
     switch (id) {
       case "bmp":
-        return "bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500";
+        return "bg-brand-600";
       case "drug-discovery":
-        return "bg-gradient-to-r from-teal-600 via-cyan-600 to-emerald-500";
+        return "bg-brand-600";
       case "nocode-ai":
-        return "bg-gradient-to-r from-purple-600 via-indigo-600 to-blue-600";
+        return "bg-brand-600";
       case "agami-ai":
       case "youth-ai":
-        return "bg-gradient-to-r from-pink-600 via-rose-500 to-orange-400";
+        return "bg-rose-500";
       default:
-        return "bg-gradient-to-r from-slate-600 to-slate-400";
+        return "bg-slate-400";
     }
   };
 
   const getIconBg = (id: string) => {
     switch (id) {
       case "bmp":
-        return "bg-blue-50 border-blue-200/80 text-blue-700";
+        return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "drug-discovery":
-        return "bg-teal-50 border-teal-200/80 text-teal-700";
+        return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "nocode-ai":
-        return "bg-purple-50 border-purple-200/80 text-purple-700";
+        return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "agami-ai":
       case "youth-ai":
         return "bg-pink-50 border-pink-200/80 text-pink-700";
@@ -95,8 +95,8 @@ export default function ProgramsDirectoryPage() {
     }
     if (status.includes("Soon")) {
       return {
-        badgeStyle: "bg-indigo-50 text-indigo-700 border-indigo-200/90 shadow-2xs",
-        dotStyle: "bg-indigo-500",
+        badgeStyle: "bg-brand-50 text-brand-700 border-brand-200/90 shadow-2xs",
+        dotStyle: "bg-brand-500",
       };
     }
     return {
@@ -111,7 +111,7 @@ export default function ProgramsDirectoryPage() {
         
         {/* Page Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <Sparkles className="w-3.5 h-3.5" /> Academic Curriculum Directory
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -147,10 +147,9 @@ export default function ProgramsDirectoryPage() {
             return (
             <div
               key={prog.id}
-              className="bg-white rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col justify-between relative overflow-hidden group"
+              className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-300 flex flex-col justify-between relative overflow-hidden group"
             >
               {/* Top Accent Strip */}
-              <div className={`h-1.5 w-full ${getCardAccentLine(prog.id)}`} />
 
               <div className="p-7 sm:p-9 flex-1 flex flex-col justify-between">
                 <div>
@@ -178,7 +177,7 @@ export default function ProgramsDirectoryPage() {
                   </div>
 
                   {/* Title & Subtitle */}
-                  <h2 className="text-2xl sm:text-[26px] font-extrabold text-slate-900 group-hover:text-blue-700 transition-colors leading-snug mb-3">
+                  <h2 className="text-2xl sm:text-[26px] font-extrabold text-slate-900 group-hover:text-brand-700 transition-colors leading-snug mb-3">
                     {prog.title}
                   </h2>
                   <p className="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
@@ -209,7 +208,7 @@ export default function ProgramsDirectoryPage() {
                     <div className="space-y-2">
                       {prog.highlights.map((h, idx) => (
                         <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
-                          <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                           <span className="leading-snug">{h}</span>
                         </div>
                       ))}
@@ -236,7 +235,7 @@ export default function ProgramsDirectoryPage() {
                 <div className="pt-6 border-t border-slate-100">
                   <Link
                     href={prog.href}
-                    className="w-full py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 hover:from-blue-700 hover:via-indigo-700 hover:to-teal-700 text-white font-bold text-sm text-center shadow-md shadow-blue-500/20 hover:shadow-lg transition-all flex items-center justify-center gap-2 group/btn"
+                    className="w-full py-3 rounded-xl bg-white border border-slate-300 hover:border-brand-600 hover:text-brand-700 text-slate-900 font-semibold text-sm text-center transition-colors flex items-center justify-center gap-2 group/btn"
                   >
                     <span>Explore Program & Syllabus</span>
                     <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />

@@ -7,7 +7,7 @@ export default function SpatialTutorial() {
   return (
     <article className="prose max-w-none pb-24 font-dm-sans">
       <div className="mb-12">
-        <div className="flex items-center gap-2 text-sm font-semibold text-purple-600 mb-4 tracking-wider uppercase">
+        <div className="flex items-center gap-2 text-sm font-semibold text-brand-600 mb-4 tracking-wider uppercase">
           <span>Tutorial</span>
           <span className="w-1 h-1 rounded-full bg-[var(--border)]"></span>
           <span>Spatial Omics</span>
@@ -91,11 +91,11 @@ export default function SpatialTutorial() {
       </section>
 
       <section id="next-steps" className="scroll-mt-32">
-        <div className="bg-gradient-to-br from-purple-600 to-indigo-600 text-white p-10 rounded-2xl shadow-xl relative overflow-hidden">
+        <div className="bg-slate-900 text-white p-10 rounded-2xl shadow-xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
           
           <h2 className="text-3xl font-bold text-white mb-4 relative z-10">7. Master These Skills</h2>
-          <p className="text-lg text-purple-50 leading-relaxed mb-8 relative z-10 max-w-2xl">
+          <p className="text-lg text-brand-50 leading-relaxed mb-8 relative z-10 max-w-2xl">
             Spatial data analysis requires robust computational skills. Join our mentorship program to work on cutting-edge spatial transcriptomics projects under expert guidance.
           </p>
           
@@ -104,7 +104,7 @@ export default function SpatialTutorial() {
               href="https://forms.gle/fSQ81xdwVUkokMnL9"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-purple-700 bg-white hover:bg-purple-50 transition-colors shadow-sm"
+              className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-brand-700 bg-white hover:bg-brand-50 transition-colors shadow-sm"
             >
               Apply Now
             </a>

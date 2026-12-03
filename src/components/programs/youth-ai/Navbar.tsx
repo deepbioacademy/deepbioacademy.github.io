@@ -107,7 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Primary Action Button */}
             <button
               onClick={() => onOpenRegistration('Student')}
-              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs sm:text-sm shadow-sm shadow-indigo-500/20 hover:shadow-md transition-all cursor-pointer flex items-center gap-1.5"
+              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all cursor-pointer flex items-center gap-1.5"
             >
               <span>Apply Now</span>
               <ChevronRight className="w-4 h-4" />
@@ -165,7 +165,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   setMobileMenuOpen(false);
                   onOpenRegistration('Student');
                 }}
-                className="w-full py-3.5 rounded-xl bg-indigo-600 active:bg-indigo-700 text-white font-semibold text-sm text-center shadow-md shadow-indigo-500/20 flex items-center justify-center gap-2"
+                className="w-full py-3.5 rounded-xl bg-indigo-600 active:bg-indigo-700 text-white font-semibold text-sm text-center shadow-md flex items-center justify-center gap-2"
               >
                 <span>Apply Now</span>
                 <ChevronRight className="w-4 h-4" />

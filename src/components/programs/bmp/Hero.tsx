@@ -15,27 +15,27 @@ export const BMP_CURRICULUM_SHEET_URL =
 const previewModules = [
   {
     num: "01",
-    bg: "bg-blue-100 text-blue-800",
-    hoverBg: "hover:bg-blue-50/70 hover:border-blue-200",
-    hoverText: "group-hover:text-blue-700",
+    bg: "bg-brand-100 text-brand-800",
+    hoverBg: "hover:bg-brand-50/70 hover:border-brand-200",
+    hoverText: "group-hover:text-brand-700",
     title: "01: Computational Foundation",
     desc: "Linux HPC, Bash, NGS data formats, Python & R fundamentals",
     href: BMP_CURRICULUM_SHEET_URL,
   },
   {
     num: "02",
-    bg: "bg-teal-100 text-teal-800",
-    hoverBg: "hover:bg-teal-50/70 hover:border-teal-200",
-    hoverText: "group-hover:text-teal-700",
+    bg: "bg-brand-100 text-brand-800",
+    hoverBg: "hover:bg-brand-50/70 hover:border-brand-200",
+    hoverText: "group-hover:text-brand-700",
     title: "02: Bulk RNA-seq & Meta-Analysis",
     desc: "FASTQ to Counts, DESeq2, GSEA pathways & REM meta-analysis",
     href: BMP_CURRICULUM_SHEET_URL,
   },
   {
     num: "03",
-    bg: "bg-indigo-100 text-indigo-800",
-    hoverBg: "hover:bg-indigo-50/70 hover:border-indigo-200",
-    hoverText: "group-hover:text-indigo-700",
+    bg: "bg-brand-100 text-brand-800",
+    hoverBg: "hover:bg-brand-50/70 hover:border-brand-200",
+    hoverText: "group-hover:text-brand-700",
     title: "03: Single-Cell RNA-seq (scRNA-seq)",
     desc: "10x Genomics, Cell Ranger, Seurat v5 & marker curation",
     href: BMP_CURRICULUM_SHEET_URL,
@@ -51,9 +51,9 @@ const previewModules = [
   },
   {
     num: "05",
-    bg: "bg-purple-100 text-purple-800",
-    hoverBg: "hover:bg-purple-50/70 hover:border-purple-200",
-    hoverText: "group-hover:text-purple-700",
+    bg: "bg-brand-100 text-brand-800",
+    hoverBg: "hover:bg-brand-50/70 hover:border-brand-200",
+    hoverText: "group-hover:text-brand-700",
     title: "05: AI in Computational Biology",
     desc: "ML Models, FAIR Data, Deep Learning & Agentic Bio-AI",
     href: BMP_CURRICULUM_SHEET_URL,
@@ -62,12 +62,12 @@ const previewModules = [
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-blue-50/40 via-white to-slate-50 pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200/80">
+    <section className="relative overflow-hidden bg-gradient-to-b from-brand-50/40 via-white to-slate-50 pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200/80">
       {/* Subtle Ambient Glows */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 pointer-events-none -z-10 overflow-hidden opacity-60">
-        <div className="absolute -top-24 left-1/4 w-96 h-96 bg-blue-200/35 rounded-full blur-3xl" />
-        <div className="absolute top-12 right-1/4 w-80 h-80 bg-teal-200/30 rounded-full blur-3xl" />
-        <div className="absolute top-36 left-1/2 w-72 h-72 bg-purple-200/25 rounded-full blur-3xl" />
+        <div className="absolute -top-24 left-1/4 w-96 h-96 bg-brand-200/35 rounded-full blur-3xl" />
+        <div className="absolute top-12 right-1/4 w-80 h-80 bg-brand-200/30 rounded-full blur-3xl" />
+        <div className="absolute top-36 left-1/2 w-72 h-72 bg-brand-200/25 rounded-full blur-3xl" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -78,7 +78,7 @@ export default function Hero() {
             
             {/* Top Cohort & Language Badges */}
             <div className="flex flex-wrap items-center gap-2">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 shadow-2xs">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-2xs">
                 <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
                 <span className="text-xs font-bold text-slate-800">
                   Cohort 04 (Jan – Mar 2027) · Open for Enrollment
@@ -93,7 +93,7 @@ export default function Hero() {
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-950 tracking-tight leading-[1.15] sm:leading-[1.12]">
               Bioinformatics Mentorship{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600">
+              <span className="text-brand-600">
                 Program (BMP)
               </span>
             </h1>
@@ -110,7 +110,7 @@ export default function Hero() {
                 alt="Md. Jubayer Hossain"
                 width={44}
                 height={44}
-                className="w-11 h-11 rounded-full object-cover border-2 border-blue-200 shadow-xs"
+                className="w-11 h-11 rounded-full object-cover border-2 border-brand-200 shadow-xs"
                 priority
               />
               <div className="text-xs sm:text-sm">
@@ -125,7 +125,7 @@ export default function Hero() {
                 href={BMP_APPLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-bold text-sm shadow-md shadow-blue-600/25 hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 group"
+                className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 group"
               >
                 <span>Apply for Cohort 04</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -137,7 +137,7 @@ export default function Hero() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-5 py-3.5 rounded-xl bg-white hover:bg-slate-50 active:bg-slate-100 text-slate-700 font-bold text-sm border border-slate-200 shadow-xs hover:border-slate-300 transition-all cursor-pointer flex items-center justify-center gap-2"
               >
-                <BookOpen className="w-4 h-4 text-blue-600" />
+                <BookOpen className="w-4 h-4 text-brand-600" />
                 <span>Explore Curricula (Google Sheet)</span>
                 <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
               </a>
@@ -167,19 +167,19 @@ export default function Hero() {
 
           {/* Right Column: Curriculum Framework Preview Card */}
           <div className="lg:col-span-5">
-            <div className="bg-white rounded-3xl border border-slate-200 shadow-xl shadow-slate-200/60 p-6 sm:p-7 space-y-4">
+            <div className="bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/60 p-6 sm:p-7 space-y-4">
               
               <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-200/60 flex items-center justify-center text-blue-700">
+                  <div className="w-9 h-9 rounded-xl bg-brand-50 border border-brand-200/60 flex items-center justify-center text-brand-700">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div>
-                    <h3 className="font-black text-slate-900 text-sm">Curriculum Framework</h3>
+                    <h3 className="font-extrabold text-slate-900 text-sm">Curriculum Framework</h3>
                     <p className="text-[11px] text-slate-500">Raw Data to Bio-AI Deployment</p>
                   </div>
                 </div>
-                <span className="px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-bold font-mono">
+                <span className="px-2.5 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-200 text-[11px] font-bold">
                   5 Core Modules
                 </span>
               </div>
@@ -195,7 +195,7 @@ export default function Hero() {
                   >
                     <div className="flex items-center gap-3">
                       <div
-                        className={`w-7 h-7 rounded-lg ${item.bg} flex items-center justify-center font-black text-xs font-mono shrink-0`}
+                        className={`w-7 h-7 rounded-lg ${item.bg} flex items-center justify-center font-extrabold text-xs shrink-0`}
                       >
                         {item.num}
                       </div>
@@ -206,7 +206,7 @@ export default function Hero() {
                         <div className="text-[11px] text-slate-500 leading-snug">{item.desc}</div>
                       </div>
                     </div>
-                    <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-blue-700 group-hover:translate-x-0.5 transition-all shrink-0 ml-2" />
+                    <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-brand-700 group-hover:translate-x-0.5 transition-all shrink-0 ml-2" />
                   </a>
                 ))}
               </div>
@@ -216,7 +216,7 @@ export default function Hero() {
                   href={BMP_CURRICULUM_SHEET_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-2.5 rounded-xl border border-blue-200 bg-blue-50/60 hover:bg-blue-100/70 text-blue-800 font-bold text-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="w-full py-2.5 rounded-xl border border-brand-200 bg-brand-50/60 hover:bg-brand-100/70 text-brand-800 font-bold text-xs transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <BookOpen className="w-3.5 h-3.5" />
                   <span>Explore Curricula (Google Sheet)</span>

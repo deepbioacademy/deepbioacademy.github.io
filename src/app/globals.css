@@ -1,22 +1,74 @@
 @import "tailwindcss";
 
+/* ─────────────────────────────────────────────────────────────
+   DeepBio brand tokens (source: DeepBio Design System)
+   Brand blue #226091 · strong #1a4c74 · tint #e3edf6
+   Ink #14212d · muted ink #4b5b69 · hairline #d6dee5 · raised #f4f7fa
+   Type: Montserrat 400 / 600 / 700
+   ───────────────────────────────────────────────────────────── */
 @theme {
-  --font-dm-sans: var(--font-inter), "Inter", sans-serif;
-  --font-dm-serif: var(--font-inter), "Inter", sans-serif;
+  --font-sans: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  --font-dm-sans: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  --font-dm-serif: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+
+  /* Semantic brand colors: text-brand, bg-brand-tint, text-ink, border-hairline … */
+  --color-brand: #226091;
+  --color-brand-strong: #1a4c74;
+  --color-brand-tint: #e3edf6;
+  --color-brand-on: #c9dcee;
+  --color-ink: #14212d;
+  --color-ink-muted: #4b5b69;
+  --color-hairline: #d6dee5;
+  --color-raised: #f4f7fa;
+
+  /* Brand scale anchored on 600 = brand, 700 = strong, 100 = tint */
+  --color-brand-50: #f1f6fb;
+  --color-brand-100: #e3edf6;
+  --color-brand-200: #c9dcee;
+  --color-brand-300: #9fc0dd;
+  --color-brand-400: #6b9cc5;
+  --color-brand-500: #3f7bab;
+  --color-brand-600: #226091;
+  --color-brand-700: #1a4c74;
+  --color-brand-800: #153c5c;
+  --color-brand-900: #102e47;
+  --color-brand-950: #0a1e2f;
+
+  /* Neutrals re-tuned to DeepBio ink greys (200 = hairline, 600 = muted, 900 = ink) */
+  --color-slate-50: #f4f7fa;
+  --color-slate-100: #eaeff3;
+  --color-slate-200: #d6dee5;
+  --color-slate-300: #b5c1cc;
+  --color-slate-400: #8394a3;
+  --color-slate-500: #5d6e7d;
+  --color-slate-600: #4b5b69;
+  --color-slate-700: #34444f;
+  --color-slate-800: #22313d;
+  --color-slate-900: #14212d;
+  --color-slate-950: #0b141c;
 }
 
 :root {
   --bg: #ffffff;
-  --bg-alt: #f8fafc;
+  --bg-alt: #f4f7fa;
   --bg-card: #ffffff;
-  --border: #e2e8f0;
-  --accent-blue: #2563eb;
+  --border: #d6dee5;
+  --accent-blue: #226091;
   --accent-green: #10b981;
-  --text-primary: #0f172a;
-  --text-muted: #475569;
-  --text-label: #64748b;
-  
-  --font-main: var(--font-inter), "Inter", sans-serif;
+  --text-primary: #14212d;
+  --text-muted: #4b5b69;
+  --text-label: #5d6e7d;
+
+  /* Aliases used by program CSS modules (previously undefined) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f7fa;
+  --border-color: #d6dee5;
+  --text-secondary: #4b5b69;
+  --accent-primary: #226091;
+  --accent-secondary: #1a4c74;
+  --accent-glow: rgba(34, 96, 145, 0.18);
+
+  --font-main: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
 }
 
 * {
@@ -176,7 +228,7 @@ body {
 .navbar-cta:hover {
   opacity: 0.9;
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 6px 20px rgba(34, 96, 145, 0.25);
 }
 
 /* Hamburger (hidden on desktop) */
@@ -349,7 +401,7 @@ body {
 }
 
 .apply-deadline-label {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.62rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -427,8 +479,8 @@ body {
 }
 
 .apply-info-box.accent {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(37, 99, 235, 0.01) 100%);
-  border: 1px solid rgba(37, 99, 235, 0.18);
+  background: linear-gradient(135deg, rgba(34, 96, 145, 0.05) 0%, rgba(34, 96, 145, 0.01) 100%);
+  border: 1px solid rgba(34, 96, 145, 0.18);
   position: relative;
   overflow: hidden;
 }
@@ -444,7 +496,7 @@ body {
 }
 
 .apply-accent-label {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.6rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -504,7 +556,7 @@ body {
   font-size: 0.72rem;
   color: var(--text-label);
   padding-top: 16px;
-  border-top: 1px solid rgba(37, 99, 235, 0.1);
+  border-top: 1px solid rgba(34, 96, 145, 0.1);
   font-style: italic;
 }
 
@@ -555,7 +607,7 @@ body {
   outline: none;
   border-color: var(--accent-blue);
   background: #ffffff;
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 0 0 4px rgba(34, 96, 145, 0.08);
 }
 
 .reg-form-footer {
@@ -615,7 +667,7 @@ body {
 .reg-submit-btn:hover {
   opacity: 0.9;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 4px 12px rgba(34, 96, 145, 0.2);
 }
 
 .reg-submit-btn:disabled {
@@ -786,7 +838,7 @@ body {
 .res-lib-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent-blue);
-  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.1);
+  box-shadow: 0 12px 30px -10px rgba(34, 96, 145, 0.1);
 }
 
 .res-lib-card-header {
@@ -805,7 +857,7 @@ body {
 }
 
 .res-lib-badge {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.6rem;
   text-transform: uppercase;
   padding: 3px 8px;
@@ -814,9 +866,9 @@ body {
   flex-shrink: 0;
 }
 
-.res-lib-badge.sc   { background: rgba(59, 130, 246, 0.1); color: #3b82f6; border: 1px solid rgba(59, 130, 246, 0.2); }
+.res-lib-badge.sc   { background: rgba(34, 96, 145, 0.1); color: #226091; border: 1px solid rgba(34, 96, 145, 0.2); }
 .res-lib-badge.bulk { background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
-.res-lib-badge.both { background: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.2); }
+.res-lib-badge.both { background: rgba(26, 76, 116, 0.1); color: #1a4c74; border: 1px solid rgba(26, 76, 116, 0.2); }
 
 .res-lib-card-desc {
   font-size: 0.88rem;
@@ -892,7 +944,7 @@ body {
 .res-lib-cta-btn:hover {
   background: var(--accent-blue);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 8px 24px rgba(34, 96, 145, 0.2);
 }
 
 @media (max-width: 640px) {
@@ -921,7 +973,7 @@ body {
 }
 
 .res-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -982,17 +1034,17 @@ body {
 .res-project-card:hover {
   transform: translateY(-8px);
   border-color: var(--accent-blue);
-  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 20px 40px rgba(20, 33, 45, 0.08);
 }
 
 .res-project-tag {
   display: inline-block;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   padding: 4px 10px;
-  background: #f1f5f9;
+  background: #eaeff3;
   color: var(--text-label);
   border-radius: 6px;
   margin-bottom: 20px;
@@ -1000,7 +1052,7 @@ body {
 }
 
 .res-project-card:hover .res-project-tag {
-  background: rgba(37, 99, 235, 0.1);
+  background: rgba(34, 96, 145, 0.1);
   color: var(--accent-blue);
 }
 
@@ -1051,7 +1103,7 @@ body {
 .res-card:hover {
   transform: translateY(-5px);
   border-color: var(--accent-blue);
-  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.1);
+  box-shadow: 0 12px 30px -10px rgba(34, 96, 145, 0.1);
 }
 
 .res-card-icon {
@@ -1101,7 +1153,7 @@ body {
 }
 
 .res-wf-meta {
-  background: rgba(37, 99, 235, 0.04);
+  background: rgba(34, 96, 145, 0.04);
   padding: 32px 24px;
   display: flex;
   align-items: center;
@@ -1110,7 +1162,7 @@ body {
 }
 
 .res-wf-num {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
   color: var(--accent-blue);
@@ -1142,10 +1194,10 @@ body {
 }
 
 .res-wf-tag {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.7rem;
-  background: #f1f5f9;
-  color: #475569;
+  background: #eaeff3;
+  color: #4b5b69;
   padding: 4px 10px;
   border-radius: 6px;
   border: 1px solid var(--border);
@@ -1383,8 +1435,8 @@ body {
 .policy-footer-note {
   margin-top: 48px;
   padding: 24px;
-  background: rgba(37, 99, 235, 0.03);
-  border: 1px solid rgba(37, 99, 235, 0.1);
+  background: rgba(34, 96, 145, 0.03);
+  border: 1px solid rgba(34, 96, 145, 0.1);
   border-radius: 12px;
   text-align: center;
   font-size: 0.88rem;
@@ -1413,7 +1465,7 @@ body {
 }
 
 .ra-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.7rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -1426,7 +1478,7 @@ body {
 .ra-heading {
   font-family: var(--font-main), sans-serif;
   font-size: clamp(2.2rem, 5vw, 3.5rem);
-  font-weight: 900;
+  font-weight: 800;
   color: var(--text-primary);
   margin-bottom: 20px;
   text-align: center;
@@ -1435,7 +1487,7 @@ body {
 }
 
 .ra-heading-gradient {
-  background: linear-gradient(135deg, var(--accent-blue), #60a5fa);
+  background: linear-gradient(135deg, var(--accent-blue), #6b9cc5);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -1462,7 +1514,7 @@ body {
 
 .ra-eligibility-label {
   display: inline-block;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -1546,10 +1598,10 @@ body {
   position: absolute;
   top: 24px;
   right: 28px;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #e2e8f0;
+  color: #d6dee5;
   letter-spacing: 0.05em;
   transition: all 0.3s ease;
 }
@@ -1572,8 +1624,8 @@ body {
 
 .ra-card:hover {
   transform: translateY(-12px);
-  border-color: rgba(37, 99, 235, 0.2);
-  box-shadow: 0 30px 60px -12px rgba(15, 23, 42, 0.12), 0 18px 36px -18px rgba(15, 23, 42, 0.12);
+  border-color: rgba(34, 96, 145, 0.2);
+  box-shadow: 0 30px 60px -12px rgba(20, 33, 45, 0.12), 0 18px 36px -18px rgba(20, 33, 45, 0.12);
 }
 
 .ra-card:hover::before {
@@ -1592,7 +1644,7 @@ body {
 
 .ra-card-icon {
   font-size: 1.6rem;
-  background: #f1f5f9;
+  background: #eaeff3;
   width: 52px;
   height: 52px;
   display: flex;
@@ -1629,7 +1681,7 @@ body {
 .ra-item-dot {
   width: 8px;
   height: 8px;
-  background: #e2e8f0;
+  background: #d6dee5;
   border-radius: 50%;
   flex-shrink: 0;
   margin-top: 10px;
@@ -1674,7 +1726,7 @@ body {
 }
 
 .footer-brand {
-  font-family: "JetBrains Mono", "Courier New", monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.82rem;
   color: var(--text-muted);
 }
@@ -1730,9 +1782,9 @@ body {
 
 .hero-keywords span {
   position: absolute;
-  font-family: var(--font-main), "JetBrains Mono", monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: clamp(0.75rem, 1.2vw, 1rem);
-  color: rgba(15, 23, 42, 0.08);
+  color: rgba(20, 33, 45, 0.08);
   font-weight: 500;
   white-space: nowrap;
   letter-spacing: 0.02em;
@@ -1847,7 +1899,7 @@ body {
 }
 
 .wtm-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1892,7 +1944,7 @@ body {
 }
 
 .wtm-badge {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.7rem;
   border-radius: 4px;
   padding: 3px 8px;
@@ -1932,7 +1984,7 @@ body {
 }
 
 .story-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1964,7 +2016,7 @@ body {
 .story-quote {
   border-left: 3px solid var(--accent-blue);
   padding-left: 20px;
-  color: #334155;
+  color: #34444f;
 }
 
 /* === WHY BEGINNERS GET STUCK === */
@@ -1980,7 +2032,7 @@ body {
 }
 
 .stuck-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2060,7 +2112,7 @@ body {
 }
 
 .sol-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2170,7 +2222,7 @@ body {
 }
 
 .wi-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2255,7 +2307,7 @@ body {
 }
 
 .cur-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2298,19 +2350,19 @@ body {
 .cur-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent-blue);
-  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.15);
+  box-shadow: 0 12px 30px -10px rgba(34, 96, 145, 0.15);
 }
 
 .cur-card-header {
   padding: 16px 24px;
-  background: rgba(37, 99, 235, 0.03);
+  background: rgba(34, 96, 145, 0.03);
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
 }
 
 .cur-week-badge {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
   color: var(--accent-blue);
@@ -2338,11 +2390,11 @@ body {
 }
 
 .cur-session-num {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   color: var(--accent-blue);
-  background: rgba(37, 99, 235, 0.08);
+  background: rgba(34, 96, 145, 0.08);
   padding: 3px 8px;
   border-radius: 4px;
   text-transform: uppercase;
@@ -2351,7 +2403,7 @@ body {
 .cur-topic-type {
   font-size: 0.62rem;
   color: var(--text-label);
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
@@ -2405,7 +2457,7 @@ body {
 }
 
 .bio-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2459,7 +2511,7 @@ body {
 .bio-title {
   font-size: 0.82rem;
   color: var(--text-label);
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   letter-spacing: 0.05em;
 }
 
@@ -2475,7 +2527,7 @@ body {
 .bio-quote {
   border-left: 3px solid var(--accent-blue);
   padding-left: 18px;
-  color: #334155;
+  color: #34444f;
   font-style: italic;
 }
 
@@ -2497,7 +2549,7 @@ body {
 }
 
 .cm-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2560,8 +2612,8 @@ body {
 
 .cm-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 16px 40px rgba(37, 99, 235, 0.1), 0 4px 12px rgba(0, 0, 0, 0.06);
-  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: 0 16px 40px rgba(34, 96, 145, 0.1), 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-color: rgba(34, 96, 145, 0.35);
 }
 
 .cm-photo-area {
@@ -2573,7 +2625,7 @@ body {
 .cm-initials {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  background: linear-gradient(135deg, #226091, #1a4c74);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2632,7 +2684,7 @@ body {
 }
 
 .mf-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2690,7 +2742,7 @@ body {
   color: var(--text-label);
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .mf-scroll-fade {
@@ -2740,7 +2792,7 @@ body {
 
 .mf-quote-glyph {
   font-size: 3.2rem;
-  color: rgba(37, 99, 235, 0.15);
+  color: rgba(34, 96, 145, 0.15);
   line-height: 0.85;
   margin-bottom: 14px;
   font-family: Georgia, "Times New Roman", serif;
@@ -2779,7 +2831,7 @@ body {
 .mf-avatar-initials {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  background: linear-gradient(135deg, #226091, #1a4c74);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2834,7 +2886,7 @@ body {
 }
 
 .enroll-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2881,7 +2933,7 @@ body {
 .enroll-chip-label {
   font-size: 0.68rem;
   color: var(--text-label);
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   margin-bottom: 4px;
@@ -2898,7 +2950,7 @@ body {
   color: var(--text-label);
   text-align: center;
   margin-bottom: 48px;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .enroll-pricing-grid {
@@ -2910,8 +2962,8 @@ body {
 }
 
 .enroll-fee-card {
-  background: rgba(37, 99, 235, 0.04);
-  border: 1px solid rgba(37, 99, 235, 0.2);
+  background: rgba(34, 96, 145, 0.04);
+  border: 1px solid rgba(34, 96, 145, 0.2);
   border-radius: 12px;
   padding: 28px 24px;
   text-align: center;
@@ -2931,7 +2983,7 @@ body {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   padding: 4px 0;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .enroll-fee-body { margin-top: 20px; }
@@ -2976,7 +3028,7 @@ body {
   font-size: 0.7rem;
   color: var(--text-label);
   margin-top: 4px;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .enroll-cta-block { text-align: center; }
@@ -2985,7 +3037,7 @@ body {
   font-size: 0.78rem;
   color: var(--text-label);
   margin-bottom: 24px;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .enroll-cta-btn {
@@ -2997,7 +3049,7 @@ body {
   padding: 16px 44px;
   border-radius: 8px;
   text-decoration: none;
-  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 4px 16px rgba(34, 96, 145, 0.2);
   letter-spacing: 0.01em;
   margin-bottom: 24px;
   transition: all 0.25s ease;
@@ -3005,7 +3057,7 @@ body {
 
 .enroll-cta-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
+  box-shadow: 0 8px 24px rgba(34, 96, 145, 0.3);
 }
 
 .enroll-cta-footer {
@@ -3032,7 +3084,7 @@ body {
 }
 
 .witf-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -3101,7 +3153,7 @@ body {
 
 .witf-badge {
   display: inline-block;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -3163,8 +3215,8 @@ body {
   color: var(--text-muted);
   line-height: 1.7;
   padding: 24px 32px;
-  background: rgba(37, 99, 235, 0.03);
-  border: 1px solid rgba(37, 99, 235, 0.12);
+  background: rgba(34, 96, 145, 0.03);
+  border: 1px solid rgba(34, 96, 145, 0.12);
   border-radius: 12px;
   max-width: 800px;
   margin: 48px auto 0;
@@ -3179,7 +3231,7 @@ body {
   display: block;
   margin-bottom: 8px;
   font-size: 0.75rem;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 /* === ENROLL CTA — CRITERIA & TIMELINE === */
@@ -3189,7 +3241,7 @@ body {
 }
 
 .enroll-criteria-label {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -3239,7 +3291,7 @@ body {
 }
 
 .enroll-timeline-label {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -3334,7 +3386,7 @@ body {
 }
 
 .tools-eyebrow {
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -3382,7 +3434,7 @@ body {
 .tool-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent-blue);
-  box-shadow: 0 10px 20px -10px rgba(37, 99, 235, 0.15);
+  box-shadow: 0 10px 20px -10px rgba(34, 96, 145, 0.15);
 }
 
 .tool-logo-wrap {
@@ -3732,8 +3784,8 @@ body {
 }
 
 .blog-content pre {
-  background: #0f172a;
-  color: #e2e8f0;
+  background: #14212d;
+  color: #d6dee5;
   border-radius: 0.75rem;
   padding: 1.25rem 1.5rem;
   overflow-x: auto;
@@ -3820,14 +3872,14 @@ body {
 
 .ms-card:hover {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
-  border-color: rgba(99, 102, 241, 0.3);
+  border-color: rgba(34, 96, 145, 0.3);
   transform: translateY(-3px);
 }
 
 .ms-card-cover {
   position: relative;
   aspect-ratio: 1 / 1;
-  background: #0f172a;
+  background: #14212d;
   border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
@@ -3847,7 +3899,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.35), transparent);
+  background: linear-gradient(135deg, rgba(34, 96, 145, 0.35), transparent);
 }
 
 .ms-card-cover-fallback span {
@@ -3895,7 +3947,7 @@ body {
 }
 
 .ms-card:hover .ms-card-title {
-  color: #6366f1;
+  color: #226091;
 }
 
 .ms-card-excerpt {
@@ -3915,7 +3967,7 @@ body {
   align-items: center;
   justify-content: space-between;
   padding-top: 16px;
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid #eaeff3;
 }
 
 .ms-card-author {
@@ -3931,7 +3983,7 @@ body {
 
 .ms-card-date {
   font-size: 0.7rem;
-  color: #94a3b8;
+  color: #8394a3;
 }
 
 /* Coming-soon variant */
@@ -3962,7 +4014,7 @@ body {
   left: 14px;
   z-index: 10;
   padding: 3px 10px;
-  background: rgba(15, 23, 42, 0.78);
+  background: rgba(20, 33, 45, 0.78);
   color: #fff;
   font-size: 0.6rem;
   font-weight: 700;
@@ -4048,7 +4100,7 @@ body {
   color: var(--text-label);
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .ro-grid {
@@ -4083,7 +4135,7 @@ body {
 
 .ro-card:hover {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
-  border-color: rgba(37, 99, 235, 0.3);
+  border-color: rgba(34, 96, 145, 0.3);
   transform: translateY(-3px);
 }
 
@@ -4101,7 +4153,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-blue);
-  background: rgba(37, 99, 235, 0.08);
+  background: rgba(34, 96, 145, 0.08);
   padding: 4px 10px;
   border-radius: 6px;
 }
@@ -4147,8 +4199,8 @@ body {
   display: flex;
   gap: 10px;
   padding: 14px 0;
-  border-top: 1px solid #f1f5f9;
-  border-bottom: 1px solid #f1f5f9;
+  border-top: 1px solid #eaeff3;
+  border-bottom: 1px solid #eaeff3;
   margin-bottom: 16px;
 }
 
@@ -4218,7 +4270,7 @@ body {
 }
 
 .footer-brand {
-  font-family: "JetBrains Mono", "Courier New", monospace;
+  font-family: var(--font-main), sans-serif;
   font-size: 0.82rem;
   color: var(--text-muted);
 }
@@ -4254,7 +4306,7 @@ body {
 
 /* Additional DeepBio Academy Unified Global Styles */
 .text-gradient-teal {
-  background: linear-gradient(135deg, #0d9488, #06b6d4);
+  background: linear-gradient(135deg, #1a4c74, #3f7bab);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -4266,7 +4318,7 @@ body {
 }
 
 .text-gradient-blue {
-  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  background: linear-gradient(135deg, #226091, #9fc0dd);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -4279,22 +4331,22 @@ body {
 }
 
 .dark .glass-panel {
-  background: rgba(15, 23, 42, 0.85);
+  background: rgba(20, 33, 45, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(51, 65, 85, 0.5);
 }
 
 .glow-blue {
-  box-shadow: 0 0 35px -5px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 0 35px -5px rgba(34, 96, 145, 0.25);
 }
 
 .glow-teal {
-  box-shadow: 0 0 35px -5px rgba(13, 148, 136, 0.25);
+  box-shadow: 0 0 35px -5px rgba(26, 76, 116, 0.25);
 }
 
 .glow-purple {
-  box-shadow: 0 0 35px -5px rgba(139, 92, 246, 0.25);
+  box-shadow: 0 0 35px -5px rgba(26, 76, 116, 0.25);
 }
 
 /* ── BMP Cohort Projects ── */
@@ -4360,7 +4412,7 @@ body {
   color: var(--text-label);
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .cp-grid {
@@ -4392,7 +4444,7 @@ body {
 
 .cp-card:hover {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
-  border-color: rgba(37, 99, 235, 0.3);
+  border-color: rgba(34, 96, 145, 0.3);
   transform: translateY(-3px);
 }
 
@@ -4410,7 +4462,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-blue);
-  background: rgba(37, 99, 235, 0.08);
+  background: rgba(34, 96, 145, 0.08);
   padding: 4px 10px;
   border-radius: 6px;
 }
@@ -4421,7 +4473,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--text-label);
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .cp-card-title {
@@ -4449,8 +4501,8 @@ body {
   display: flex;
   gap: 10px;
   padding: 14px 0;
-  border-top: 1px solid #f1f5f9;
-  border-bottom: 1px solid #f1f5f9;
+  border-top: 1px solid #eaeff3;
+  border-bottom: 1px solid #eaeff3;
   margin-bottom: 16px;
 }
 
@@ -4472,7 +4524,7 @@ body {
   color: var(--text-label);
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-family: monospace;
+  font-family: var(--font-main), sans-serif;
 }
 
 .cp-card-stack {
@@ -4499,7 +4551,7 @@ body {
   gap: 12px;
   flex-wrap: wrap;
   padding-top: 14px;
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid #eaeff3;
 }
 
 .cp-card-team {
@@ -4542,3 +4594,68 @@ body {
 .cp-card:hover .cp-icon-sm {
   transform: translate(2px, -2px);
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   DESIGN SYSTEM UNIFICATION
+   Legacy sections were authored for a serif display face and
+   monospace labels. These overrides bring them in line with the
+   Inter-based system used across the rest of the site.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Section eyebrows: one style everywhere */
+.res-eyebrow, .ra-eyebrow, .wtm-eyebrow, .story-eyebrow, .stuck-eyebrow,
+.sol-eyebrow, .wi-eyebrow, .cur-eyebrow, .bio-eyebrow, .cm-eyebrow,
+.mf-eyebrow, .enroll-eyebrow, .witf-eyebrow, .tools-eyebrow,
+.ms-eyebrow, .ro-eyebrow, .cp-eyebrow, .pub-eyebrow,
+.enroll-criteria-label, .enroll-timeline-label {
+  font-family: var(--font-main), sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+}
+
+/* Section headings: bold, tight, consistent */
+.wtm-heading, .story-heading, .stuck-heading, .sol-heading, .wi-heading,
+.cur-heading, .cm-heading, .mf-heading, .enroll-heading, .witf-heading,
+.tools-heading, .ms-heading, .ro-heading, .cp-heading, .pub-heading,
+.res-section-heading, .res-phi-title, .ra-heading {
+  font-family: var(--font-main), sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+.enroll-commit-title { font-weight: 700; letter-spacing: -0.015em; }
+
+/* No italic or gradient accents inside headings */
+.cm-heading-em, .mf-heading-em, .story-heading-accent {
+  font-style: normal;
+  color: var(--accent-blue);
+}
+.ra-heading-gradient, .hero-heading-highlight {
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  color: var(--accent-blue);
+  padding: 0;
+}
+
+/* Small uppercase stat/meta labels: quieter, sans */
+.mf-stat-label, .ro-stat-label, .enroll-chip-label, .bio-title {
+  font-family: var(--font-main), sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+/* Calmer focus ring + selection */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+.sol-card { border: 1px solid var(--border); }
+.sol-card:hover { border-color: #bfdbfe; }
+.sol-icon-box, .stuck-icon-box { background: #eff6ff; border: 1px solid #dbeafe; }

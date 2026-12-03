@@ -14,7 +14,7 @@ import { FinalCta } from "@/components/programs/drug-discovery/final-cta";
 
 export default function DrugDiscoveryPage() {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans selection:bg-teal-600 selection:text-white">
+    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans selection:bg-brand-600 selection:text-white">
       <main id="main-content" className="flex-1">
         <Hero />
         <About />

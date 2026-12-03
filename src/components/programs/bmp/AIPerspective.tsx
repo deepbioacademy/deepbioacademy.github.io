@@ -20,11 +20,11 @@ export default function AIPerspective() {
         
         {/* Header Block */}
         <div className="text-center space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-xs font-mono font-bold uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             PERSPECTIVE
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight">
-            Bioinformatics in the <span className="text-blue-600">Era of AI</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight">
+            Bioinformatics in the <span className="text-brand-600">Era of AI</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
             Why domain mastery in Linux, Python &amp; R is the single most valuable advantage for modern life science researchers.
@@ -35,7 +35,7 @@ export default function AIPerspective() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           
           {/* Card 1: Can AI replace bioinformaticians? */}
-          <div className="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm border-t-4 border-t-emerald-500 flex flex-col justify-between space-y-6 hover:-translate-y-2 hover:shadow-2xl hover:shadow-emerald-500/10 hover:border-emerald-300 transition-all duration-300 cursor-default group">
+          <div className="bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6 hover:shadow-md hover:border-emerald-300 transition-all duration-300 cursor-default group">
             <div className="space-y-4">
               <h3 className="text-xl sm:text-2xl font-bold text-slate-950 tracking-tight group-hover:text-emerald-950 transition-colors">
                 Can AI replace bioinformaticians?
@@ -66,7 +66,7 @@ export default function AIPerspective() {
           </div>
 
           {/* Card 2: Do I still need to learn bioinformatics? */}
-          <div className="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm border-t-4 border-t-rose-500 flex flex-col justify-between space-y-6 hover:-translate-y-2 hover:shadow-2xl hover:shadow-rose-500/10 hover:border-rose-300 transition-all duration-300 cursor-default group">
+          <div className="bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6 hover:shadow-md hover:shadow-rose-500/10 hover:border-rose-300 transition-all duration-300 cursor-default group">
             <div className="space-y-4">
               <h3 className="text-xl sm:text-2xl font-bold text-slate-950 tracking-tight group-hover:text-rose-950 transition-colors">
                 Do I still need to learn bioinformatics?
@@ -108,7 +108,7 @@ export default function AIPerspective() {
               href="https://www.nature.com/articles/s41746-026-02777-1"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:text-blue-700 hover:underline font-semibold inline-flex items-center gap-1 ml-1"
+              className="text-brand-600 hover:text-brand-700 hover:underline font-semibold inline-flex items-center gap-1 ml-1"
             >
               <span>View Paper</span>
               <svg className="w-3 h-3 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24">

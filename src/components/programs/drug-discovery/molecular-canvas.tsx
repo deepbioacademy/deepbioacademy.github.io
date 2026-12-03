@@ -24,7 +24,7 @@ export function MolecularCanvas() {
             />
             <path
               d="M 80,50 L 80,110"
-              stroke="rgba(139, 92, 246, 0.15)"
+              stroke="rgba(26, 76, 116, 0.15)"
               strokeWidth="1"
               strokeDasharray="3 3"
             />
@@ -40,12 +40,12 @@ export function MolecularCanvas() {
             />
 
             {/* Atom Nodes */}
-            <circle cx="30" cy="30" r="3" fill="#38bdf8" className="molecule-node" style={{ animationDelay: "0s" }} />
+            <circle cx="30" cy="30" r="3" fill="#9fc0dd" className="molecule-node" style={{ animationDelay: "0s" }} />
             <circle cx="80" cy="50" r="3.5" fill="#818cf8" className="molecule-node" style={{ animationDelay: "1s" }} />
-            <circle cx="130" cy="30" r="3" fill="#38bdf8" className="molecule-node" style={{ animationDelay: "2s" }} />
+            <circle cx="130" cy="30" r="3" fill="#9fc0dd" className="molecule-node" style={{ animationDelay: "2s" }} />
             <circle cx="130" cy="90" r="3" fill="#c084fc" className="molecule-node" style={{ animationDelay: "1.5s" }} />
             <circle cx="80" cy="110" r="3.5" fill="#34d399" className="molecule-node" style={{ animationDelay: "0.5s" }} />
-            <circle cx="30" cy="90" r="3" fill="#38bdf8" className="molecule-node" style={{ animationDelay: "2.5s" }} />
+            <circle cx="30" cy="90" r="3" fill="#9fc0dd" className="molecule-node" style={{ animationDelay: "2.5s" }} />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#bio-molecular-grid)" />

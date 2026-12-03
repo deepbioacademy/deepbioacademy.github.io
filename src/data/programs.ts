@@ -41,11 +41,11 @@ export const ACADEMY_PROGRAMS: Program[] = [
     audience: "Undergrads, Postgrads, Doctors & Researchers",
     language: "English / Bangla",
     accentColor: {
-      primary: "#2563eb",
-      border: "border-blue-500/30",
-      bg: "bg-blue-500/10",
-      text: "text-blue-600 dark:text-blue-400",
-      gradient: "from-blue-600 to-cyan-500",
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
     },
     highlights: [
       "End-to-end Bulk RNA-seq, Single-Cell (scRNA-seq), Spatial Transcriptomics & AI/ML",
@@ -73,11 +73,11 @@ export const ACADEMY_PROGRAMS: Program[] = [
     audience: "Pharmacists, Biochemists, Medchemists & AI Engineers",
     language: "English / Bangla",
     accentColor: {
-      primary: "#0d9488",
-      border: "border-teal-500/30",
-      bg: "bg-teal-500/10",
-      text: "text-teal-600 dark:text-teal-400",
-      gradient: "from-teal-600 to-emerald-500",
+      primary: "#1a4c74",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-emerald-500",
     },
     highlights: [
       "Cheminformatics with RDKit, SMILES mining & ChEMBL databases",
@@ -106,10 +106,10 @@ export const ACADEMY_PROGRAMS: Program[] = [
     language: "Bangla / English",
     accentColor: {
       primary: "#8b5cf6",
-      border: "border-purple-500/30",
-      bg: "bg-purple-500/10",
-      text: "text-purple-600 dark:text-purple-400",
-      gradient: "from-purple-600 to-indigo-500",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
     },
     highlights: [
       "Agentic AI workflows for automated literature review and data extraction",

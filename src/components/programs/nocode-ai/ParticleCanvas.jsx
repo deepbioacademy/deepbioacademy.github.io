@@ -43,7 +43,7 @@ export default function ParticleCanvas() {
 
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = p.cyan ? 'rgba(6,182,212,0.85)' : 'rgba(99,102,241,0.85)';
+        ctx.fillStyle = p.cyan ? 'rgba(34, 96, 145,0.85)' : 'rgba(34, 96, 145,0.85)';
         ctx.fill();
 
         for (let j = i + 1; j < particles.length; j++) {
@@ -54,8 +54,8 @@ export default function ParticleCanvas() {
           if (dist < maxDist) {
             const alpha = (1 - dist / maxDist) * 0.3;
             const grad = ctx.createLinearGradient(p.x, p.y, q.x, q.y);
-            grad.addColorStop(0, p.cyan ? `rgba(6,182,212,${alpha})` : `rgba(99,102,241,${alpha})`);
-            grad.addColorStop(1, q.cyan ? `rgba(6,182,212,${alpha})` : `rgba(99,102,241,${alpha})`);
+            grad.addColorStop(0, p.cyan ? `rgba(34, 96, 145,${alpha})` : `rgba(34, 96, 145,${alpha})`);
+            grad.addColorStop(1, q.cyan ? `rgba(34, 96, 145,${alpha})` : `rgba(34, 96, 145,${alpha})`);
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);

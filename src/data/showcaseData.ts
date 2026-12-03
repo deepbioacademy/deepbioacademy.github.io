@@ -56,7 +56,7 @@ export const MENTORS: MentorProfile[] = [
     specialization: 'Applied Deep Learning, Curriculum Design & Youth Mentorship',
     tags: ['Deep Learning', 'Curriculum Design', 'Youth Mentorship'],
     imageUrl: '/img/agamiai_mentors/jubayer.jpg',
-    imagePlaceholderColor: 'from-blue-600 to-indigo-700'
+    imagePlaceholderColor: 'from-brand-600 to-brand-700'
   },
   {
     id: 'mentor-2',
@@ -66,7 +66,7 @@ export const MENTORS: MentorProfile[] = [
     specialization: 'Computer Science, Algorithms & Applied Machine Learning',
     tags: ['Computer Science', 'Machine Learning', 'Algorithms'],
     imageUrl: '/img/agamiai_mentors/adib.jpg',
-    imagePlaceholderColor: 'from-violet-600 to-purple-700'
+    imagePlaceholderColor: 'from-brand-600 to-brand-700'
   },
   {
     id: 'mentor-3',
@@ -76,7 +76,7 @@ export const MENTORS: MentorProfile[] = [
     specialization: 'Computational Biology & Applied AI in Healthcare',
     tags: ['Computational Biology', 'Machine Learning', 'Bioinformatics'],
     imageUrl: '/img/agamiai_mentors/Fayez_Ahmad.png',
-    imagePlaceholderColor: 'from-emerald-600 to-teal-700'
+    imagePlaceholderColor: 'from-emerald-600 to-brand-700'
   }
 ];
 

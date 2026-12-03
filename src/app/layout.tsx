@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import FacebookPixel from "@/components/layout/FacebookPixel";
@@ -7,10 +7,10 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
 
-const inter = Inter({
+const montserrat = Montserrat({
   subsets: ["latin"],
-  variable: "--font-inter",
-  weight: ["400", "500", "600", "700", "800", "900"],
+  variable: "--font-montserrat",
+  weight: ["400", "600", "700"],
   display: "swap",
 });
 
@@ -18,7 +18,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#090d16",
+  themeColor: "#226091",
 };
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://deepbioacademy.com";
@@ -83,8 +83,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={inter.variable}>
-      <body className="min-h-screen flex flex-col bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
+    <html lang="en" className={montserrat.variable}>
+      <body className="min-h-screen flex flex-col bg-white font-sans text-ink selection:bg-brand-600 selection:text-white">
         <Suspense fallback={null}>
           <FacebookPixel />
         </Suspense>

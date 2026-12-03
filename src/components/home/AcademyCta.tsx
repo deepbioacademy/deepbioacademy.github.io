@@ -3,14 +3,14 @@ import { ArrowRight, Sparkles, ShieldCheck } from "lucide-react";
 
 export default function AcademyCta() {
   return (
-    <section className="relative overflow-hidden py-20 bg-gradient-to-b from-slate-50 via-white to-blue-50/30 border-t border-slate-200/80 text-slate-900">
+    <section className="relative overflow-hidden py-20 bg-gradient-to-b from-slate-50 via-white to-brand-50/30 border-t border-slate-200/80 text-slate-900">
       {/* Background subtle glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-blue-100/50 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-brand-100/50 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
         
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+        <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
           <Sparkles className="w-3.5 h-3.5" /> Start Your Scientific Journey
         </div>
 
@@ -28,7 +28,7 @@ export default function AcademyCta() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
           <Link
             href="/apply"
-            className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 hover:from-blue-700 hover:via-indigo-700 hover:to-teal-700 text-white font-bold text-sm shadow-md shadow-blue-500/20 hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
+            className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
           >
             <span>Apply for Admissions</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -48,10 +48,10 @@ export default function AcademyCta() {
             <ShieldCheck className="w-4 h-4 text-emerald-600" /> Verified Certificate
           </span>
           <span className="flex items-center gap-1.5">
-            <ShieldCheck className="w-4 h-4 text-blue-600" /> Small Cohort Sizes
+            <ShieldCheck className="w-4 h-4 text-brand-600" /> Small Cohort Sizes
           </span>
           <span className="flex items-center gap-1.5">
-            <ShieldCheck className="w-4 h-4 text-teal-600" /> Direct 1-on-1 Mentorship
+            <ShieldCheck className="w-4 h-4 text-brand-600" /> Direct 1-on-1 Mentorship
           </span>
         </div>
       </div>

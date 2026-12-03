@@ -25,7 +25,7 @@ export function SectionHeading({
       )}
     >
       {eyebrow ? (
-        <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-blue-700 shadow-sm dark:border-blue-900/60 dark:bg-blue-950/40 dark:text-sky-300">
+        <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-700 shadow-sm dark:border-brand-900/60 dark:bg-brand-950/40 dark:text-brand-300">
           {eyebrow}
         </span>
       ) : null}

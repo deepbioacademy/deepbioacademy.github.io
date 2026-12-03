@@ -74,7 +74,7 @@ export default function Footer() {
               }}
               className="inline-flex items-center gap-2 hover:opacity-80 transition-opacity cursor-pointer"
             >
-              <Logo size={32} />
+              <Logo />
             </Link>
             <p className="text-sm text-slate-500 leading-relaxed pr-2">
               An intensive mentorship and research platform taking you from raw sequencing data to publication-ready research and AI discovery.
@@ -91,7 +91,7 @@ export default function Footer() {
                 href="https://mdjubayerhossain.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GlobeIcon size={17} className="text-slate-400" />
                 <span>Personal Website</span>
@@ -100,7 +100,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/hossainmj" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <LinkedInIcon size={17} className="text-slate-400" />
                 <span>LinkedIn</span>
@@ -109,7 +109,7 @@ export default function Footer() {
                 href="https://github.com/hossainlab" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GithubIcon size={17} className="text-slate-400" />
                 <span>GitHub</span>
@@ -118,7 +118,7 @@ export default function Footer() {
                 href="https://twitter.com/hossain_lab" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <TwitterIcon size={17} className="text-slate-400" />
                 <span>Twitter / X</span>
@@ -136,9 +136,9 @@ export default function Footer() {
                 href="https://deepbio.zulipchat.com/join/gubjsfqnqg7xssyqde4pur4w/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-blue-700 hover:text-blue-800 font-semibold transition-colors bg-blue-50/80 px-2.5 py-1.5 rounded-lg border border-blue-200/60 w-fit"
+                className="flex items-center gap-2.5 text-brand-700 hover:text-brand-800 font-semibold transition-colors bg-brand-50/80 px-2.5 py-1.5 rounded-lg border border-brand-200/60 w-fit"
               >
-                <svg width={16} height={16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="text-blue-600">
+                <svg width={16} height={16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="text-brand-600">
                   <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
                 </svg>
                 <span>Join Zulip Chat</span>
@@ -147,7 +147,7 @@ export default function Footer() {
                 href="https://deepbioacademy.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GlobeIcon size={17} className="text-slate-400" />
                 <span>Academy Website</span>
@@ -156,7 +156,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/company/deepbioacademy" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <LinkedInIcon size={17} className="text-slate-400" />
                 <span>LinkedIn</span>
@@ -165,7 +165,7 @@ export default function Footer() {
                 href="https://github.com/deepbioacademy" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GithubIcon size={17} className="text-slate-400" />
                 <span>GitHub</span>
@@ -174,7 +174,7 @@ export default function Footer() {
                 href="https://www.facebook.com/deepbioacademy" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <FacebookIcon size={17} className="text-slate-400" />
                 <span>Facebook</span>
@@ -192,7 +192,7 @@ export default function Footer() {
                 href="https://deepbioltd.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GlobeIcon size={17} className="text-slate-400" />
                 <span>Official Website</span>
@@ -201,7 +201,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/company/deepbioltd" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <LinkedInIcon size={17} className="text-slate-400" />
                 <span>LinkedIn</span>
@@ -210,7 +210,7 @@ export default function Footer() {
                 href="https://github.com/deepbioltd" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <GithubIcon size={17} className="text-slate-400" />
                 <span>GitHub</span>
@@ -219,7 +219,7 @@ export default function Footer() {
                 href="https://www.facebook.com/deepbioltd" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="flex items-center gap-2.5 text-slate-600 hover:text-blue-600 transition-colors"
+                className="flex items-center gap-2.5 text-slate-600 hover:text-brand-600 transition-colors"
               >
                 <FacebookIcon size={17} className="text-slate-400" />
                 <span>Facebook</span>
@@ -235,13 +235,13 @@ export default function Footer() {
             © {year} DeepBio Academy · All Rights Reserved
           </div>
           <div className="flex items-center gap-6">
-            <Link href="/alumni" className="hover:text-blue-600 transition-colors">
+            <Link href="/alumni" className="hover:text-brand-600 transition-colors">
               Alumni Network
             </Link>
-            <Link href="/policies" className="hover:text-blue-600 transition-colors">
+            <Link href="/policies" className="hover:text-brand-600 transition-colors">
               Privacy & Policies
             </Link>
-            <Link href="/apply" className="hover:text-blue-600 transition-colors font-semibold text-blue-700">
+            <Link href="/apply" className="hover:text-brand-600 transition-colors font-semibold text-brand-700">
               Admissions
             </Link>
           </div>

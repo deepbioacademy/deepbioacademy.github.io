@@ -505,11 +505,11 @@ function ResourceCard({ item }: { item: DataSourceItem | ResourceItem }) {
       href={item.url} 
       target="_blank" 
       rel="noopener noreferrer" 
-      className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:shadow-lg hover:border-slate-300 hover:-translate-y-1 transition-all flex flex-col justify-between group"
+      className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:shadow-lg hover:border-slate-300 transition-all flex flex-col justify-between group"
     >
       <div>
         <div className="flex items-start justify-between gap-3 mb-3">
-          <h3 className="font-bold text-base text-slate-900 group-hover:text-blue-700 transition-colors leading-snug">
+          <h3 className="font-bold text-base text-slate-900 group-hover:text-brand-700 transition-colors leading-snug">
             {item.name}
           </h3>
           <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200/60 flex-shrink-0">
@@ -529,7 +529,7 @@ function ResourceCard({ item }: { item: DataSourceItem | ResourceItem }) {
             </span>
           ))}
         </div>
-        <div className="flex items-center gap-1.5 text-xs font-bold text-blue-700 group-hover:underline">
+        <div className="flex items-center gap-1.5 text-xs font-bold text-brand-700 group-hover:underline">
           <span>Access Repository</span>
           <ExternalLink className="w-3.5 h-3.5" />
         </div>
@@ -562,13 +562,13 @@ export default function ResourcesPage() {
   const getGroupBadge = (group: ToolItem["group"]) => {
     switch (group) {
       case "bulk":
-        return "bg-blue-50 text-blue-700 border-blue-200/80";
+        return "bg-brand-50 text-brand-700 border-brand-200/80";
       case "single-cell":
-        return "bg-indigo-50 text-indigo-700 border-indigo-200/80";
+        return "bg-brand-50 text-brand-700 border-brand-200/80";
       case "drug-discovery":
-        return "bg-teal-50 text-teal-700 border-teal-200/80";
+        return "bg-brand-50 text-brand-700 border-brand-200/80";
       case "libraries":
-        return "bg-purple-50 text-purple-700 border-purple-200/80";
+        return "bg-brand-50 text-brand-700 border-brand-200/80";
       default:
         return "bg-slate-100 text-slate-700 border-slate-200";
     }
@@ -580,10 +580,10 @@ export default function ResourcesPage() {
         
         {/* Page Hero Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <Sparkles className="w-3.5 h-3.5" /> Comprehensive Resource &amp; Software Directory
           </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
             Curated Academic &amp; Computational Resources
           </h1>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
@@ -595,10 +595,10 @@ export default function ResourcesPage() {
         <section className="space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-slate-200/80">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-700">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-700">
                 <Wrench className="w-4 h-4" /> Essential Software &amp; Frameworks
               </div>
-              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                 Computational Biology &amp; AI Tools
               </h2>
             </div>
@@ -611,7 +611,7 @@ export default function ResourcesPage() {
                 placeholder="Search tools, categories, or goals..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 shadow-2xs"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-500 shadow-2xs"
               />
             </div>
           </div>
@@ -641,11 +641,11 @@ export default function ResourcesPage() {
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white rounded-2xl p-6 border-2 border-slate-200/90 shadow-2xs hover:shadow-xl hover:border-slate-300 hover:-translate-y-1 transition-all flex flex-col justify-between group"
+                className="bg-white rounded-2xl p-6 border-2 border-slate-200/90 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-3">
-                    <h3 className="text-lg font-black text-slate-900 group-hover:text-blue-700 transition-colors leading-tight">
+                    <h3 className="text-lg font-extrabold text-slate-900 group-hover:text-brand-700 transition-colors leading-tight">
                       {item.tool}
                     </h3>
                     <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-md border flex-shrink-0 ${getGroupBadge(item.group)}`}>
@@ -658,7 +658,7 @@ export default function ResourcesPage() {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700 group-hover:text-blue-800">
+                <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-700 group-hover:text-brand-800">
                   <span>Visit Official Documentation</span>
                   <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                 </div>
@@ -676,11 +676,11 @@ export default function ResourcesPage() {
         {/* Section 2: Bulk RNA-Seq Data Sources */}
         <section className="space-y-6 pt-6 border-t border-slate-200/80">
           <div className="flex items-center gap-3 pb-3 border-b border-slate-200/80">
-            <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 border border-blue-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
+            <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 border border-brand-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
               <Database className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 Bulk RNA-Seq Data Sources &amp; Repositories
               </h2>
               <p className="text-xs text-slate-500">Major public repositories for bulk transcriptomic datasets and clinical cancer cohorts</p>
@@ -696,11 +696,11 @@ export default function ResourcesPage() {
         {/* Section 3: Single-Cell Data Sources */}
         <section className="space-y-6 pt-6 border-t border-slate-200/80">
           <div className="flex items-center gap-3 pb-3 border-b border-slate-200/80">
-            <div className="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 border border-teal-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
+            <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 border border-brand-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
               <Activity className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 Single-Cell &amp; Spatial Omics Data Sources
               </h2>
               <p className="text-xs text-slate-500">Curated single-cell portals, cell marker databases, and tissue reference atlases</p>
@@ -720,7 +720,7 @@ export default function ResourcesPage() {
               <FlaskConical className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 Drug Discovery &amp; Structural Biology Data Sources
               </h2>
               <p className="text-xs text-slate-500">Chemical knowledgebases, 3D structural repositories, and binding affinity databases</p>
@@ -736,11 +736,11 @@ export default function ResourcesPage() {
         {/* Section 5: Tutorials & Best Practices */}
         <section className="space-y-6 pt-6 border-t border-slate-200/80">
           <div className="flex items-center gap-3 pb-3 border-b border-slate-200/80">
-            <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
+            <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 border border-brand-200/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
               <BookOpen className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 Learning Materials &amp; Best Practices
               </h2>
               <p className="text-xs text-slate-500">Community guides, official books, and verified standard workflows</p>
@@ -754,9 +754,9 @@ export default function ResourcesPage() {
         </section>
 
         {/* Section 6: DeepBio Zulip Community Chat */}
-        <section className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white shadow-xl relative overflow-hidden">
+        <section className="p-8 sm:p-10 rounded-2xl bg-slate-900 text-white shadow-xl relative overflow-hidden">
           <div className="max-w-3xl space-y-4 relative z-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-cyan-300 text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs font-bold uppercase tracking-wider">
               💬 Academic Discussion &amp; Mentorship Hub
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -770,7 +770,7 @@ export default function ResourcesPage() {
                 href="https://deepbio.zulipchat.com/join/gubjsfqnqg7xssyqde4pur4w/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition-all cursor-pointer"
+                className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-white hover:bg-brand-50 text-slate-900 font-bold text-sm shadow-lg transition-all cursor-pointer"
               >
                 <span>Join DeepBio Zulip Chat</span>
                 <ExternalLink className="w-4 h-4" />

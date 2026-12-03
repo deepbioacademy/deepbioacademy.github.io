@@ -339,28 +339,28 @@ export default function AlumniPage() {
     switch (program) {
       case 'BMP':
         return {
-          badge: 'bg-blue-50 text-blue-700 border-blue-200',
-          accentBorder: 'border-t-blue-600',
-          accentGradient: 'from-blue-600 to-indigo-600',
-          icon: <Dna className="w-3.5 h-3.5 text-blue-600 flex-shrink-0" />,
+          badge: 'bg-brand-50 text-brand-700 border-brand-200',
+          accentBorder: 'border-t-brand-600',
+          accentGradient: 'from-brand-600 to-brand-600',
+          icon: <Dna className="w-3.5 h-3.5 text-brand-600 flex-shrink-0" />,
           tagLabel: 'BMP',
           fullLabel: 'Bioinformatics Mentorship Program'
         };
       case 'AI Drug Discovery':
         return {
-          badge: 'bg-teal-50 text-teal-700 border-teal-200',
-          accentBorder: 'border-t-teal-600',
-          accentGradient: 'from-teal-600 to-emerald-600',
-          icon: <FlaskConical className="w-3.5 h-3.5 text-teal-600 flex-shrink-0" />,
+          badge: 'bg-brand-50 text-brand-700 border-brand-200',
+          accentBorder: 'border-t-brand-600',
+          accentGradient: 'from-brand-600 to-emerald-600',
+          icon: <FlaskConical className="w-3.5 h-3.5 text-brand-600 flex-shrink-0" />,
           tagLabel: 'AI Drug Discovery',
           fullLabel: 'Next-Gen Drug Discovery with AI'
         };
       case 'No-Code AI':
         return {
-          badge: 'bg-purple-50 text-purple-700 border-purple-200',
-          accentBorder: 'border-t-purple-600',
-          accentGradient: 'from-purple-600 to-indigo-600',
-          icon: <Bot className="w-3.5 h-3.5 text-purple-600 flex-shrink-0" />,
+          badge: 'bg-brand-50 text-brand-700 border-brand-200',
+          accentBorder: 'border-t-brand-600',
+          accentGradient: 'from-brand-600 to-brand-600',
+          icon: <Bot className="w-3.5 h-3.5 text-brand-600 flex-shrink-0" />,
           tagLabel: 'No-Code AI',
           fullLabel: 'No-Code & Agentic AI for Life Sciences'
         };
@@ -391,10 +391,10 @@ export default function AlumniPage() {
         
         {/* Page Hero Header */}
         <div className='text-center max-w-3xl mx-auto space-y-4'>
-          <div className='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs'>
+          <div className='inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600'>
             <GraduationCap className='w-4 h-4' /> Verified Alumni Network
           </div>
-          <h1 className='text-4xl sm:text-5xl font-black text-slate-900 tracking-tight'>
+          <h1 className='text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight'>
             DeepBio Alumni Directory
           </h1>
           <p className='text-base sm:text-lg text-slate-600 font-normal leading-relaxed'>
@@ -403,21 +403,21 @@ export default function AlumniPage() {
         </div>
 
         {/* Global Stats Grid */}
-        <div className='bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center'>
+        <div className='bg-white rounded-2xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center'>
           <div className='space-y-1'>
-            <h3 className='text-3xl sm:text-4xl font-black text-slate-900'>3,000+</h3>
+            <h3 className='text-3xl sm:text-4xl font-extrabold text-slate-900'>3,000+</h3>
             <p className='text-xs font-semibold text-slate-500 uppercase tracking-wider'>Trained Scholars</p>
           </div>
           <div className='space-y-1'>
-            <h3 className='text-3xl sm:text-4xl font-black text-blue-600'>20+</h3>
+            <h3 className='text-3xl sm:text-4xl font-extrabold text-brand-600'>20+</h3>
             <p className='text-xs font-semibold text-slate-500 uppercase tracking-wider'>Universities</p>
           </div>
           <div className='space-y-1'>
-            <h3 className='text-3xl sm:text-4xl font-black text-teal-600'>100+</h3>
+            <h3 className='text-3xl sm:text-4xl font-extrabold text-brand-600'>100+</h3>
             <p className='text-xs font-semibold text-slate-500 uppercase tracking-wider'>Research Datasets</p>
           </div>
           <div className='space-y-1'>
-            <h3 className='text-3xl sm:text-4xl font-black text-indigo-600'>100%</h3>
+            <h3 className='text-3xl sm:text-4xl font-extrabold text-brand-600'>100%</h3>
             <p className='text-xs font-semibold text-slate-500 uppercase tracking-wider'>Reproducible Code</p>
           </div>
         </div>
@@ -472,7 +472,7 @@ export default function AlumniPage() {
               placeholder='Search by name, university, dept, track...'
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className='w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 shadow-2xs'
+              className='w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-500 shadow-2xs'
             />
           </div>
 
@@ -482,7 +482,7 @@ export default function AlumniPage() {
         <div className='flex items-center justify-between text-xs text-slate-500 font-medium px-1'>
           <span>
             Showing <strong className='text-slate-800 font-bold'>{filteredAlumni.length}</strong> verified alumni
-            {selectedProgram !== 'All' && <span> enrolled in <strong className='text-blue-600 font-bold'>{selectedProgram}</strong></span>}
+            {selectedProgram !== 'All' && <span> enrolled in <strong className='text-brand-600 font-bold'>{selectedProgram}</strong></span>}
             {searchQuery && <span> matching &quot;{searchQuery}&quot;</span>}
           </span>
           {(selectedProgram !== 'All' || searchQuery) && (
@@ -491,7 +491,7 @@ export default function AlumniPage() {
                 setSelectedProgram('All');
                 setSearchQuery('');
               }}
-              className='text-blue-600 hover:underline font-bold cursor-pointer'
+              className='text-brand-600 hover:underline font-bold cursor-pointer'
             >
               Reset filters
             </button>
@@ -507,10 +507,9 @@ export default function AlumniPage() {
             return (
               <div
                 key={member.id}
-                className='bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden group'
+                className='bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden group'
               >
                 {/* Top Accent Strip */}
-                <div className={`h-1.5 w-full bg-gradient-to-r ${badgeConfig.accentGradient}`} />
 
                 <div className='p-6 flex-1 flex flex-col justify-between'>
                   <div>
@@ -544,13 +543,13 @@ export default function AlumniPage() {
                             <span>{badgeConfig.tagLabel}</span>
                           </span>
                           <span className='inline-flex items-center gap-1 text-[10px] font-bold text-slate-400'>
-                            <CheckCircle2 className='w-3.5 h-3.5 text-blue-600' />
+                            <CheckCircle2 className='w-3.5 h-3.5 text-brand-600' />
                             <span>Alumnus</span>
                           </span>
                         </div>
 
                         {/* Scholar Name */}
-                        <h3 className='font-extrabold text-base sm:text-lg text-slate-900 group-hover:text-blue-700 transition-colors leading-tight pt-1'>
+                        <h3 className='font-extrabold text-base sm:text-lg text-slate-900 group-hover:text-brand-700 transition-colors leading-tight pt-1'>
                           {member.name}
                         </h3>
 
@@ -562,7 +561,7 @@ export default function AlumniPage() {
                       
                       {/* University */}
                       <div className='flex items-start gap-2 text-slate-800 font-bold'>
-                        <Building2 className='w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5' />
+                        <Building2 className='w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5' />
                         <span className='leading-snug'>{member.university}</span>
                       </div>
 
@@ -585,7 +584,7 @@ export default function AlumniPage() {
                     {member.storySlug ? (
                       <Link
                         href={`/blog/${member.storySlug}`}
-                        className='px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-[11px] flex items-center gap-1 transition-colors flex-shrink-0'
+                        className='px-2.5 py-1 rounded-lg bg-brand-50 hover:bg-brand-100 text-brand-700 font-bold text-[11px] flex items-center gap-1 transition-colors flex-shrink-0'
                       >
                         <span>Read Story</span>
                         <ArrowRight className='w-3 h-3' />
@@ -604,14 +603,14 @@ export default function AlumniPage() {
         </div>
 
         {/* Bottom Admissions Banner */}
-        <div className='bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 rounded-3xl p-8 sm:p-12 text-white text-center space-y-5 shadow-xl shadow-blue-600/10'>
+        <div className='bg-slate-900 rounded-2xl p-8 sm:p-12 text-white text-center space-y-5 shadow-xl'>
           <div className='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold uppercase tracking-wider backdrop-blur-sm'>
-            <Sparkles className='w-3.5 h-3.5 text-cyan-300' /> Join the Network
+            <Sparkles className='w-3.5 h-3.5 text-brand-300' /> Join the Network
           </div>
-          <h2 className='text-2xl sm:text-4xl font-black tracking-tight'>
+          <h2 className='text-2xl sm:text-4xl font-extrabold tracking-tight'>
             Start Your Research Journey with DeepBio Academy
           </h2>
-          <p className='text-xs sm:text-sm text-blue-100 max-w-2xl mx-auto leading-relaxed'>
+          <p className='text-xs sm:text-sm text-brand-100 max-w-2xl mx-auto leading-relaxed'>
             Master publication-grade bioinformatics (BMP), AI-powered drug discovery, or no-code agentic AI workflows with hands-on mentor guidance.
           </p>
           <div className='pt-2 flex flex-col sm:flex-row items-center justify-center gap-3'>
@@ -625,7 +624,7 @@ export default function AlumniPage() {
 
             <Link
               href='/programs'
-              className='w-full sm:w-auto px-6 py-3.5 rounded-xl bg-blue-700/60 hover:bg-blue-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2'
+              className='w-full sm:w-auto px-6 py-3.5 rounded-xl bg-brand-700/60 hover:bg-brand-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2'
             >
               <span>Explore All 4 Programs</span>
             </Link>

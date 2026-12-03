@@ -19,11 +19,11 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
   const getProgramIcon = (id: string) => {
     switch (id) {
       case "bmp":
-        return <Dna className="w-5 h-5 text-blue-600" />;
+        return <Dna className="w-5 h-5 text-brand-600" />;
       case "drug-discovery":
-        return <FlaskConical className="w-5 h-5 text-teal-600" />;
+        return <FlaskConical className="w-5 h-5 text-brand-600" />;
       case "nocode-ai":
-        return <Bot className="w-5 h-5 text-purple-600" />;
+        return <Bot className="w-5 h-5 text-brand-600" />;
       case "agami-ai":
       case "youth-ai":
         return <GraduationCap className="w-5 h-5 text-pink-600" />;
@@ -35,27 +35,27 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
   const getCardAccent = (id: string) => {
     switch (id) {
       case "bmp":
-        return "bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500";
+        return "bg-brand-600";
       case "drug-discovery":
-        return "bg-gradient-to-r from-teal-600 via-cyan-600 to-emerald-500";
+        return "bg-brand-600";
       case "nocode-ai":
-        return "bg-gradient-to-r from-purple-600 via-indigo-600 to-blue-600";
+        return "bg-brand-600";
       case "agami-ai":
       case "youth-ai":
-        return "bg-gradient-to-r from-pink-600 via-rose-500 to-orange-400";
+        return "bg-rose-500";
       default:
-        return "bg-gradient-to-r from-slate-600 to-slate-400";
+        return "bg-slate-400";
     }
   };
 
   const getIconContainerStyle = (id: string) => {
     switch (id) {
       case "bmp":
-        return "bg-blue-50 text-blue-600 border-blue-200/80";
+        return "bg-brand-50 text-brand-600 border-brand-200/80";
       case "drug-discovery":
-        return "bg-teal-50 text-teal-600 border-teal-200/80";
+        return "bg-brand-50 text-brand-600 border-brand-200/80";
       case "nocode-ai":
-        return "bg-purple-50 text-purple-600 border-purple-200/80";
+        return "bg-brand-50 text-brand-600 border-brand-200/80";
       case "agami-ai":
       case "youth-ai":
         return "bg-pink-50 text-pink-600 border-pink-200/80";
@@ -85,8 +85,8 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
     }
     if (status.includes("Soon")) {
       return {
-        badgeStyle: "bg-indigo-50 text-indigo-700 border-indigo-200/90 shadow-2xs",
-        dotStyle: "bg-indigo-500",
+        badgeStyle: "bg-brand-50 text-brand-700 border-brand-200/90 shadow-2xs",
+        dotStyle: "bg-brand-500",
       };
     }
     return {
@@ -101,18 +101,18 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-bold uppercase tracking-wider shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" /> Start Your Own Journey
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
+            <Sparkles className="w-3.5 h-3.5 text-brand-600" /> Start Your Own Journey
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
             {currentAuthor ? (
               <>
-                Inspired by <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">{currentAuthor}&apos;s</span> Story?
+                Inspired by <span className="text-brand-600">{currentAuthor}&apos;s</span> Story?
               </>
             ) : (
               <>
-                Choose Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Research Track</span>
+                Choose Your <span className="text-brand-600">Research Track</span>
               </>
             )}
           </h2>
@@ -130,10 +130,9 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
             return (
               <div
                 key={prog.id}
-                className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
+                className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden group"
               >
                 {/* Accent Line */}
-                <div className={`h-1.5 w-full ${getCardAccent(prog.id)}`} />
 
                 <div className="p-6 flex-1 flex flex-col justify-between">
                   <div>
@@ -156,7 +155,7 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
                     </div>
 
                     {/* Program Title */}
-                    <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug mb-2">
+                    <h3 className="text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors leading-snug mb-2">
                       {prog.title}
                     </h3>
 
@@ -179,7 +178,7 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
                     <div className="space-y-2 border-t border-slate-100 pt-4 mb-6">
                       {prog.highlights.slice(0, 2).map((h, idx) => (
                         <div key={idx} className="flex items-start gap-2 text-xs text-slate-600">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-brand-600 flex-shrink-0 mt-0.5" />
                           <span className="line-clamp-2 leading-tight">{h}</span>
                         </div>
                       ))}
@@ -190,7 +189,7 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
                   <div className="space-y-2 pt-2 border-t border-slate-100">
                     <Link
                       href={prog.href}
-                      className="w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-colors shadow-xs group/btn"
+                      className="w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-brand-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-colors shadow-xs group/btn"
                     >
                       <span>View Curriculum</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform" />
@@ -225,10 +224,10 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
                     ) : (
                       <Link
                         href={prog.applyUrl}
-                        className="w-full py-2 px-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold text-xs flex items-center justify-center gap-1 border border-indigo-200 transition-colors"
+                        className="w-full py-2 px-3 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 font-semibold text-xs flex items-center justify-center gap-1 border border-brand-200 transition-colors"
                       >
                         <span>Pre-Register / Learn More</span>
-                        <ArrowUpRight className="w-3 h-3 text-indigo-500" />
+                        <ArrowUpRight className="w-3 h-3 text-brand-500" />
                       </Link>
                     )}
                   </div>
@@ -251,7 +250,7 @@ export default function BlogProgramsCTA({ currentAuthor }: BlogProgramsCTAProps)
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/programs"
-              className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors shadow-sm flex items-center gap-1.5"
+              className="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs transition-colors shadow-sm flex items-center gap-1.5"
             >
               <span>Explore All 4 Programs</span>
               <ArrowRight className="w-3.5 h-3.5" />

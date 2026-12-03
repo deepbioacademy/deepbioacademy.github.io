@@ -8,7 +8,7 @@ const solutions = [
     icon: "🔬",
     title: "Production-grade Nextflow pipelines",
     body: "Master reproducible bioinformatics with Nextflow. Learn to build and run production-ready pipelines that are standard in international research labs and industry settings.",
-    accent: "#2563eb",
+    accent: "#226091",
     tools: [
       { name: "Nextflow", logo: `${BASE}/img/logos/nextflow.png` },
       { name: "nf-core", logo: `${BASE}/img/logos/nf-core-logo.png` },
@@ -28,7 +28,7 @@ const solutions = [
     icon: "🤖",
     title: "AI-powered productivity",
     body: "Leverage Claude Code and Gemini CLI to accelerate your bioinformatics workflows. Learn to use LLMs responsibly for code generation, debugging, and data interpretation.",
-    accent: "#7c3aed",
+    accent: "#1a4c74",
     tools: [
       { name: "Claude AI", logo: `${BASE}/img/logos/claude_logo.jpg` },
       { name: "Google Gemini", logo: `${BASE}/img/logos/gemini-cli.jpg` },
@@ -48,7 +48,7 @@ const solutions = [
     icon: "📊",
     title: "Fluent R & Bioconductor",
     body: "Gain deep technical mastery in R and Bioconductor — the premier statistical environment for modern genomics. Master tidyverse, DESeq2, Seurat, and SpatialExperiment.",
-    accent: "#2563eb",
+    accent: "#226091",
     tools: [
       { name: "R Language", logo: "https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg" },
       { name: "Bioconductor", logo: `${BASE}/img/logos/bioconductor.png` },

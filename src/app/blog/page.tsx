@@ -4,7 +4,7 @@ import { getPublishedPosts, formatDate } from "@/lib/blog";
 import { Sparkles, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "Blog & Mentee Stories — DeepBio Academy",
+  title: "Blog & Mentee Stories",
   description: "Read inspiring stories, bioinformatics research journeys, and tutorials from DeepBio Academy fellows.",
 };
 
@@ -17,7 +17,7 @@ export default function BlogIndexPage() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-brand-100 text-brand-800 text-xs font-bold uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" /> Insights & Stories
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -34,7 +34,7 @@ export default function BlogIndexPage() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
+              className="group bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 {post.cover && (
@@ -72,7 +72,7 @@ export default function BlogIndexPage() {
                     )}
                   </div>
 
-                  <h2 className="text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors line-clamp-2">
+                  <h2 className="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition-colors line-clamp-2">
                     {post.title}
                   </h2>
 
@@ -83,7 +83,7 @@ export default function BlogIndexPage() {
               </div>
 
               <div className="px-6 pb-6 pt-2">
-                <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-600">
+                <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-600">
                   <div className="flex items-center gap-2">
                     {post.cover && (
                       <div className="relative w-6 h-6 rounded-full overflow-hidden border border-slate-200 flex-shrink-0">

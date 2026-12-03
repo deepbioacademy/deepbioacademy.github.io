@@ -35,7 +35,7 @@ export default function ResearchPublications() {
         
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-100 text-brand-800 text-xs font-bold uppercase tracking-wider">
               <FileText className="w-3.5 h-3.5" /> Real Scientific Impact
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
@@ -48,7 +48,7 @@ export default function ResearchPublications() {
 
           <Link
             href="/research"
-            className="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:text-blue-700 group"
+            className="inline-flex items-center gap-2 text-sm font-bold text-brand-600 hover:text-brand-700 group"
           >
             <span>Explore All Research Projects</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -63,7 +63,7 @@ export default function ResearchPublications() {
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between gap-2 text-xs">
-                  <span className="font-bold px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">
+                  <span className="font-bold px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200">
                     {paper.disease}
                   </span>
                   <span className="text-slate-400 font-medium">{paper.year}</span>
@@ -80,7 +80,7 @@ export default function ResearchPublications() {
 
               <div className="pt-4 mt-4 border-t border-slate-200 flex items-center justify-between text-xs">
                 <span className="font-semibold text-slate-600">{paper.journal}</span>
-                <span className="text-blue-600 font-bold">{paper.cohort}</span>
+                <span className="text-brand-600 font-bold">{paper.cohort}</span>
               </div>
             </div>
           ))}

@@ -37,7 +37,7 @@ export default async function BlogPostPage({
         <article className="max-w-3xl mx-auto px-6 lg:px-8 font-dm-sans">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:underline mb-8"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-brand-600 hover:underline mb-8"
           >
             ← All stories
           </Link>
@@ -47,7 +47,7 @@ export default async function BlogPostPage({
               {post.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="px-2 py-0.5 bg-indigo-50 text-indigo-600 text-[10px] font-bold rounded uppercase tracking-widest"
+                  className="px-2 py-0.5 bg-brand-50 text-brand-600 text-[10px] font-bold rounded uppercase tracking-widest"
                 >
                   {tag}
                 </span>
@@ -70,7 +70,7 @@ export default async function BlogPostPage({
                 />
               </div>
             ) : (
-              <div className="w-11 h-11 rounded-full bg-indigo-600/10 flex items-center justify-center text-indigo-600 font-bold text-sm flex-shrink-0">
+              <div className="w-11 h-11 rounded-full bg-brand-600/10 flex items-center justify-center text-brand-600 font-bold text-sm flex-shrink-0">
                 {post.author
                   .split(" ")
                   .slice(0, 2)

@@ -96,7 +96,7 @@ export default function BulkRnaSeqTutorial() {
       </section>
 
       <section id="next-steps" className="scroll-mt-32">
-        <div className="bg-gradient-to-br from-emerald-600 to-emerald-700 text-white p-10 rounded-2xl shadow-xl relative overflow-hidden">
+        <div className="bg-slate-900 text-white p-10 rounded-2xl shadow-xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
           
           <h2 className="text-3xl font-bold text-white mb-4 relative z-10">7. Master These Skills</h2>

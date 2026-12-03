@@ -4,14 +4,14 @@ export function About() {
   const features = [
     {
       icon: Cpu,
-      color: "bg-teal-100 text-teal-800",
+      color: "bg-brand-100 text-brand-800",
       title: "Cloud-First & Zero Local Setup",
       description:
         "Every session and assignment runs in Google Colab with free GPU acceleration. No expensive $5,000 workstations or broken Linux dependencies — start coding in minutes.",
     },
     {
       icon: ShieldCheck,
-      color: "bg-cyan-100 text-cyan-800",
+      color: "bg-brand-100 text-brand-800",
       title: "Cheminformatics & CADD Docking",
       description:
         "Master the industry standard: RDKit molecular graphs, ChEMBL/PubChem APIs, PDB active site preparation, and AutoDock Vina high-throughput virtual screening.",
@@ -36,8 +36,8 @@ export function About() {
     <section id="overview" className="py-16 sm:py-20 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-800 text-xs font-bold mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-teal-600" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs font-bold mb-3">
+            <Sparkles className="w-3.5 h-3.5 text-brand-600" />
             <span>DeepBio Educational Mission</span>
           </div>
 

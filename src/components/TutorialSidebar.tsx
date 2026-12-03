@@ -64,7 +64,7 @@ export default function TutorialSidebar({ sections }: TutorialSidebarProps) {
                 onClick={(e) => scrollToSection(e, section.id)}
                 className={`block pl-4 -ml-px border-l-2 py-1 transition-colors text-xs sm:text-sm ${
                   activeSection === section.id
-                    ? "text-blue-700 border-blue-600 font-bold"
+                    ? "text-brand-700 border-brand-600 font-bold"
                     : "text-slate-500 border-transparent hover:border-slate-400 hover:text-slate-900 font-medium"
                 }`}
               >

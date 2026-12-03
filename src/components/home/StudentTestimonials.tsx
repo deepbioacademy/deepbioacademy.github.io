@@ -46,17 +46,17 @@ export default function StudentTestimonials() {
           {testimonials.map((item, idx) => (
             <div
               key={idx}
-              className="p-8 rounded-3xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between hover:shadow-lg transition-all"
+              className="p-8 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between hover:shadow-lg transition-all"
             >
               <div className="space-y-4">
-                <Quote className="w-8 h-8 text-blue-400/40" />
+                <Quote className="w-8 h-8 text-brand-400/40" />
                 <p className="text-sm text-slate-700 leading-relaxed italic">
                   &ldquo;{item.quote}&rdquo;
                 </p>
               </div>
 
               <div className="pt-6 mt-6 border-t border-slate-200 flex items-center gap-3">
-                <div className="relative w-12 h-12 rounded-full overflow-hidden bg-slate-200 border-2 border-blue-100 flex-shrink-0">
+                <div className="relative w-12 h-12 rounded-full overflow-hidden bg-slate-200 border-2 border-brand-100 flex-shrink-0">
                   <Image
                     src={item.avatar}
                     alt={item.name}
@@ -70,7 +70,7 @@ export default function StudentTestimonials() {
                     {item.name}
                   </h4>
                   <p className="text-[11px] text-slate-500">{item.title}</p>
-                  <span className="inline-block text-[10px] font-semibold text-blue-600 mt-0.5">
+                  <span className="inline-block text-[10px] font-semibold text-brand-600 mt-0.5">
                     {item.program}
                   </span>
                 </div>

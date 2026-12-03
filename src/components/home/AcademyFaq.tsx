@@ -53,12 +53,12 @@ export default function AcademyFaq() {
             >
               <button
                 onClick={() => setOpenIdx(openIdx === i ? null : i)}
-                className="w-full p-6 text-left font-bold text-base text-slate-900 flex items-center justify-between gap-4 hover:text-blue-600 transition-colors"
+                className="w-full p-6 text-left font-bold text-base text-slate-900 flex items-center justify-between gap-4 hover:text-brand-600 transition-colors"
               >
                 <span>{faq.q}</span>
                 <ChevronDown
                   className={`w-5 h-5 text-slate-400 flex-shrink-0 transition-transform duration-200 ${
-                    openIdx === i ? "rotate-180 text-blue-600" : ""
+                    openIdx === i ? "rotate-180 text-brand-600" : ""
                   }`}
                 />
               </button>

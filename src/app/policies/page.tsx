@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: 'Academy Policies & Academic Standards — DeepBio Academy',
+  title: 'Academy Policies & Academic Standards',
   description: 'Official academic standards, research ethics, and policies applicable across all DeepBio Academy programs.',
 };
 
@@ -26,31 +26,31 @@ export default function PoliciesPage() {
   const raRequirements = [
     {
       step: '01',
-      icon: <GraduationCap className="w-5 h-5 text-blue-600" />,
+      icon: <GraduationCap className="w-5 h-5 text-brand-600" />,
       title: 'Academic Background',
       desc: 'Strong intrinsic motivation for computational biology and biomedical research, with clear plans for international MS/PhD applications or industry R&D positions.'
     },
     {
       step: '02',
-      icon: <ClipboardCheck className="w-5 h-5 text-teal-600" />,
+      icon: <ClipboardCheck className="w-5 h-5 text-brand-600" />,
       title: 'Program Completion',
       desc: 'Enrolled in or graduated from DeepBio Mentorship programs (BMP, Drug Discovery, or No-Code AI), demonstrating mastery of reproducible pipelines.'
     },
     {
       step: '03',
-      icon: <Clock className="w-5 h-5 text-indigo-600" />,
+      icon: <Clock className="w-5 h-5 text-brand-600" />,
       title: 'Time Commitment',
       desc: '15–20 hours per week devoted to reproducible coding and data analysis with scheduled weekly project milestones.'
     },
     {
       step: '04',
-      icon: <Calendar className="w-5 h-5 text-blue-600" />,
+      icon: <Calendar className="w-5 h-5 text-brand-600" />,
       title: 'Weekly Lab Standups',
       desc: 'Active participation in weekly online lab meetings (Sundays), presenting pipeline code, progress updates, and troubleshooting.'
     },
     {
       step: '05',
-      icon: <Users className="w-5 h-5 text-purple-600" />,
+      icon: <Users className="w-5 h-5 text-brand-600" />,
       title: 'Collaborative Mindset',
       desc: 'Proactive peer communication on GitHub and Discord, receptiveness to constructive feedback, and mutual respect during code reviews.'
     },
@@ -65,7 +65,7 @@ export default function PoliciesPage() {
   const policySections = [
     {
       id: 'conduct',
-      icon: <Users className="w-5 h-5 text-blue-600" />,
+      icon: <Users className="w-5 h-5 text-brand-600" />,
       title: 'Professional Conduct & Punctuality',
       points: [
         'Live Session Punctuality: Participants must attend all scheduled live mentoring sessions on time. Regular tardiness disrupts the collaborative workflow of the cohort.',
@@ -75,7 +75,7 @@ export default function PoliciesPage() {
     },
     {
       id: 'technical',
-      icon: <Clock className="w-5 h-5 text-indigo-600" />,
+      icon: <Clock className="w-5 h-5 text-brand-600" />,
       title: 'Technical Commitment & Workload',
       points: [
         'Dedicated Weekly Hours: Participants are expected to dedicate 10–15 hours per week toward independent pipeline execution, script debugging, and literature review.',
@@ -85,7 +85,7 @@ export default function PoliciesPage() {
     },
     {
       id: 'ethics',
-      icon: <Scale className="w-5 h-5 text-teal-600" />,
+      icon: <Scale className="w-5 h-5 text-brand-600" />,
       title: 'Publication & Authorship Ethics',
       points: [
         'ICMJE Authorship Guidelines: Authorship on mentor-led or collaborative lab manuscripts is strictly earned through significant intellectual and technical contribution, following international ICMJE standards.',
@@ -107,7 +107,7 @@ export default function PoliciesPage() {
     },
     {
       id: 'credentials',
-      icon: <Award className="w-5 h-5 text-purple-600" />,
+      icon: <Award className="w-5 h-5 text-brand-600" />,
       title: 'Program Completion & Certification',
       points: [
         'Graduation Requirements: Official DeepBio Academy Certificates of Completion are awarded only to participants who complete all core project milestones and maintain ≥ 80% attendance.',
@@ -132,10 +132,10 @@ export default function PoliciesPage() {
         
         {/* Page Hero Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <ShieldCheck className="w-4 h-4" /> Institutional Governance
           </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
             Academy Policies &amp; Academic Standards
           </h1>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
@@ -144,21 +144,21 @@ export default function PoliciesPage() {
         </div>
 
         {/* Core Principles Summary Banner */}
-        <div className="bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div className="bg-white rounded-2xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="space-y-1">
-            <h3 className="text-2xl font-black text-slate-900">Zero Plagiarism</h3>
+            <h3 className="text-2xl font-extrabold text-slate-900">Zero Plagiarism</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Strict Code of Ethics</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-2xl font-black text-blue-600">ICMJE Standards</h3>
+            <h3 className="text-2xl font-extrabold text-brand-600">ICMJE Standards</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Earned Authorship Only</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-2xl font-black text-teal-600">100% Open Code</h3>
+            <h3 className="text-2xl font-extrabold text-brand-600">100% Open Code</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Reproducible GitHub Portfolios</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-2xl font-black text-indigo-600">All 4 Programs</h3>
+            <h3 className="text-2xl font-extrabold text-brand-600">All 4 Programs</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Unified Quality Assurance</p>
           </div>
         </div>
@@ -166,8 +166,8 @@ export default function PoliciesPage() {
         {/* Section: General Academic Policies */}
         <section className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">General Regulations</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">General Regulations</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Universal Program Policies
             </h2>
             <p className="text-sm text-slate-600">
@@ -179,7 +179,7 @@ export default function PoliciesPage() {
             {policySections.map((sec) => (
               <div
                 key={sec.id}
-                className="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/90 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between space-y-6"
+                className="bg-white rounded-2xl p-7 sm:p-8 border border-slate-200/90 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between space-y-6"
               >
                 <div>
                   <div className="flex items-center gap-3 mb-4">
@@ -196,7 +196,7 @@ export default function PoliciesPage() {
                       const [prefix, ...rest] = point.split(': ');
                       return (
                         <li key={pIdx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                          <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                           <span>
                             <strong className="text-slate-900 font-semibold">{prefix}:</strong> {rest.join(': ')}
                           </span>
@@ -213,10 +213,10 @@ export default function PoliciesPage() {
         {/* Section: Research Assistant (RA) Recruitment & Lab Fellowship Policy */}
         <section className="space-y-8 pt-8 border-t border-slate-200/80">
           <div className="text-center max-w-3xl mx-auto space-y-3">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
               <Sparkles className="w-3.5 h-3.5" /> Advanced Lab Recruitment
             </div>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Research Assistant (RA) Recruitment Pathway
             </h2>
             <p className="text-base text-slate-600 font-normal leading-relaxed">
@@ -225,9 +225,9 @@ export default function PoliciesPage() {
           </div>
 
           {/* Mandatory Eligibility Box */}
-          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/90 shadow-sm max-w-4xl mx-auto space-y-6">
+          <div className="bg-white rounded-2xl p-8 sm:p-10 border border-slate-200/90 shadow-sm max-w-4xl mx-auto space-y-6">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 border border-blue-200/60 flex items-center justify-center flex-shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 border border-brand-200/60 flex items-center justify-center flex-shrink-0">
                 <AlertCircle className="w-5 h-5" />
               </div>
               <div>
@@ -238,7 +238,7 @@ export default function PoliciesPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center gap-4">
-                <span className="text-3xl font-black text-blue-600">≥ 85%</span>
+                <span className="text-3xl font-extrabold text-brand-600">≥ 85%</span>
                 <div>
                   <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider">Attendance Rate</h4>
                   <p className="text-xs text-slate-500">Mentoring session attendance</p>
@@ -246,7 +246,7 @@ export default function PoliciesPage() {
               </div>
 
               <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center gap-4">
-                <span className="text-3xl font-black text-teal-600">≥ 85%</span>
+                <span className="text-3xl font-extrabold text-brand-600">≥ 85%</span>
                 <div>
                   <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider">Project Execution</h4>
                   <p className="text-xs text-slate-500">Task &amp; pipeline completion rate</p>
@@ -285,11 +285,11 @@ export default function PoliciesPage() {
         </section>
 
         {/* Bottom Acknowledgment & CTA Banner */}
-        <div className="bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-600 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl shadow-blue-600/10">
-          <h2 className="text-2xl sm:text-4xl font-black tracking-tight">
+        <div className="bg-slate-900 rounded-2xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
+          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
             Ready to Begin with Clarity &amp; Confidence?
           </h2>
-          <p className="text-xs sm:text-sm text-blue-100 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xs sm:text-sm text-brand-100 max-w-2xl mx-auto leading-relaxed">
             By enrolling in any DeepBio Academy track, you join an international community committed to high-impact research, reproducible coding, and academic excellence.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5">
@@ -302,7 +302,7 @@ export default function PoliciesPage() {
             </Link>
             <Link
               href="/programs"
-              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-blue-700/60 hover:bg-blue-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-700/60 hover:bg-brand-700 text-white font-semibold text-xs border border-white/20 transition-all flex items-center justify-center gap-2"
             >
               <span>Explore All 4 Programs</span>
             </Link>

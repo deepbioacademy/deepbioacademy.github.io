@@ -5,7 +5,7 @@ export function Certificate() {
     <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-700 mb-3">
             <Award className="w-3.5 h-3.5" />
             <span>Official Credential</span>
           </div>
@@ -19,12 +19,12 @@ export function Certificate() {
           </p>
         </div>
 
-        <div className="relative mx-auto max-w-3xl rounded-3xl border border-slate-200/90 bg-gradient-to-b from-teal-50/40 via-white to-slate-50 p-2 sm:p-3 shadow-md">
+        <div className="relative mx-auto max-w-3xl rounded-2xl border border-slate-200/90 bg-gradient-to-b from-brand-50/40 via-white to-slate-50 p-2 sm:p-3 shadow-md">
           <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-8 sm:p-12 text-center shadow-xs">
             <div className="pointer-events-none absolute inset-4 rounded-xl border border-slate-100 sm:inset-6" />
 
             <div className="relative flex flex-col items-center">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600 text-white shadow-md shadow-teal-600/20">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-md">
                 <Dna className="w-7 h-7" />
               </div>
 
@@ -40,7 +40,7 @@ export function Certificate() {
                 This certifies that
               </p>
 
-              <p className="mt-1 text-xl sm:text-2xl font-extrabold text-teal-700">
+              <p className="mt-1 text-xl sm:text-2xl font-extrabold text-brand-700">
                 Your Name Here
               </p>
 

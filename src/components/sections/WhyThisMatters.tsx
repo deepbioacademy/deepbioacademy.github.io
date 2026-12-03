@@ -7,7 +7,7 @@ const cards = [
     label: "Strategic Roadmap",
     title: "A Career Path for Global Research",
     body: "Receive a complete bioinformatics roadmap tailored for career advancement in international academia and industry. Understand exactly what you need to master to be competitive in USA and European graduate programs.",
-    accent: "#2563eb",
+    accent: "#226091",
   },
   {
     num: "02",
@@ -21,7 +21,7 @@ const cards = [
     label: "Reproducible Portfolio",
     title: "GitHub-Ready Research Assets",
     body: "Build a complete, end-to-end research portfolio hosted on GitHub. Demonstrate your technical mastery with reproducible code, Nextflow pipelines, and production-grade visualizations to prospective supervisors and employers.",
-    accent: "#7c3aed",
+    accent: "#1a4c74",
   },
 ];
 
@@ -31,7 +31,7 @@ const ngsCards = [
     label: "Academia",
     title: "You understand the biology — take ownership of the data",
     body: "RNA-seq is now routine across labs of every scale, yet most researchers still outsource the analysis. No collaborator shares your depth of knowledge about experimental controls, design rationale, or underlying biology. Handling your own data leads to faster turnarounds and more hypothesis-driven, accurate findings.",
-    accent: "#2563eb",
+    accent: "#226091",
   },
   {
     num: "02",
@@ -45,7 +45,7 @@ const ngsCards = [
     label: "Career",
     title: "The field has shifted — computational literacy is now the floor",
     body: "NGS data spans every corner of life sciences today. Research groups without in-house analysis capability are waiting on collaborators, slipping on deadlines, and falling behind in competitive publication landscapes. Working fluently with sequencing data is no longer a differentiator — it's a baseline expectation.",
-    accent: "#7c3aed",
+    accent: "#1a4c74",
   },
 ];
 

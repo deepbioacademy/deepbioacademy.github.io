@@ -95,7 +95,7 @@ export default function ProgramDetails() {
         
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <Calendar className="w-3.5 h-3.5" />
             <span>COHORT LOGISTICS &amp; INVESTMENT</span>
           </div>
@@ -116,13 +116,13 @@ export default function ProgramDetails() {
             return (
               <div
                 key={detail.label}
-                className="flex items-start gap-4 rounded-2xl border border-slate-200/90 bg-white p-6 shadow-2xs hover:shadow-md hover:border-blue-300 transition-all group"
+                className="flex items-start gap-4 rounded-2xl border border-slate-200/90 bg-white p-6 shadow-2xs hover:shadow-md hover:border-brand-300 transition-all group"
               >
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-50 border border-blue-100 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 border border-brand-100 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-colors">
                   <Icon className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="block text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono">
+                  <span className="block text-[11px] font-bold uppercase tracking-wider text-slate-500">
                     {detail.label}
                   </span>
                   <span className="mt-1 block text-sm sm:text-base font-extrabold text-slate-900 leading-snug">

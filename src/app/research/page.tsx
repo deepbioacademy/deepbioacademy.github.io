@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Research Tracks & Computational Pipelines — DeepBio Academy",
+  title: "Research Tracks & Computational Pipelines",
   description: "Explore active research tracks in Cancer Genomics, Neurogenomics, and Next-Gen Drug Discovery with AI.",
 };
 
@@ -53,15 +53,15 @@ export default function ResearchPage() {
       title: "Harmonized Cancer Cell Atlas",
       tag: "Cancer Genomics",
       desc: "Constructing high-resolution single-cell atlases across 10+ cancer types using variational integration and CellTypist.",
-      icon: <Dna className="w-5 h-5 text-blue-600" />,
-      accent: "border-blue-200 bg-blue-50/40 text-blue-700"
+      icon: <Dna className="w-5 h-5 text-brand-600" />,
+      accent: "border-brand-200 bg-brand-50/40 text-brand-700"
     },
     {
       title: "Neurogenomics Reference Map",
       tag: "Neuroscience",
       desc: "Mapping cell-type-specific dysregulation in neurodegenerative disorders via cross-cohort single-cell harmonization.",
-      icon: <Brain className="w-5 h-5 text-indigo-600" />,
-      accent: "border-indigo-200 bg-indigo-50/40 text-indigo-700"
+      icon: <Brain className="w-5 h-5 text-brand-600" />,
+      accent: "border-brand-200 bg-brand-50/40 text-brand-700"
     },
     {
       title: "Pan-Cancer TME & Immune Profiling",
@@ -74,8 +74,8 @@ export default function ResearchPage() {
       title: "AI-Driven Molecular Therapeutics",
       tag: "Drug Discovery",
       desc: "Deploying graph neural networks and 100ns GROMACS solvent simulations to discover patient-specific therapeutic hit compounds.",
-      icon: <FlaskConical className="w-5 h-5 text-teal-600" />,
-      accent: "border-teal-200 bg-teal-50/40 text-teal-700"
+      icon: <FlaskConical className="w-5 h-5 text-brand-600" />,
+      accent: "border-brand-200 bg-brand-50/40 text-brand-700"
     }
   ];
 
@@ -85,10 +85,10 @@ export default function ResearchPage() {
         
         {/* Page Hero */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             <Microscope className="w-4 h-4" /> DeepBio Research Laboratories
           </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
             Real Scientific Discovery &amp; Computational Innovation
           </h1>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
@@ -97,21 +97,21 @@ export default function ResearchPage() {
         </div>
 
         {/* Impact Numbers Banner */}
-        <div className="bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div className="bg-white rounded-2xl p-8 border border-slate-200/90 shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-slate-900">3 Active</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900">3 Active</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Research Tracks</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-blue-600">100+</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">100+</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Datasets Harmonized</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-teal-600">100ns</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">100ns</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">GROMACS MD Simulations</p>
           </div>
           <div className="space-y-1">
-            <h3 className="text-3xl sm:text-4xl font-black text-indigo-600">100%</h3>
+            <h3 className="text-3xl sm:text-4xl font-extrabold text-brand-600">100%</h3>
             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Reproducible Pipelines</p>
           </div>
         </div>
@@ -119,8 +119,8 @@ export default function ResearchPage() {
         {/* Section: 3 Research Tracks */}
         <section className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Core Specializations</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Core Specializations</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Active Research Focus Tracks
             </h2>
             <p className="text-sm text-slate-600">
@@ -131,12 +131,12 @@ export default function ResearchPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
             {/* Track 1: Cancer Genomics */}
-            <div className="bg-white rounded-3xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all flex flex-col justify-between border-t-4 border-t-blue-600 group">
+            <div className="bg-white rounded-2xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group">
               <div>
-                <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 border border-blue-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                <div className="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 border border-brand-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                   <Dna className="w-6 h-6" />
                 </div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-100">
                   Track 01
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900 mt-3 mb-3 leading-snug">
@@ -148,19 +148,19 @@ export default function ResearchPage() {
 
                 <div className="space-y-2.5 pt-4 border-t border-slate-100 mb-6">
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Tumor subtype classification via bulk &amp; single-cell RNA-Seq</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Survival modeling with multi-omics risk scores</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Immune cell deconvolution &amp; TME profiling</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Drug sensitivity prediction using ML/DL pipelines</span>
                   </div>
                 </div>
@@ -176,12 +176,12 @@ export default function ResearchPage() {
             </div>
 
             {/* Track 2: Neurogenomics */}
-            <div className="bg-white rounded-3xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all flex flex-col justify-between border-t-4 border-t-indigo-600 group">
+            <div className="bg-white rounded-2xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group">
               <div>
-                <div className="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-700 border border-indigo-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                <div className="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 border border-brand-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                   <Brain className="w-6 h-6" />
                 </div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-md border border-indigo-100">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-100">
                   Track 02
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900 mt-3 mb-3 leading-snug">
@@ -193,19 +193,19 @@ export default function ResearchPage() {
 
                 <div className="space-y-2.5 pt-4 border-t border-slate-100 mb-6">
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-indigo-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Single-cell atlas construction of human brain regions</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-indigo-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Differential expression &amp; pathway analysis</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-indigo-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Gene regulatory network inference (SCENIC)</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-indigo-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Cross-disorder comparative transcriptomics</span>
                   </div>
                 </div>
@@ -221,12 +221,12 @@ export default function ResearchPage() {
             </div>
 
             {/* Track 3: Drug Discovery */}
-            <div className="bg-white rounded-3xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all flex flex-col justify-between border-t-4 border-t-teal-600 group">
+            <div className="bg-white rounded-2xl p-8 border-2 border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between group">
               <div>
-                <div className="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 border border-teal-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                <div className="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 border border-brand-200/80 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
                   <FlaskConical className="w-6 h-6" />
                 </div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-md border border-teal-100">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-100">
                   Track 03
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900 mt-3 mb-3 leading-snug">
@@ -238,19 +238,19 @@ export default function ResearchPage() {
 
                 <div className="space-y-2.5 pt-4 border-t border-slate-100 mb-6">
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>High-throughput virtual screening &amp; AutoDock Vina</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>100ns GROMACS solvent simulations &amp; RMSD/RMSF curves</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Cheminformatics with RDKit &amp; ChEMBL mining</span>
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-teal-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
                     <span>Deep learning (GNNs) for bioactivity &amp; ADMET safety</span>
                   </div>
                 </div>
@@ -269,10 +269,10 @@ export default function ResearchPage() {
         </section>
 
         {/* Section: Active Initiatives Grid */}
-        <section className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-sm space-y-8">
+        <section className="bg-white rounded-2xl p-8 sm:p-12 border border-slate-200/90 shadow-sm space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Ongoing Projects</p>
-            <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Ongoing Projects</p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               Active Lab Research Initiatives
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
@@ -296,7 +296,7 @@ export default function ResearchPage() {
                     </span>
                   </div>
 
-                  <h3 className="font-bold text-base text-slate-900 group-hover:text-blue-700 transition-colors mb-2 leading-snug">
+                  <h3 className="font-bold text-base text-slate-900 group-hover:text-brand-700 transition-colors mb-2 leading-snug">
                     {proj.title}
                   </h3>
 
@@ -312,8 +312,8 @@ export default function ResearchPage() {
         {/* Section: Core Computational Workflows */}
         <section className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Standard Operating Procedures</p>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Standard Operating Procedures</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Core Computational Workflows
             </h2>
             <p className="text-sm text-slate-600">
@@ -328,7 +328,7 @@ export default function ResearchPage() {
                 className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all flex flex-col md:flex-row md:items-center justify-between gap-6"
               >
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 border border-blue-200/60 font-black text-base flex items-center justify-center flex-shrink-0 shadow-2xs">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 border border-brand-200/60 font-extrabold text-base flex items-center justify-center flex-shrink-0 shadow-2xs">
                     {wf.num}
                   </div>
                   <div>

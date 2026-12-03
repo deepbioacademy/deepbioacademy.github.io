@@ -4,27 +4,27 @@ export default function WhatYouWillLearn() {
   const pillars = [
     {
       icon: Terminal,
-      accent: "text-blue-600",
-      accentBg: "bg-blue-50 border-blue-200",
-      topBorder: "border-t-blue-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       pill: "The Core Foundation",
       title: "Technical Foundation: Linux, Python + R",
       desc: "Learn to navigate the command line with confidence, write Python parsing scripts, and code statistical R analyses. You'll master environment setup, file handling, and data visualization from scratch.",
     },
     {
       icon: Dna,
-      accent: "text-teal-600",
-      accentBg: "bg-teal-50 border-teal-200",
-      topBorder: "border-t-teal-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       pill: "Tissue-Level Profiling",
       title: "Bulk Transcriptomics",
       desc: "Discover which genes turn on or off in diseases like cancer. You'll take raw sequencing reads, quantify gene expression, find altered pathways, and combine multiple datasets into a powerful meta-analysis.",
     },
     {
       icon: Sparkles,
-      accent: "text-indigo-600",
-      accentBg: "bg-indigo-50 border-indigo-200",
-      topBorder: "border-t-indigo-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       pill: "Single-Cell Resolution",
       title: "Single-Cell Transcriptomics",
       desc: "Zoom inside tissue to study thousands of cells individually. You'll isolate cell types, discover rare immune cell populations, and trace how cell states change during disease development.",
@@ -40,9 +40,9 @@ export default function WhatYouWillLearn() {
     },
     {
       icon: Cpu,
-      accent: "text-purple-600",
-      accentBg: "bg-purple-50 border-purple-200",
-      topBorder: "border-t-purple-500",
+      accent: "text-brand-600",
+      accentBg: "bg-brand-50 border-brand-200",
+      topBorder: "border-t-brand-500",
       pill: "Modern Bio-AI",
       title: "AI in Computational Biology",
       desc: "Master machine learning and deep learning for biological data. Learn FAIR data principles, feature engineering, predictive modeling, and agentic AI workflows for life sciences.",
@@ -55,12 +55,12 @@ export default function WhatYouWillLearn() {
         
         {/* Header Block */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-mono font-bold uppercase tracking-widest">
+          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
             CORE PILLARS
           </div>
           
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight">
-            What You&apos;ll <span className="text-blue-600">Learn</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight">
+            What You&apos;ll <span className="text-brand-600">Learn</span>
           </h2>
           
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto">
@@ -75,20 +75,20 @@ export default function WhatYouWillLearn() {
             return (
               <div
                 key={i}
-                className={`bg-white rounded-3xl p-6 border border-slate-200 shadow-sm ${p.topBorder} border-t-4 flex flex-col justify-start space-y-4 hover:-translate-y-1.5 hover:shadow-xl hover:border-slate-300 transition-all duration-300 group`}
+                className={`bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-start space-y-4 hover:shadow-md hover:border-slate-300 transition-all duration-300 group`}
               >
                 {/* Icon & Pill */}
                 <div className="flex items-center justify-between">
                   <div className={`w-10 h-10 rounded-2xl ${p.accentBg} border flex items-center justify-center ${p.accent} shadow-2xs`}>
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="text-[11px] font-semibold text-slate-500 font-mono tracking-tight">
+                  <span className="text-[11px] font-semibold text-slate-500 tracking-tight">
                     {p.pill}
                   </span>
                 </div>
 
                 {/* Title */}
-                <h3 className="text-base font-bold text-slate-950 tracking-tight group-hover:text-blue-600 transition-colors leading-snug">
+                <h3 className="text-base font-bold text-slate-950 tracking-tight group-hover:text-brand-600 transition-colors leading-snug">
                   {p.title}
                 </h3>
 
