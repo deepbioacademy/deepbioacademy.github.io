@@ -3,6 +3,7 @@ import { Montserrat } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import FacebookPixel from "@/components/layout/FacebookPixel";
+import GoogleTagManager from "@/components/layout/GoogleTagManager";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
@@ -88,6 +89,7 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <FacebookPixel />
         </Suspense>
+        <GoogleTagManager />
         <SmoothScroll />
         <Navbar />
         <main className="flex-1 flex flex-col">{children}</main>

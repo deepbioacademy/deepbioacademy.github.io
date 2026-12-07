@@ -3,14 +3,30 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 
+const BMP_APPS_SCRIPT_URL =
+  process.env.NEXT_PUBLIC_BMP_APPS_SCRIPT_URL ||
+  "https://script.google.com/macros/s/AKfycbxwu5X0SbE6ODDomRtT6qD5KjbACRQPFmleDXdMu2gFbJKYxc1nkpmcpZBbH6Qj0g4/exec";
+
+// Ad click IDs + UTM params, kept in sessionStorage so they survive in-site navigation before submit.
+const ATTRIBUTION_KEYS = ["gclid", "gbraid", "wbraid", "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
+
 export default function RegisterForm() {
   const [pending, setPending] = useState(false);
   const [success, setSuccess] = useState(false);
   const [agreed, setAgreed] = useState(false);
+  const [error, setError] = useState(false);
   const leadFired = useRef(false);
 
   // Fire ViewContent when user reaches the apply form — helps Facebook optimize for intent.
   // Pixel script loads afterInteractive, so fbq may not exist on first mount — retry until ready.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    for (const key of ATTRIBUTION_KEYS) {
+      const value = params.get(key);
+      if (value) sessionStorage.setItem(`attr_${key}`, value);
+    }
+  }, []);
+
   useEffect(() => {
     let tries = 0;
     const fire = () => {
@@ -30,6 +46,7 @@ export default function RegisterForm() {
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setPending(true);
+    setError(false);
 
     const formData = new FormData(e.currentTarget);
     const data = Object.fromEntries(formData.entries()) as Record<string, string>;
@@ -45,9 +62,14 @@ export default function RegisterForm() {
     data.fb_fbp = getCookie('_fbp');
     data.fb_fbc = getCookie('_fbc');
     data.fb_user_agent = navigator.userAgent;
+    data.program = "bmp";
+    data.cohort = "Cohort 04";
+    for (const key of ATTRIBUTION_KEYS) {
+      data[key] = sessionStorage.getItem(`attr_${key}`) || "";
+    }
 
     try {
-      await fetch("https://script.google.com/macros/s/AKfycbxwu5X0SbE6ODDomRtT6qD5KjbACRQPFmleDXdMu2gFbJKYxc1nkpmcpZBbH6Qj0g4/exec", {
+      await fetch(BMP_APPS_SCRIPT_URL, {
         method: "POST",
         mode: "no-cors", // Required for Google Apps Script
         headers: {
@@ -60,10 +82,19 @@ export default function RegisterForm() {
       if (!leadFired.current) {
         if (typeof window !== 'undefined' && (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq) {
           (window as unknown as { fbq: (...args: unknown[]) => void }).fbq('track', 'Lead', {
-            content_name: 'BMP Cohort 02 Application',
+            content_name: 'BMP Cohort 04 Application',
             content_category: 'Mentorship',
           }, { eventID });
         }
+        // Google Ads conversion fires from GTM on this event; user_data feeds enhanced conversions.
+        const w = window as unknown as { dataLayer?: Record<string, unknown>[] };
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({
+          event: "generate_lead",
+          program: "bmp",
+          cohort: "Cohort 04",
+          user_data: { email: data.email, phone_number: data.phone },
+        });
         leadFired.current = true;
       }
 
@@ -73,7 +104,7 @@ export default function RegisterForm() {
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (error) {
       console.error("Form submission error:", error);
-      alert("There was an error submitting your application. Please try again or contact us directly.");
+      setError(true);
     } finally {
       setPending(false);
     }
@@ -85,7 +116,7 @@ export default function RegisterForm() {
         <div className="reg-success-icon">✓</div>
         <h2 className="reg-success-title">Application Received</h2>
         <p className="reg-success-text">
-          Thank you for applying to the Bioinformatics Mentorship Program (Cohort 02). 
+          Thank you for applying to the Bioinformatics Mentorship Program (Cohort 04). 
           Our team will review your research interests and academic background within 7 days.
         </p>
         <p className="reg-success-next">
@@ -175,6 +206,11 @@ export default function RegisterForm() {
             I have read and agree to the <Link href="/policies" target="_blank" className="reg-policy-link">Mentorship Policies</Link>, including the 12-week commitment and ethical standards.
           </span>
         </label>
+        {error && (
+          <p role="alert" className="text-sm text-red-600">
+            There was an error submitting your application. Please try again or contact us directly.
+          </p>
+        )}
         <button type="submit" disabled={pending || !agreed} className="reg-submit-btn">
           {pending ? "Processing Application..." : "Submit Application →"}
         </button>
