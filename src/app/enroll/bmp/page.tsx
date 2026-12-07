@@ -53,8 +53,8 @@ export default function EnrollBmpPage() {
         </div>
 
         <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
-          <h2 className="text-2xl font-extrabold text-slate-900 mb-1">Apply for Cohort 04</h2>
-          <p className="text-sm text-slate-600 mb-6">Takes about 3 minutes. We review applications within 7 days.</p>
+          <h2 className="text-2xl font-extrabold text-slate-900 mb-1">Enroll in Cohort 04</h2>
+          <p className="text-sm text-slate-600 mb-6">Fill in your details, pay 510 BDT via bKash, and enter your Transaction ID. We verify payments within 48–72 hours.</p>
           <RegisterForm />
         </div>
       </div>
