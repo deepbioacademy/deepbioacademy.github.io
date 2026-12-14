@@ -285,22 +285,10 @@ export default function Navbar() {
               <span>Research Labs</span>
               <ArrowUpRight className="w-3.5 h-3.5 opacity-70" />
             </a>
-            <Link
-              href="/apply"
-              className="px-5 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition-colors"
-            >
-              Apply Now
-            </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-2 lg:hidden">
-            <Link
-              href="/apply"
-              className="px-3 py-1.5 rounded-lg bg-brand-600 text-white text-xs font-semibold"
-            >
-              Apply
-            </Link>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
