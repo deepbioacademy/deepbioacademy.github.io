@@ -12,6 +12,119 @@ type Mentee = {
 };
 
 const mentees: Mentee[] = [
+  // BMP Cohort 02 — only respondents who gave written permission to be featured
+  {
+    name: "Sayma Anjum Sujana",
+    university: "Independent University, Bangladesh (IUB)",
+    department: "Biochemistry & Biotechnology",
+    photo: "/img/Mentees_Photo/bmp-c02-sayma-anjum-sujana.jpg",
+    quote:
+      "Before joining this mentorship, I had a basic understanding of bioinformatics, but I did not know how to effectively apply it in real research. Over the past two months, I have learned not only how to work with bioinformatics tools and workflows, but also how to troubleshoot problems and overcome challenges that commonly arise during research. This mentorship has significantly improved my research skills, problem-solving abilities, and confidence in working independently.",
+  },
+  {
+    name: "Mantuka Masnoon Umama",
+    university: "North South University",
+    department: "Microbiology",
+    photo: "/img/Mentees_Photo/bmp-c02-mantuka-masnoon-umama.jpg",
+    quote:
+      "I never would have guessed how much this mentorship program has taught me. It gave me insightful advice on research methods, data analysis, scientific reasoning, and how to tackle problems more methodically. Overall, this mentorship played an important role in building my research skills and professional confidence.",
+  },
+  {
+    name: "Md Sohel Rahman",
+    university: "Gazipur Agricultural University",
+    department: "Faculty of Veterinary Medicine and Animal Science",
+    photo: "/img/Mentees_Photo/bmp-c02-sohel-rahman.jpg",
+    quote:
+      "I’m grateful to have been a part of BMP Cohort 2, where I had the opportunity to learn bioinformatics in a structured and practical way. The course was well organized, informative, and engaging.",
+  },
+  {
+    name: "Sharfuddin Safin",
+    university: "Islamic University, Kushtia",
+    department: "Biomedical Engineering",
+    photo: "/img/Mentees_Photo/bmp-c02-sharfuddin-safin.jpg",
+    quote:
+      "The journey from superficial \"click-and-run\" software to genuine computational literacy is one of the most rewarding transitions a researcher can make. By moving into coding, handling raw sequencing data, and understanding normalization, differential expression, and biological interpretation from the ground up, you gain the autonomy to ask real scientific questions and validate your own results. A massive and well-deserved thank you goes out to Jubayer Hossain bhai for his exceptional mentorship, dedication, and guidance throughout BMP Cohort 2.",
+  },
+  {
+    name: "Suprokash Chakra Borty",
+    university: "Khwaja Yunus Ali University",
+    department: "Biochemistry and Biotechnology",
+    photo: "/img/Mentees_Photo/bmp-c02-suprokash-chakra-borty.jpg",
+    quote:
+      "This mentorship helped me realize the current scenario of the Bioinformatics World and also drove me towards that path through skill-based learning.",
+  },
+  {
+    name: "Tamanna Dilshad Phul",
+    university: "American International University-Bangladesh",
+    department: "Computer Science and Engineering",
+    photo: "/img/Mentees_Photo/bmp-c02-tamanna-dilshad-phul.jpg",
+    quote:
+      "The mentorship helped me understand bioinformatics concepts better, improve skills and gain confidence in exploring future career opportunities in this field.",
+  },
+  {
+    name: "Tanvir Ahmed",
+    university: "Government Unani and Ayurvedic Medical College, Dhaka",
+    department: "Ayurvedic Medicine and Surgery",
+    photo: "/img/Mentees_Photo/bmp-c02-tanvir-ahmed.jpg",
+    quote:
+      "One of the most valuable aspects of this mentorship has been how complex topics are explained in a structured, practical manner. The mentoring style has encouraged me not only to learn tools and follow steps, but also to understand the logic behind bioinformatics workflows and approach problems more independently.",
+  },
+  {
+    name: "Farah Ulfat",
+    university: "University of Rajshahi",
+    department: "Genetic Engineering and Biotechnology",
+    photo: "/img/Mentees_Photo/bmp-c02-farah-ulfat.jpg",
+    quote:
+      "The bioinformatics program experience has been very valuable for my research and career development. My mentor’s advice helped me approach research problems more systematically and build confidence in working independently. I gained clearer direction about the skills I should develop and how I can prepare myself for future research opportunities.",
+  },
+  {
+    name: "Tasnim Haque Achal",
+    university: "BRAC University",
+    department: "Biotechnology",
+    photo: "/img/Mentees_Photo/bmp-c02-tasnim-haque-achal.jpg",
+    quote:
+      "The sessions and resources have helped me understand bioinformatics concepts and workflows more clearly. I especially appreciate the practical guidance and the opportunity to learn through hands-on tasks.",
+  },
+  {
+    name: "Sumaya Khan Mifty",
+    university: "Dhaka Medical College",
+    department: "Medicine",
+    photo: "/img/Mentees_Photo/bmp-c02-sumaya-khan-mifty.jpg",
+    quote:
+      "The biggest challenge was to learn the ABCs of RNA-seq analysis, and I can say that the BMP mentorship has successfully demonstrated that. The mentorship helped me understand a complex field in a structured and practical way, and it gave me the confidence to explore RNA-seq analysis further in my own research.",
+  },
+  {
+    name: "Shirajum Munira Oyshi",
+    university: "University of Dhaka",
+    department: "Statistics",
+    photo: "/img/Mentees_Photo/bmp-c02-shirajum-munira-oyshi.jpg",
+    quote:
+      "It was such an overwhelming experience. I acquired knowledge which was also implemented by the project. And the guidance and support of Jubayer vai is tremendous. He helped us in every possible way and luckily my project teammates were so co-operative.",
+  },
+  {
+    name: "Ahmed Nabil",
+    university: "BRAC University",
+    department: "Biotechnology",
+    photo: "/img/Mentees_Photo/bmp-c02-ahmed-nabil.jpg",
+    quote:
+      "I had previous experience with bioinformatics related projects and pipelines. But, this specific training program made me more acquainted with different branches of the field. The assignments given were specifically designed to build our understanding and foundation of the subject matter in hand. All in all, it focused on both the trainee's skills and academic goals.",
+  },
+  {
+    name: "Mahabubur Rahman",
+    university: "NSU & NU",
+    department: "Public Health, Biochemistry",
+    photo: "/img/Mentees_Photo/bmp-c02-mahabubur-rahman.png",
+    quote:
+      "What I valued most was that you didn't just give answers; you pushed us to think. In bulk RNA-seq, I learned to build a complete, reproducible pipeline, from DESeq2 with SVA batch correction to cross-cohort meta-analysis, pathway enrichment, and PPI network analysis. That experience grew into my ASD transcriptomic meta-analysis project, which I'm now developing into a manuscript. The peer review and rebuttal process was a highlight. It felt like real science and changed how I critique my own work.",
+  },
+  {
+    name: "Khadija Al Ferdous",
+    university: "Hajee Mohammad Danesh Science and Technology University",
+    department: "Anatomy and Histology",
+    photo: "/img/Mentees_Photo/bmp-c02-khadija-al-ferdous.jpg",
+    quote:
+      "Enrolling in this basic bioinformatics course was one of the best decisions I’ve made. I started with no background in data analysis or interpretation, but the course broke down complex topics into clear, actionable skills. Now I am dealing with my own research data confidently.",
+  },
   {
     name: "Kulsuma Bahar Bethi",
     university: "University of Dhaka",
@@ -254,7 +367,7 @@ export default function MenteesFeedback() {
         <p className="mf-eyebrow">Mentee Testimonials</p>
         <h2 className="mf-heading">Mentee Feedback</h2>
         <p className="mf-subtext">
-          Direct feedback from mentees across 12+ universities who transformed their research.
+          Direct feedback from mentees across 20+ universities who transformed their research.
         </p>
       </div>
 

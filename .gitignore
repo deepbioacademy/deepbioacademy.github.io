@@ -108,3 +108,6 @@ desktop.ini
 *.sublime-project
 *.sublime-workspace
 
+
+# Raw form export: contains mentee emails and responses without publishing consent
+public/Mentees Feedback*/

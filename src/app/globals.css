@@ -2756,7 +2756,7 @@ body {
   display: flex;
   align-items: stretch;
   width: max-content;
-  animation: scrollLeft 60s linear infinite;
+  animation: scrollLeft 110s linear infinite;
 }
 
 .mf-scroll-left:hover { animation-play-state: paused; }
@@ -2765,7 +2765,7 @@ body {
   display: flex;
   align-items: stretch;
   width: max-content;
-  animation: scrollRight 55s linear infinite;
+  animation: scrollRight 100s linear infinite;
 }
 
 .mf-scroll-right:hover { animation-play-state: paused; }
