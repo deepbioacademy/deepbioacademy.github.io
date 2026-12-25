@@ -15,6 +15,27 @@ import {
   ArrowUpRight 
 } from "lucide-react";
 
+const SECTIONS = [
+  {
+    id: "programs",
+    Icon: Dna,
+    eyebrow: "Research Pathways",
+    title: "Bioinformatics Programs",
+    description:
+      "From raw sequencing FASTQ analysis to molecular docking and dynamics — hands-on research training for life scientists.",
+    programIds: ["bmp", "drug-discovery"],
+  },
+  {
+    id: "ai-programs",
+    Icon: Bot,
+    eyebrow: "AI Pathways",
+    title: "AI Programs",
+    description:
+      "For school and college students: from a first line of Python to your own AI research.",
+    programIds: ["ai-scholars", "ai-research-lab", "ai-fellowship", "deep-dive-ai-medicine"], // "nocode-ai" hidden from home for now; add the id back to show it
+  },
+];
+
 export default function ProgramsShowcase() {
   const getProgramIcon = (id: string) => {
     switch (id) {
@@ -23,6 +44,10 @@ export default function ProgramsShowcase() {
       case "drug-discovery":
         return <FlaskConical className="w-6 h-6 text-brand-700" />;
       case "nocode-ai":
+      case "ai-scholars":
+      case "ai-research-lab":
+      case "ai-fellowship":
+      case "deep-dive-ai-medicine":
         return <Bot className="w-6 h-6 text-brand-700" />;
       case "agami-ai":
       case "youth-ai":
@@ -39,6 +64,10 @@ export default function ProgramsShowcase() {
       case "drug-discovery":
         return "bg-brand-600";
       case "nocode-ai":
+      case "ai-scholars":
+      case "ai-research-lab":
+      case "ai-fellowship":
+      case "deep-dive-ai-medicine":
         return "bg-brand-600";
       case "agami-ai":
       case "youth-ai":
@@ -55,6 +84,10 @@ export default function ProgramsShowcase() {
       case "drug-discovery":
         return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "nocode-ai":
+      case "ai-scholars":
+      case "ai-research-lab":
+      case "ai-fellowship":
+      case "deep-dive-ai-medicine":
         return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "agami-ai":
       case "youth-ai":
@@ -96,25 +129,27 @@ export default function ProgramsShowcase() {
   };
 
   return (
-    <section id="programs" className="py-20 bg-slate-50/70 border-b border-slate-200/80">
+    <>
+    {SECTIONS.map(({ id, Icon, eyebrow, title, description, programIds }) => (
+    <section key={id} id={id} className="py-20 bg-slate-50/70 border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
-            <Sparkles className="w-3.5 h-3.5" /> Specialized Research & AI Pathways
+            <Icon className="w-3.5 h-3.5" /> {eyebrow}
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            4 Distinct Learning Tracks
+            {title}
           </h2>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-            From raw sequencing FASTQ analysis to generative AI agents, molecular dynamics, and youth digital literacy — select the track aligned with your scientific goals.
+            {description}
           </p>
         </div>
 
-        {/* Clean, Modern 2x2 Grid of Program Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {ACADEMY_PROGRAMS.map((prog) => {
+        {/* a lone or odd last card is centred instead of leaving half a row empty */}
+        <div className={programIds.length === 1 ? "max-w-2xl mx-auto" : `grid grid-cols-1 lg:grid-cols-2 gap-8 ${programIds.length % 2 ? "lg:[&>*:last-child]:col-span-2 lg:[&>*:last-child]:w-[calc(50%-1rem)] lg:[&>*:last-child]:mx-auto" : ""}`}>
+          {programIds.flatMap((pid) => ACADEMY_PROGRAMS.filter((p) => p.id === pid)).map((prog) => {
             const statusConfig = getStatusBadge(prog.status);
 
             return (
@@ -223,5 +258,7 @@ export default function ProgramsShowcase() {
 
       </div>
     </section>
+    ))}
+    </>
   );
 }

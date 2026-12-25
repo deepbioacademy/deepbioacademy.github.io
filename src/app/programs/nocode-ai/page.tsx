@@ -587,10 +587,10 @@ export default function NoCodeAIPage() {
             </Link>
 
             <Link
-              href="/programs"
+              href="/programs?track=ai"
               className="w-full sm:w-auto px-7 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-base border border-slate-300 shadow-2xs transition-all flex items-center justify-center gap-2"
             >
-              <span>Compare All 4 Programs</span>
+              <span>Compare AI Programs</span>
             </Link>
           </div>
 

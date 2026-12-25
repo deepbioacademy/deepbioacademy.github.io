@@ -5,7 +5,7 @@ export interface Program {
   shortTitle: string;
   subtitle: string;
   badge: string;
-  category: "Bioinformatics" | "Drug Discovery" | "Generative AI" | "AI Literacy";
+  category: "Bioinformatics" | "Drug Discovery" | "Generative AI" | "AI Literacy" | "AI Research";
   duration: string;
   format: string;
   level: string;
@@ -151,6 +151,134 @@ export const ACADEMY_PROGRAMS: Program[] = [
     keyTopics: ["AI Foundations", "Computer Vision Basics", "AI Ethics", "Raspberry Pi STEM", "Hands-on ML"],
     href: "/programs/agami-ai",
     applyUrl: "https://forms.gle/ExperienceAIDhakaRegistration2026",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "ai-scholars",
+    slug: "ai-scholars",
+    title: "Junior AI Scholars",
+    shortTitle: "Junior AI Scholars",
+    subtitle: "Learn Python, machine learning and deep learning from zero, then build a group AI project. For Class 9–12 students in Bangladesh.",
+    badge: "AI Foundations for Class 9–12",
+    category: "AI Literacy",
+    duration: "25 Hours (10 Classes)",
+    format: "Live Small Groups on Zoom",
+    level: "Beginner (No Coding Needed)",
+    audience: "Class 9–12 Students: SSC, HSC, O/A Level, Dakhil & Alim",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Python from zero in Google Colab, with nothing to install",
+      "Machine learning and deep learning taught in Bangla",
+      "Five students to one mentor in every class",
+      "Group AI project, written mentor feedback and a certificate"
+    ],
+    keyTopics: ["Python", "Machine Learning", "Neural Networks", "Image Classification", "Responsible AI"],
+    href: "/programs/ai-scholars",
+    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    applyUrl: "/programs/ai-scholars",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "ai-research-lab",
+    slug: "ai-research-lab",
+    title: "Junior AI Research Lab",
+    shortTitle: "Junior AI Research Lab",
+    subtitle: "Work 1-on-1 with a mentor to turn your own question into an AI model, a written report and a presentation. For Class 9–12 students in Bangladesh.",
+    badge: "1-on-1 Research for Class 9–12",
+    category: "AI Research",
+    duration: "12 Weeks (9 Sessions)",
+    format: "1-on-1 on Zoom",
+    level: "Python Basics Needed",
+    audience: "Class 9–12 Students with Python Basics",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Nine 1-on-1 sessions with your own mentor",
+      "A project on a question you choose, with data you can get",
+      "Mentoring in Bangla, with code and the report in English",
+      "Your own AI model, a written report, a presentation and a mentor evaluation"
+    ],
+    keyTopics: ["Project Proposal", "Data Cleaning", "Model Building", "Research Report", "Presentation"],
+    href: "/programs/ai-research-lab",
+    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    applyUrl: "/programs/ai-research-lab",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "ai-fellowship",
+    slug: "ai-fellowship",
+    title: "Junior AI Fellowship",
+    shortTitle: "Junior AI Fellowship",
+    subtitle: "Design your own AI research project with a mentor, write it up as a paper and submit it to a journal, competition or fair. For Class 9–12 students in Bangladesh.",
+    badge: "1-on-1 Research with a Paper",
+    category: "AI Research",
+    duration: "15 Weeks (15 Sessions)",
+    format: "1-on-1 on Zoom",
+    level: "Python Basics Needed",
+    audience: "Class 9–12 Students with Python Basics",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Fifteen 1-on-1 sessions with your own mentor",
+      "Four sessions with a publication advisor",
+      "Mentoring in Bangla, with code and the paper in English",
+      "A paper submitted to a student journal, competition or science fair"
+    ],
+    keyTopics: ["Research Question", "Project Proposal", "Model Training", "Paper Writing", "Submission"],
+    href: "/programs/ai-fellowship",
+    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    applyUrl: "/programs/ai-fellowship",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "deep-dive-ai-medicine",
+    slug: "deep-dive-ai-medicine",
+    title: "Junior Deep Dive: AI + Medicine",
+    shortTitle: "Deep Dive: AI + Medicine",
+    subtitle: "See how AI is used in diagnosis, medical imaging and genomics, and build models on public clinical data. For Class 9–12 students in Bangladesh.",
+    badge: "Specialist Track for Class 9–12",
+    category: "AI Literacy",
+    duration: "10 Weeks (10 Sessions)",
+    format: "Live Small Groups on Zoom",
+    level: "Beginner (No Medical Background Needed)",
+    audience: "Class 9–12 Students: SSC, HSC, O/A Level, Dakhil & Alim",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Disease prediction from patient records",
+      "Computer vision on medical scans such as chest X-rays",
+      "AI in genomics, hospital admissions and drug discovery",
+      "Group project on public, anonymised clinical data"
+    ],
+    keyTopics: ["Diagnosis Models", "Medical Imaging", "Computer Vision", "Genomics", "Clinical Data"],
+    href: "/programs/deep-dive-ai-medicine",
+    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    applyUrl: "/programs/deep-dive-ai-medicine",
     status: "Admission Starting Soon"
   }
 ];

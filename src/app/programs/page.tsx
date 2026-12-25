@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { ACADEMY_PROGRAMS, Program } from "@/data/programs";
 import { 
@@ -17,14 +18,32 @@ import {
   ArrowUpRight 
 } from "lucide-react";
 
+// /programs?track=ai or ?track=bioinformatics narrows the directory to one family of programs.
+const TRACKS: Record<string, { label: string; categories: string[] }> = {
+  bioinformatics: { label: "Bioinformatics Programs", categories: ["Bioinformatics", "Drug Discovery"] },
+  ai: { label: "AI Programs", categories: ["Generative AI", "AI Literacy", "AI Research"] },
+};
+
 export default function ProgramsDirectoryPage() {
+  // useSearchParams needs a Suspense boundary for static prerendering
+  return (
+    <Suspense>
+      <ProgramsDirectory />
+    </Suspense>
+  );
+}
+
+function ProgramsDirectory() {
+  const track = TRACKS[useSearchParams().get("track") ?? ""];
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
-  const categories = ["All", "Bioinformatics", "Drug Discovery", "Generative AI", "AI Literacy"];
+  const trackCategories = track?.categories ?? Object.values(TRACKS).flatMap((t) => t.categories);
+  const categories = ["All", ...trackCategories];
 
+  const trackPrograms = ACADEMY_PROGRAMS.filter((p) => trackCategories.includes(p.category));
   const filteredPrograms = selectedCategory === "All"
-    ? ACADEMY_PROGRAMS
-    : ACADEMY_PROGRAMS.filter((p) => p.category === selectedCategory);
+    ? trackPrograms
+    : trackPrograms.filter((p) => p.category === selectedCategory);
 
   const getProgramIcon = (id: string) => {
     switch (id) {
@@ -115,11 +134,17 @@ export default function ProgramsDirectoryPage() {
             <Sparkles className="w-3.5 h-3.5" /> Academic Curriculum Directory
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Explore All 4 DeepBio Tracks
+            {track ? `Compare ${track.label}` : "Explore All DeepBio Programs"}
           </h1>
           <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
             From foundational biology & computational drug design to generative AI and youth AI education. Find the exact program suited for your career aspirations.
           </p>
+
+          {track && (
+            <Link href="/programs" className="inline-block text-sm font-bold text-brand-600 underline underline-offset-4">
+              View all programs
+            </Link>
+          )}
 
           {/* Category Filter Pills */}
           <div className="pt-4 flex flex-wrap items-center justify-center gap-2">
