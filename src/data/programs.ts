@@ -309,8 +309,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Teachable Machine", "Medical Image Classification", "Pose & Sound Models", "Model Evaluation", "Responsible AI"],
     href: "/programs/medai-scholars",
-    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
-    applyUrl: "/programs/medai-scholars",
-    status: "Admission Starting Soon"
+    applyUrl: "https://forms.gle/aGVqDMiNTgvS7roy5",
+    status: "Admission Open"
   }
 ];
