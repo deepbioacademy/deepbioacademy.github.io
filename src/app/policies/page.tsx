@@ -294,7 +294,7 @@ export default function PoliciesPage() {
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <Link
-              href="/apply"
+              href="/programs"
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-900 font-bold text-xs shadow-md transition-all flex items-center justify-center gap-2"
             >
               <span>Apply for Next Cohort</span>

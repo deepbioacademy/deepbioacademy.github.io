@@ -78,7 +78,7 @@ export default function TutorialSidebar({ sections }: TutorialSidebarProps) {
           <h4 className="font-bold text-slate-900 text-sm mb-1.5">Master These Skills</h4>
           <p className="text-slate-600 mb-4 text-xs leading-relaxed">Join our 3-month intensive cohorts with 1-on-1 mentor guidance.</p>
           <a
-            href="/apply"
+            href="/programs"
             className="block w-full py-2.5 px-4 bg-slate-900 hover:bg-slate-800 text-white text-center rounded-xl font-bold text-xs transition-all shadow-2xs"
           >
             Apply for Cohort

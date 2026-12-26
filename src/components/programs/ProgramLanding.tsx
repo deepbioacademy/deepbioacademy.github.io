@@ -1,10 +1,12 @@
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
+import { ACADEMY_PROGRAMS } from "@/data/programs";
 import { Banknote, CalendarClock, Check, ClipboardCheck, Plus } from "lucide-react";
 
-// One layout for the junior AI program pages; each page supplies only its content.
-// The junior AI programs; each page lists the others under "Looking for something else?".
-const JUNIOR_AI_PROGRAMS = [
+// One layout for the AI program pages; each page supplies only its content.
+// The AI programs; each page lists the others under "Looking for something else?".
+const AI_PROGRAMS = [
   {
     slug: "ai-scholars",
     kicker: "Group · Beginner",
@@ -29,14 +31,19 @@ const JUNIOR_AI_PROGRAMS = [
     title: "Junior Deep Dive: AI + Medicine",
     body: "See how AI is used in diagnosis, medical imaging and genomics. No experience needed.",
   },
+  {
+    slug: "medai-scholars",
+    kicker: "Group · Medical students",
+    title: "MedAI Scholars",
+    body: "Build and test AI models for medical data without code. For MBBS and BDS students.",
+  },
 ];
 
 export type ProgramLandingContent = {
   /** Program name, used in the FAQ heading. */
   name: string;
-  /** Route segment under /programs; hides this program from its own "something else" cards. */
+  /** Route segment under /programs; hides this program from its own "something else" cards and finds its applyUrl in data/programs.ts. */
   slug: string;
-  applyHref: string;
   prerequisites: ReactNode[];
   /** e.g. "BDT 5,000". Shown as "To be announced" until set. */
   fee?: string;
@@ -66,6 +73,24 @@ export type ProgramLandingContent = {
   certificateValue: string;
   certificateLabel: string;
   faqs: { q: string; a: string }[];
+  /** Hands-on projects shown as image cards. The section is hidden when omitted. */
+  caseStudies?: {
+    title: string;
+    lead: string;
+    items: {
+      specialty: string;
+      title: string;
+      body: string;
+      /** e.g. "Session 1 · Image model" */
+      tag: string;
+      image: string;
+      alt: string;
+      /** Source page, author and licence of the image, listed under the grid. Omit for our own illustrations. */
+      credit?: { href: string; by: string; licence: string };
+    }[];
+  };
+  /** No-code tools used in the program. The section is hidden when omitted. */
+  tools?: { name: string; kicker: string; body: string; href: string }[];
   ctaTitle: string;
   ctaBody: string;
 };
@@ -79,6 +104,11 @@ const h2 = "text-2xl sm:text-3xl font-extrabold tracking-tight text-center";
 const container = "max-w-5xl mx-auto px-4 sm:px-6 lg:px-8";
 
 export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
+  // Apply buttons open the program's Google Form (applyUrl in data/programs.ts); until one is set they jump to the application details.
+  const formUrl = ACADEMY_PROGRAMS.find((p) => p.slug === c.slug)?.applyUrl;
+  const apply = formUrl?.startsWith("http")
+    ? { href: formUrl, target: "_blank", rel: "noopener noreferrer" }
+    : { href: "#application" };
   return (
     <main className="text-slate-900">
       {/* Hero */}
@@ -105,9 +135,9 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
               ))}
             </ul>
             <div className="flex flex-col sm:flex-row gap-3 max-w-md">
-              <Link href={c.applyHref} className={`${primaryBtn} flex-1`}>
+              <a {...apply} className={`${primaryBtn} flex-1`}>
                 Apply now
-              </Link>
+              </a>
               <a href="#curriculum" className={`${outlineBtn} flex-1`}>
                 See the curriculum
               </a>
@@ -234,6 +264,94 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
         </div>
       </section>
 
+      {/* Case studies */}
+      {c.caseStudies && (
+        <section className="bg-slate-50 py-16 border-y border-slate-200">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className={h2}>{c.caseStudies.title}</h2>
+            <p className="mt-5 max-w-2xl mx-auto text-center text-sm text-slate-600 leading-relaxed">
+              {c.caseStudies.lead}
+            </p>
+            <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              {c.caseStudies.items.map((cs, i) => (
+                <li key={cs.title} className="flex flex-col overflow-hidden rounded-xl bg-white border border-slate-200">
+                  <div className="relative aspect-[4/3] bg-slate-900">
+                    <Image
+                      src={cs.image}
+                      alt={cs.alt}
+                      fill
+                      sizes="(min-width: 1024px) 300px, (min-width: 640px) 50vw, 100vw"
+                      // our own SVG illustrations are served as they are
+                      unoptimized={cs.image.endsWith(".svg")}
+                      className="object-cover"
+                    />
+                    <span className="absolute left-3 top-3 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-brand-700">
+                      Case study {String(i + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-brand-600">{cs.specialty}</p>
+                    <h3 className="mt-2 font-extrabold leading-snug">{cs.title}</h3>
+                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">{cs.body}</p>
+                    <p className="mt-auto pt-4 text-xs font-semibold text-slate-600">{cs.tag}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <details className="mt-8 text-xs text-slate-600">
+              <summary className="cursor-pointer font-semibold text-slate-700">Image credits and licences</summary>
+              <ul className="mt-3 grid sm:grid-cols-2 gap-x-8 gap-y-1">
+                {c.caseStudies.items.map((cs, i) => (
+                  <li key={cs.title}>
+                    Case study {String(i + 1).padStart(2, "0")}:{" "}
+                    {cs.credit ? (
+                      <>
+                        <a href={cs.credit.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand-700">
+                          {cs.credit.by}
+                        </a>
+                        , {cs.credit.licence}, via Wikimedia Commons. Cropped and resized.
+                      </>
+                    ) : (
+                      "illustration by DeepBio Academy."
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </div>
+        </section>
+      )}
+
+      {/* Tools covered */}
+      {c.tools && (
+        <section className="bg-white py-16">
+          <div className={container}>
+            <h2 className={h2}>Tools covered</h2>
+            <p className="mt-5 text-center text-sm text-slate-600">
+              None of these tools needs code. Never enter information that could identify a patient.
+            </p>
+            <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {c.tools.map((t) => (
+                <div key={t.name} className="rounded-xl border border-slate-200 p-7">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-brand-600">{t.kicker}</p>
+                  <h3 className="mt-4 text-lg font-extrabold leading-snug">{t.name}</h3>
+                  <p className="mt-3 text-sm text-slate-600 leading-relaxed">{t.body}</p>
+                  <a
+                    href={t.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-block text-sm font-bold text-brand-600 underline underline-offset-4 hover:text-brand-700"
+                  >
+                    Open {t.name}
+                    <span className="sr-only"> (opens in a new tab)</span> ↗
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Proof */}
       <section className="bg-slate-50 py-16 border-y border-slate-200">
         <div className={container}>
@@ -269,7 +387,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
       </section>
 
       {/* Program and application information */}
-      <section className="bg-white pt-16">
+      <section id="application" className="bg-white pt-16 scroll-mt-20">
         <div className={container}>
           <h2 className={h2}>Program and application information</h2>
           <div className="mt-10 grid md:grid-cols-3 gap-4">
@@ -289,7 +407,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
                 <strong>Program fee:</strong> {c.fee ?? "To be announced"}
               </p>
               <p className="mt-3 text-sm text-slate-700 leading-relaxed">
-                Fee and payment details are shared with applicants before admission opens.
+                Accepted students receive payment instructions by email.
               </p>
             </div>
             <div className="rounded-xl border border-slate-200 p-7">
@@ -328,8 +446,8 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
       <section className="bg-white pb-16">
         <div className={container}>
           <h2 className={h2}>Looking for something else?</h2>
-          <div className="mt-10 grid md:grid-cols-3 gap-6 lg:gap-12">
-            {JUNIOR_AI_PROGRAMS.filter((n) => n.slug !== c.slug).map((n) => (
+          <div className="mt-10 grid md:grid-cols-2 gap-6">
+            {AI_PROGRAMS.filter((n) => n.slug !== c.slug).map((n) => (
               <div
                 key={n.title}
                 className="rounded-xl p-7 border border-slate-200"
@@ -362,9 +480,9 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
             {c.ctaBody}
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link href={c.applyHref} className={`${btn} bg-white text-brand-600 hover:bg-brand-100 sm:w-56`}>
+            <a {...apply} className={`${btn} bg-white text-brand-600 hover:bg-brand-100 sm:w-56`}>
               Apply now
-            </Link>
+            </a>
             <Link href="/programs?track=ai" className={`${btn} border border-white text-white hover:bg-brand-700 sm:w-56`}>
               Compare AI programs
             </Link>

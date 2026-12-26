@@ -31,8 +31,8 @@ const SECTIONS = [
     eyebrow: "AI Pathways",
     title: "AI Programs",
     description:
-      "For school and college students: from a first line of Python to your own AI research.",
-    programIds: ["ai-scholars", "ai-research-lab", "ai-fellowship", "deep-dive-ai-medicine"], // "nocode-ai" hidden from home for now; add the id back to show it
+      "For school, college and medical students: from a first line of Python to your own AI research, with or without code.",
+    programIds: ["ai-scholars", "ai-research-lab", "ai-fellowship", "deep-dive-ai-medicine", "medai-scholars"], // "nocode-ai" hidden from home for now; add the id back to show it
   },
 ];
 
@@ -48,6 +48,7 @@ export default function ProgramsShowcase() {
       case "ai-research-lab":
       case "ai-fellowship":
       case "deep-dive-ai-medicine":
+      case "medai-scholars":
         return <Bot className="w-6 h-6 text-brand-700" />;
       case "agami-ai":
       case "youth-ai":
@@ -68,6 +69,7 @@ export default function ProgramsShowcase() {
       case "ai-research-lab":
       case "ai-fellowship":
       case "deep-dive-ai-medicine":
+      case "medai-scholars":
         return "bg-brand-600";
       case "agami-ai":
       case "youth-ai":
@@ -88,6 +90,7 @@ export default function ProgramsShowcase() {
       case "ai-research-lab":
       case "ai-fellowship":
       case "deep-dive-ai-medicine":
+      case "medai-scholars":
         return "bg-brand-50 border-brand-200/80 text-brand-700";
       case "agami-ai":
       case "youth-ai":

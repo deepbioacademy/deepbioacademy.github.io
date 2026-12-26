@@ -20,7 +20,7 @@ export default function AnnouncementBar() {
             Upcoming Cohorts in Bioinformatics, AI Drug Discovery & No-Code Life Sciences AI are now accepting applications!
           </span>
           <Link
-            href="/apply"
+            href="/programs"
             className="underline hover:text-brand-200 font-bold ml-1 inline-flex items-center gap-0.5"
           >
             Apply Now <ArrowRight className="w-3 h-3 inline" />

@@ -8,8 +8,6 @@ export const metadata: Metadata = {
     "A 1-on-1 AI research program for school and college students in Bangladesh. Fifteen mentor sessions and a publication advisor, ending in a paper submitted to a student journal, competition or science fair.",
 };
 
-const APPLY_HREF = "/apply";
-
 const pills = ["Class 9–12", "Online via Zoom", "Python basics or AI Scholars", "Mentoring in Bangla"];
 
 const glance = [
@@ -158,7 +156,6 @@ export default function AiFellowshipProgramPage() {
           <><strong>Python basics</strong>, or Junior AI Scholars completed.</>,
           <>Ready to <strong>write a paper in English</strong>, with your mentor&apos;s help.</>,
         ],
-        applyHref: APPLY_HREF,
         pills,
         glance,
         summary,

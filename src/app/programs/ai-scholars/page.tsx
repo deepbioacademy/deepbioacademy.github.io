@@ -8,8 +8,6 @@ export const metadata: Metadata = {
     "A beginner AI program for school and college students in Bangladesh. Learn Python, machine learning and deep learning in Bangla, then build a group AI project. 25 hours of live classes, fully online.",
 };
 
-const APPLY_HREF = "/apply";
-
 const pills = ["Class 9–12", "No coding needed", "Live on Zoom", "Taught in Bangla"];
 
 const glance = [
@@ -154,7 +152,6 @@ export default function AiScholarsProgramPage() {
           <><strong>No programming experience needed.</strong> Class 9 maths is enough.</>,
           <>A <strong>laptop or desktop</strong> with an internet connection.</>,
         ],
-        applyHref: APPLY_HREF,
         pills,
         glance,
         summary,

@@ -40,7 +40,7 @@ export default function AcademyHero() {
             </Link>
 
             <Link
-              href="/apply"
+              href="/programs"
               className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-200 shadow-xs hover:border-slate-300 transition-all flex items-center justify-center gap-2"
             >
               <span>Apply Now</span>

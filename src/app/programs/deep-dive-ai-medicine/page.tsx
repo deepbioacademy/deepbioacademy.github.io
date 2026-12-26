@@ -8,8 +8,6 @@ export const metadata: Metadata = {
     "A specialist AI program for school and college students in Bangladesh. Learn how AI is used in diagnosis, medical imaging and genomics, and build models on public clinical data. Ten live sessions in Bangla, fully online.",
 };
 
-const APPLY_HREF = "/apply";
-
 const pills = ["Class 9–12", "10 live sessions on Zoom", "No experience needed", "Taught in Bangla"];
 
 const glance = [
@@ -154,7 +152,6 @@ export default function DeepDiveAiMedicineProgramPage() {
           <><strong>No programming or medical background needed.</strong> An interest in medicine helps.</>,
           <>A <strong>laptop or desktop</strong> with an internet connection.</>,
         ],
-        applyHref: APPLY_HREF,
         pills,
         glance,
         summary,

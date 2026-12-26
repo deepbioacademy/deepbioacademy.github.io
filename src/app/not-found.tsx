@@ -9,7 +9,7 @@ const destinations = [
   { href: "/programs", label: "Programs" },
   { href: "/tutorials", label: "Tutorials" },
   { href: "/blog", label: "Mentee stories" },
-  { href: "/apply", label: "Apply" },
+  { href: "/programs", label: "Apply" },
 ];
 
 export default function NotFound() {

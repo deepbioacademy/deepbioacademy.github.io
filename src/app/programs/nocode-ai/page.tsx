@@ -166,7 +166,7 @@ export default function NoCodeAIPage() {
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row items-center gap-3.5 pt-2">
                 <Link
-                  href="/apply?track=nocode-ai"
+                  href="https://forms.gle/JxCSxh27PVLuLzNz9"
                   className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
                 >
                   <span>Enroll in Next Cohort</span>
@@ -253,7 +253,7 @@ export default function NoCodeAIPage() {
 
                 <div className="pt-2 border-t border-slate-100">
                   <Link
-                    href="/apply?track=nocode-ai"
+                    href="https://forms.gle/JxCSxh27PVLuLzNz9"
                     className="w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm text-center block shadow-xs transition-colors"
                   >
                     Reserve Your Seat &rarr;
@@ -579,7 +579,7 @@ export default function NoCodeAIPage() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Link
-              href="/apply?track=nocode-ai"
+              href="https://forms.gle/JxCSxh27PVLuLzNz9"
               className="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-base shadow-lg hover:shadow-md transition-all flex items-center justify-center gap-2 group"
             >
               <span>Apply for No-Code AI Cohort</span>

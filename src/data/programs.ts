@@ -181,7 +181,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Python", "Machine Learning", "Neural Networks", "Image Classification", "Responsible AI"],
     href: "/programs/ai-scholars",
-    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
     applyUrl: "/programs/ai-scholars",
     status: "Admission Starting Soon"
   },
@@ -213,7 +213,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Project Proposal", "Data Cleaning", "Model Building", "Research Report", "Presentation"],
     href: "/programs/ai-research-lab",
-    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
     applyUrl: "/programs/ai-research-lab",
     status: "Admission Starting Soon"
   },
@@ -245,7 +245,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Research Question", "Project Proposal", "Model Training", "Paper Writing", "Submission"],
     href: "/programs/ai-fellowship",
-    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
     applyUrl: "/programs/ai-fellowship",
     status: "Admission Starting Soon"
   },
@@ -277,8 +277,40 @@ export const ACADEMY_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Diagnosis Models", "Medical Imaging", "Computer Vision", "Genomics", "Clinical Data"],
     href: "/programs/deep-dive-ai-medicine",
-    // shortcut: no application form yet, so Apply buttons lead to the program page; swap in the form URL when it exists
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
     applyUrl: "/programs/deep-dive-ai-medicine",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "medai-scholars",
+    slug: "medai-scholars",
+    title: "MedAI Scholars: No-Code AI for Medical Students",
+    shortTitle: "MedAI Scholars",
+    subtitle: "Build and test your own AI models across 16 medical case studies, from blood cells to chest X-rays, on a no-code platform. For medical students in Bangladesh.",
+    badge: "No-Code AI for Medical Students",
+    category: "AI Literacy",
+    duration: "8 Weeks (8 Sessions)",
+    format: "Live Workshops on Zoom",
+    level: "Beginner (No Coding Needed)",
+    audience: "MBBS & BDS Students, Any Year",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "16 hands-on case studies, two in every session",
+      "Image models in 12 specialties, from hematology to radiology",
+      "Pose, sound and gesture models for rehabilitation and patient communication",
+      "Bias and failure audit of your own models, and a certificate"
+    ],
+    keyTopics: ["Teachable Machine", "Medical Image Classification", "Pose & Sound Models", "Model Evaluation", "Responsible AI"],
+    href: "/programs/medai-scholars",
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
+    applyUrl: "/programs/medai-scholars",
     status: "Admission Starting Soon"
   }
 ];

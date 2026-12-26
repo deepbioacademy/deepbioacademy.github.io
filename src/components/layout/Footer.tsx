@@ -234,14 +234,20 @@ export default function Footer() {
           <div className="text-slate-600 font-medium">
             © {year} DeepBio Academy · All Rights Reserved
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             <Link href="/alumni" className="hover:text-brand-600 transition-colors">
               Alumni Network
             </Link>
             <Link href="/policies" className="hover:text-brand-600 transition-colors">
-              Privacy & Policies
+              Academy Policies
             </Link>
-            <Link href="/apply" className="hover:text-brand-600 transition-colors font-semibold text-brand-700">
+            <Link href="/terms" className="hover:text-brand-600 transition-colors">
+              Terms and Conditions
+            </Link>
+            <Link href="/privacy" className="hover:text-brand-600 transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/programs" className="hover:text-brand-600 transition-colors font-semibold text-brand-700">
               Admissions
             </Link>
           </div>
