@@ -14,6 +14,12 @@ const AI_PROGRAMS = [
     body: "Learn Python and the core ideas of AI in a small group. No experience needed.",
   },
   {
+    slug: "pre-university-computational-biology",
+    kicker: "Group · Beginner · Biology",
+    title: "Pre-University Computational Biology",
+    body: "Learn Python and Biopython, then analyse real DNA and protein sequences. No experience needed.",
+  },
+  {
     slug: "ai-research-lab",
     kicker: "1-on-1 · Report and presentation",
     title: "Junior AI Research Lab",
@@ -30,6 +36,12 @@ const AI_PROGRAMS = [
     kicker: "Group · Specialist track",
     title: "Junior Deep Dive: AI + Medicine",
     body: "See how AI is used in diagnosis, medical imaging and genomics. No experience needed.",
+  },
+  {
+    slug: "bio-ai-scholars",
+    kicker: "Group · University students",
+    title: "Bio-AI Scholars Program",
+    body: "Learn machine learning and deep learning on gene, protein and image data. No experience needed.",
   },
   {
     slug: "medai-scholars",
@@ -447,7 +459,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
         <div className={container}>
           <h2 className={h2}>Looking for something else?</h2>
           <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {AI_PROGRAMS.filter((n) => n.slug !== c.slug).map((n) => (
+            {AI_PROGRAMS.filter((n) => n.slug !== c.slug && ACADEMY_PROGRAMS.some((p) => p.slug === n.slug)).map((n) => (
               <div
                 key={n.title}
                 className="rounded-xl p-7 border border-slate-200"

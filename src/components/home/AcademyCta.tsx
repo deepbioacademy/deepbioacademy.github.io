@@ -15,7 +15,7 @@ export default function AcademyCta() {
         </div>
 
         {/* Heading */}
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">
           Ready to Elevate Your Research & Computational Skills?
         </h2>
 
@@ -30,15 +30,15 @@ export default function AcademyCta() {
             href="/programs"
             className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
           >
-            <span>Apply for Admissions</span>
+            <span>Explore Programs</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
           </Link>
 
           <Link
-            href="/programs"
+            href="/tutorials"
             className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-300 shadow-xs transition-all flex items-center justify-center gap-2"
           >
-            <span>Compare All 4 Programs</span>
+            <span>Browse Free Tutorials</span>
           </Link>
         </div>
 

@@ -173,9 +173,9 @@ export default function AiScholarsProgramPage() {
         briefTitle: "Junior AI Scholars in brief",
         briefAside: (
           <>
-            Already know some Python and want a project of your own? Look at the{" "}
-            <Link href="/programs/ai-research-lab" className="font-bold text-brand-600 underline underline-offset-2">
-              Junior AI Research Lab
+            More interested in biology than in AI? Look at{" "}
+            <Link href="/programs/pre-university-computational-biology" className="font-bold text-brand-600 underline underline-offset-2">
+              Pre-University Computational Biology
             </Link>{" "}
             instead.
           </>

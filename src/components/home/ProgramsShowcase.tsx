@@ -1,19 +1,6 @@
 import Link from "next/link";
 import { ACADEMY_PROGRAMS } from "@/data/programs";
-import { 
-  ArrowRight, 
-  BookOpen, 
-  Sparkles, 
-  Clock, 
-  Users, 
-  Globe, 
-  Dna, 
-  FlaskConical, 
-  Bot, 
-  GraduationCap, 
-  CheckCircle2, 
-  ArrowUpRight 
-} from "lucide-react";
+import { ArrowRight, Bot, CheckCircle2, Clock, Dna, FlaskConical, GraduationCap, Globe } from "lucide-react";
 
 const SECTIONS = [
   {
@@ -23,7 +10,7 @@ const SECTIONS = [
     title: "Bioinformatics Programs",
     description:
       "From raw sequencing FASTQ analysis to molecular docking and dynamics — hands-on research training for life scientists.",
-    programIds: ["bmp", "drug-discovery"],
+    programIds: ["bmp", "drug-discovery", "pre-university-computational-biology"],
   },
   {
     id: "ai-programs",
@@ -31,237 +18,137 @@ const SECTIONS = [
     eyebrow: "AI Pathways",
     title: "AI Programs",
     description:
-      "For school, college and medical students: from a first line of Python to your own AI research, with or without code.",
-    programIds: ["ai-scholars", "ai-research-lab", "ai-fellowship", "deep-dive-ai-medicine", "medai-scholars"], // "nocode-ai" hidden from home for now; add the id back to show it
+      "For school, college, university and medical students: from a first line of Python to your own AI project, with or without code.",
+    programIds: ["ai-scholars", "bio-ai-scholars", "medai-scholars"], // the other AI programs are hidden in data/programs.ts; add ids back here when they run
   },
 ];
 
+export const HOME_PROGRAM_IDS = SECTIONS.flatMap((s) => s.programIds);
+
+const PROGRAM_ICONS: Record<string, typeof Dna> = { bmp: Dna, "drug-discovery": FlaskConical, "pre-university-computational-biology": Dna };
+
+const isOpen = (status: string) => status.includes("Open");
+
+function statusStyle(status: string) {
+  if (isOpen(status)) return { badge: "bg-emerald-50 text-emerald-700 border-emerald-200/90", dot: "bg-emerald-500 motion-safe:animate-pulse" };
+  if (status === "Running") return { badge: "bg-amber-50 text-amber-800 border-amber-200/90", dot: "bg-amber-500" };
+  if (status === "Admission Closed") return { badge: "bg-rose-50 text-rose-700 border-rose-200/90", dot: "bg-rose-500" };
+  if (status.includes("Soon")) return { badge: "bg-brand-50 text-brand-700 border-brand-200/90", dot: "bg-brand-500" };
+  return { badge: "bg-slate-100 text-slate-700 border-slate-200/90", dot: "bg-slate-400" };
+}
+
 export default function ProgramsShowcase() {
-  const getProgramIcon = (id: string) => {
-    switch (id) {
-      case "bmp":
-        return <Dna className="w-6 h-6 text-brand-700" />;
-      case "drug-discovery":
-        return <FlaskConical className="w-6 h-6 text-brand-700" />;
-      case "nocode-ai":
-      case "ai-scholars":
-      case "ai-research-lab":
-      case "ai-fellowship":
-      case "deep-dive-ai-medicine":
-      case "medai-scholars":
-        return <Bot className="w-6 h-6 text-brand-700" />;
-      case "agami-ai":
-      case "youth-ai":
-        return <GraduationCap className="w-6 h-6 text-pink-700" />;
-      default:
-        return <Sparkles className="w-6 h-6 text-slate-700" />;
-    }
-  };
-
-  const getCardAccentLine = (id: string) => {
-    switch (id) {
-      case "bmp":
-        return "bg-brand-600";
-      case "drug-discovery":
-        return "bg-brand-600";
-      case "nocode-ai":
-      case "ai-scholars":
-      case "ai-research-lab":
-      case "ai-fellowship":
-      case "deep-dive-ai-medicine":
-      case "medai-scholars":
-        return "bg-brand-600";
-      case "agami-ai":
-      case "youth-ai":
-        return "bg-rose-500";
-      default:
-        return "bg-slate-400";
-    }
-  };
-
-  const getIconBg = (id: string) => {
-    switch (id) {
-      case "bmp":
-        return "bg-brand-50 border-brand-200/80 text-brand-700";
-      case "drug-discovery":
-        return "bg-brand-50 border-brand-200/80 text-brand-700";
-      case "nocode-ai":
-      case "ai-scholars":
-      case "ai-research-lab":
-      case "ai-fellowship":
-      case "deep-dive-ai-medicine":
-      case "medai-scholars":
-        return "bg-brand-50 border-brand-200/80 text-brand-700";
-      case "agami-ai":
-      case "youth-ai":
-        return "bg-pink-50 border-pink-200/80 text-pink-700";
-      default:
-        return "bg-slate-100 border-slate-200 text-slate-700";
-    }
-  };
-
-  const getStatusBadge = (status: string) => {
-    if (status.includes("Open")) {
-      return {
-        badgeStyle: "bg-emerald-50 text-emerald-700 border-emerald-200/90 shadow-2xs",
-        dotStyle: "bg-emerald-500 animate-pulse",
-      };
-    }
-    if (status === "Running") {
-      return {
-        badgeStyle: "bg-amber-50 text-amber-800 border-amber-200/90 shadow-2xs",
-        dotStyle: "bg-amber-500",
-      };
-    }
-    if (status === "Admission Closed") {
-      return {
-        badgeStyle: "bg-rose-50 text-rose-700 border-rose-200/90 shadow-2xs",
-        dotStyle: "bg-rose-500",
-      };
-    }
-    if (status.includes("Soon")) {
-      return {
-        badgeStyle: "bg-brand-50 text-brand-700 border-brand-200/90 shadow-2xs",
-        dotStyle: "bg-brand-500",
-      };
-    }
-    return {
-      badgeStyle: "bg-slate-100 text-slate-700 border-slate-200/90",
-      dotStyle: "bg-slate-400",
-    };
-  };
-
   return (
     <>
-    {SECTIONS.map(({ id, Icon, eyebrow, title, description, programIds }) => (
-    <section key={id} id={id} className="py-20 bg-slate-50/70 border-b border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {SECTIONS.map(({ id, Icon, eyebrow, title, description, programIds }, sectionIdx) => {
+        // open admissions first, so the card a visitor can act on is never last in the grid
+        const programs = programIds
+          .flatMap((pid) => ACADEMY_PROGRAMS.filter((p) => p.id === pid))
+          .sort((a, b) => Number(isOpen(b.status)) - Number(isOpen(a.status)));
+        // flex + justify-center centres an incomplete last row at every breakpoint
+        const cardWidth =
+          programs.length > 2
+            ? "w-full md:w-[calc(50%-0.75rem)] xl:w-[calc((100%-3rem)/3)]"
+            : "w-full lg:w-[calc(50%-0.75rem)]";
 
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
-            <Icon className="w-3.5 h-3.5" /> {eyebrow}
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            {title}
-          </h2>
-          <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-            {description}
-          </p>
-        </div>
+        return (
+          <section
+            key={id}
+            id={id}
+            aria-labelledby={`${id}-heading`}
+            className={`py-16 sm:py-20 border-b border-slate-200/80 ${sectionIdx % 2 ? "bg-white" : "bg-slate-50/70"}`}
+          >
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
+                  <Icon className="w-3.5 h-3.5" aria-hidden /> {eyebrow}
+                </div>
+                <h2 id={`${id}-heading`} className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight text-balance">
+                  {title}
+                </h2>
+                <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed text-pretty">
+                  {description}
+                </p>
+              </div>
 
-        {/* a lone or odd last card is centred instead of leaving half a row empty */}
-        <div className={programIds.length === 1 ? "max-w-2xl mx-auto" : `grid grid-cols-1 lg:grid-cols-2 gap-8 ${programIds.length % 2 ? "lg:[&>*:last-child]:col-span-2 lg:[&>*:last-child]:w-[calc(50%-1rem)] lg:[&>*:last-child]:mx-auto" : ""}`}>
-          {programIds.flatMap((pid) => ACADEMY_PROGRAMS.filter((p) => p.id === pid)).map((prog) => {
-            const statusConfig = getStatusBadge(prog.status);
+              <div className="flex flex-wrap justify-center gap-6">
+                {programs.map((prog) => {
+                  const status = statusStyle(prog.status);
+                  const ProgIcon = PROGRAM_ICONS[prog.id] ?? Bot;
 
-            return (
-            <div
-              key={prog.id}
-              className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md hover:border-slate-300 transition-all duration-300 flex flex-col justify-between relative overflow-hidden group"
-            >
-              {/* Top Accent Strip */}
-
-              <div className="p-7 sm:p-9 flex-1 flex flex-col justify-between">
-                <div>
-                  
-                  {/* Top Bar: Icon + Badge + Status */}
-                  <div className="flex flex-col-reverse items-start gap-3 sm:flex-row sm:items-center sm:justify-between mb-6">
-                    <div className="flex items-center gap-3 min-w-0">
-                      <div className={`w-12 h-12 rounded-2xl border flex items-center justify-center transition-transform duration-200 group-hover:scale-105 ${getIconBg(prog.id)}`}>
-                        {getProgramIcon(prog.id)}
-                      </div>
-                      <div className="min-w-0">
-                        <span className="text-xs font-bold text-slate-900 block leading-tight">
-                          {prog.category}
-                        </span>
-                        <span className="text-[11px] font-semibold text-slate-500 block leading-tight mt-0.5">
-                          {prog.badge}
-                        </span>
-                      </div>
-                    </div>
-
-                    <span className={`inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border whitespace-nowrap sm:flex-shrink-0 ${statusConfig.badgeStyle}`}>
-                      <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${statusConfig.dotStyle}`} />
-                      <span>{prog.status}</span>
-                    </span>
-                  </div>
-
-                  {/* Main Title & Subtitle */}
-                  <h3 className="text-2xl sm:text-[26px] font-extrabold text-slate-900 group-hover:text-brand-700 transition-colors leading-snug mb-3">
-                    {prog.title}
-                  </h3>
-                  <p className="text-sm text-slate-600 leading-relaxed mb-6 font-normal">
-                    {prog.subtitle}
-                  </p>
-
-                  {/* Clean Horizontal Metadata Bar */}
-                  <div className="grid grid-cols-3 gap-3 py-3 px-4 rounded-xl bg-slate-50 border border-slate-100 mb-6 text-xs">
-                    <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Duration</span>
-                      <span className="font-bold text-slate-800 text-xs sm:text-[13px] leading-snug block">{prog.duration}</span>
-                    </div>
-                    <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Format</span>
-                      <span className="font-bold text-slate-800 text-xs sm:text-[13px] leading-snug block">{prog.format.split('+')[0].trim()}</span>
-                    </div>
-                    <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Level</span>
-                      <span className="font-bold text-slate-800 text-xs sm:text-[13px] leading-snug block">{prog.level.split('(')[0].trim()}</span>
-                    </div>
-                  </div>
-
-                  {/* Syllabus & Learning Highlights */}
-                  <div className="space-y-2.5 mb-6">
-                    <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                      Curriculum Highlights
-                    </p>
-                    <div className="space-y-2">
-                      {prog.highlights.map((highlight, idx) => (
-                        <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
-                          <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" />
-                          <span className="leading-snug">{highlight}</span>
+                  return (
+                    <article
+                      key={prog.id}
+                      className={`${cardWidth} relative flex flex-col bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md hover:border-brand-300 has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-brand-600 transition-[box-shadow,border-color] duration-200 p-6 sm:p-7 group`}
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                        <div className="flex items-center gap-3 min-w-0">
+                          <div className="w-11 h-11 rounded-xl border bg-brand-50 border-brand-200/80 flex items-center justify-center flex-shrink-0">
+                            <ProgIcon className="w-5 h-5 text-brand-700" aria-hidden />
+                          </div>
+                          <div className="min-w-0">
+                            <span className="text-xs font-bold text-slate-900 block leading-tight">{prog.category}</span>
+                            <span className="text-xs font-semibold text-slate-500 block leading-tight mt-0.5">{prog.badge}</span>
+                          </div>
                         </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Tech Stack & Core Tools Badges */}
-                  <div className="mb-6">
-                    <div className="flex flex-wrap gap-1.5">
-                      {prog.keyTopics.map((topic, i) => (
-                        <span 
-                          key={i} 
-                          className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200/60"
-                        >
-                          {topic}
+                        <span className={`inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border whitespace-nowrap ${status.badge}`}>
+                          <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${status.dot}`} aria-hidden />
+                          {prog.status}
                         </span>
-                      ))}
-                    </div>
-                  </div>
+                      </div>
 
-                </div>
+                      <h3 className="text-xl sm:text-[22px] font-extrabold text-slate-900 group-hover:text-brand-700 transition-colors leading-snug mb-2.5">
+                        {/* stretched link: the whole card is one click/tap target */}
+                        <Link href={prog.href} className="after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none">
+                          {prog.title}
+                        </Link>
+                      </h3>
+                      <p className="text-sm text-slate-600 leading-relaxed mb-5">{prog.subtitle}</p>
 
-                {/* Bottom Action Footer */}
-                <div className="pt-6 border-t border-slate-100">
-                  <Link
-                    href={prog.href}
-                    className="w-full py-3 rounded-xl bg-white border border-slate-300 hover:border-brand-600 hover:text-brand-700 text-slate-900 font-semibold text-sm text-center transition-colors flex items-center justify-center gap-2 group/btn"
-                  >
-                    <span>Explore Program & Syllabus</span>
-                    <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                  </Link>
-                </div>
+                      <dl className="flex flex-wrap gap-x-4 gap-y-2 text-[13px] font-semibold text-slate-700 mb-5">
+                        {[
+                          { label: "Duration", value: prog.duration, MetaIcon: Clock },
+                          { label: "Format", value: prog.format.split("+")[0].trim(), MetaIcon: Globe },
+                          { label: "Level", value: prog.level.split("(")[0].trim(), MetaIcon: GraduationCap },
+                        ].map(({ label, value, MetaIcon }) => (
+                          <div key={label} className="flex items-center gap-1.5">
+                            <dt>
+                              <MetaIcon className="w-4 h-4 text-slate-400" aria-hidden />
+                              <span className="sr-only">{label}</span>
+                            </dt>
+                            <dd>{value}</dd>
+                          </div>
+                        ))}
+                      </dl>
 
+                      <ul className="space-y-2 mb-6 flex-1">
+                        {prog.highlights.slice(0, 3).map((highlight) => (
+                          <li key={highlight} className="flex items-start gap-2.5 text-sm text-slate-700">
+                            <CheckCircle2 className="w-4 h-4 text-brand-600 flex-shrink-0 mt-0.5" aria-hidden />
+                            <span className="leading-snug">{highlight}</span>
+                          </li>
+                        ))}
+                      </ul>
+
+                      <span
+                        aria-hidden
+                        className={`w-full py-3 rounded-xl border font-semibold text-sm flex items-center justify-center gap-2 transition-colors ${
+                          isOpen(prog.status)
+                            ? "bg-brand-600 border-brand-600 text-white group-hover:bg-brand-700"
+                            : "bg-white border-slate-300 text-slate-900 group-hover:border-brand-600 group-hover:text-brand-700"
+                        }`}
+                      >
+                        {isOpen(prog.status) ? "View Program & Apply" : "View Program & Syllabus"}
+                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                      </span>
+                    </article>
+                  );
+                })}
               </div>
             </div>
-            );
-          })}
-        </div>
-
-      </div>
-    </section>
-    ))}
+          </section>
+        );
+      })}
     </>
   );
 }

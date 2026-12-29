@@ -38,7 +38,7 @@ function ProgramsDirectory() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
   const trackCategories = track?.categories ?? Object.values(TRACKS).flatMap((t) => t.categories);
-  const categories = ["All", ...trackCategories];
+  const categories = ["All", ...trackCategories.filter((c) => ACADEMY_PROGRAMS.some((p) => p.category === c))];
 
   const trackPrograms = ACADEMY_PROGRAMS.filter((p) => trackCategories.includes(p.category));
   const filteredPrograms = selectedCategory === "All"

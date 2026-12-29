@@ -25,9 +25,10 @@ export default function AcademyStats() {
   return (
     <section className="bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-slate-200/80">
+        {/* gap-px over a hairline background draws even dividers in both the 2-col and 4-col layouts */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-slate-200/80 border-x border-slate-200/80">
           {stats.map((stat, i) => (
-            <div key={i} className="px-4 py-10 sm:px-8 text-center lg:text-left">
+            <div key={i} className="bg-white px-4 py-8 sm:py-10 sm:px-8 text-center lg:text-left">
               <p className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
                 {stat.value}
               </p>

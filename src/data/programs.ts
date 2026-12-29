@@ -23,10 +23,12 @@ export interface Program {
   href: string;
   applyUrl: string;
   isPopular?: boolean;
+  /** Not running yet: kept out of every listing. The page itself still opens by direct link. Remove to show again. */
+  hidden?: boolean;
   status: "Cohort 04 Enrollment Open" | "Running" | "Admission Closed" | "Admission Starting Soon" | string;
 }
 
-export const ACADEMY_PROGRAMS: Program[] = [
+const ALL_PROGRAMS: Program[] = [
   {
     id: "bmp",
     slug: "bmp",
@@ -89,10 +91,11 @@ export const ACADEMY_PROGRAMS: Program[] = [
     href: "/programs/drug-discovery",
     applyUrl: "https://forms.gle/5aekYtmDXmLh4ePp7",
     isPopular: true,
-    status: "Running"
+    status: "Admission Closed"
   },
   {
     id: "nocode-ai",
+    hidden: true,
     slug: "nocode-ai",
     title: "No-Code & Agentic AI for Life Sciences",
     shortTitle: "No-Code & Agentic AI",
@@ -124,6 +127,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   },
   {
     id: "agami-ai",
+    hidden: true,
     slug: "agami-ai",
     title: "agami.ai — National AI Literacy Initiative",
     shortTitle: "agami.ai Youth AI",
@@ -187,6 +191,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   },
   {
     id: "ai-research-lab",
+    hidden: true,
     slug: "ai-research-lab",
     title: "Junior AI Research Lab",
     shortTitle: "Junior AI Research Lab",
@@ -219,6 +224,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   },
   {
     id: "ai-fellowship",
+    hidden: true,
     slug: "ai-fellowship",
     title: "Junior AI Fellowship",
     shortTitle: "Junior AI Fellowship",
@@ -251,6 +257,7 @@ export const ACADEMY_PROGRAMS: Program[] = [
   },
   {
     id: "deep-dive-ai-medicine",
+    hidden: true,
     slug: "deep-dive-ai-medicine",
     title: "Junior Deep Dive: AI + Medicine",
     shortTitle: "Deep Dive: AI + Medicine",
@@ -311,5 +318,71 @@ export const ACADEMY_PROGRAMS: Program[] = [
     href: "/programs/medai-scholars",
     applyUrl: "https://forms.gle/aGVqDMiNTgvS7roy5",
     status: "Admission Open"
-  }
+  },
+  {
+    id: "pre-university-computational-biology",
+    slug: "pre-university-computational-biology",
+    title: "Pre-University Computational Biology",
+    shortTitle: "Pre-University Computational Biology",
+    subtitle: "Learn Python and Biopython from zero, read real DNA and protein sequences, then build a group biology project. For Class 9–12 students in Bangladesh.",
+    badge: "Computational Biology for Class 9–12",
+    category: "Bioinformatics",
+    duration: "25 Hours (10 Classes)",
+    format: "Live Small Groups on Zoom",
+    level: "Beginner (No Coding Needed)",
+    audience: "Class 9–12 Students: SSC, HSC, O/A Level, Dakhil & Alim",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Python from zero in Google Colab, with nothing to install",
+      "DNA, RNA and protein analysis with Biopython, taught in Bangla",
+      "Five students to one mentor in every class",
+      "Group biology project, written mentor feedback and a certificate"
+    ],
+    keyTopics: ["Python", "Biopython", "DNA & Proteins", "Sequence Alignment", "NCBI Databases"],
+    href: "/programs/pre-university-computational-biology",
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
+    applyUrl: "/programs/pre-university-computational-biology",
+    status: "Admission Starting Soon"
+  },
+  {
+    id: "bio-ai-scholars",
+    slug: "bio-ai-scholars",
+    title: "Bio-AI Scholars Program",
+    shortTitle: "Bio-AI Scholars",
+    subtitle: "Learn Python, machine learning and deep learning on real biological data, then build a group Bio-AI project. For university students in Bangladesh.",
+    badge: "AI in Biology for University Students",
+    category: "AI Literacy",
+    duration: "25 Hours (10 Classes)",
+    format: "Live Small Groups on Zoom",
+    level: "Beginner (No Coding Needed)",
+    audience: "University Students in Life Sciences, Biotechnology, Pharmacy & Computing",
+    language: "Bangla",
+    accentColor: {
+      primary: "#226091",
+      border: "border-brand-500/30",
+      bg: "bg-brand-500/10",
+      text: "text-brand-600 dark:text-brand-400",
+      gradient: "from-brand-600 to-brand-500",
+    },
+    highlights: [
+      "Python from zero in Google Colab, with nothing to install",
+      "Machine learning on gene expression, sequence and image data",
+      "Five students to one mentor in every class",
+      "Group Bio-AI project, written mentor feedback and a certificate"
+    ],
+    keyTopics: ["Python", "Machine Learning", "Gene Expression", "Protein Sequences", "Deep Learning"],
+    href: "/programs/bio-ai-scholars",
+    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
+    applyUrl: "/programs/bio-ai-scholars",
+    status: "Admission Starting Soon"
+  },
 ];
+
+export const ACADEMY_PROGRAMS = ALL_PROGRAMS.filter((p) => !p.hidden);

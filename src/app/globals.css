@@ -2759,7 +2759,7 @@ body {
   animation: scrollLeft 110s linear infinite;
 }
 
-.mf-scroll-left:hover { animation-play-state: paused; }
+.mf-scroll-left:hover, .mf-scroll-left:focus-within { animation-play-state: paused; }
 
 .mf-scroll-right {
   display: flex;
@@ -2768,7 +2768,13 @@ body {
   animation: scrollRight 100s linear infinite;
 }
 
-.mf-scroll-right:hover { animation-play-state: paused; }
+.mf-scroll-right:hover, .mf-scroll-right:focus-within { animation-play-state: paused; }
+
+/* no auto-scroll for reduced-motion users; rows become manually scrollable instead */
+@media (prefers-reduced-motion: reduce) {
+  .mf-scroll-left, .mf-scroll-right { animation: none; }
+  .mf-scroll-fade { overflow-x: auto; }
+}
 
 .mf-card {
   width: 340px;

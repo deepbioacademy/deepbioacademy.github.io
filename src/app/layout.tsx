@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import FacebookPixel from "@/components/layout/FacebookPixel";
@@ -8,10 +8,11 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
+// Self-hosted: next/font/google breaks under Turbopack since Google Fonts began serving ?kit=…&skey=… URLs
+const montserrat = localFont({
+  src: "./fonts/montserrat-latin-wght-normal.woff2",
   variable: "--font-montserrat",
-  weight: ["400", "600", "700"],
+  weight: "400 700", // same range as before, so heavier text renders as it did
   display: "swap",
 });
 

@@ -70,9 +70,9 @@ export function Hero() {
           {/* Left Column */}
           <div className="lg:col-span-7 space-y-6 text-left">
             <div className="inline-flex flex-wrap items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-100 shadow-xs">
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="flex h-2 w-2 rounded-full bg-rose-500" />
               <span className="text-xs font-bold text-slate-800">
-                3-Month Live Cohort · Enroll Now
+                3-Month Live Cohort · Admission Closed
               </span>
             </div>
 
