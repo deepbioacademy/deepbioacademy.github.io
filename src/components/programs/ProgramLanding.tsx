@@ -103,6 +103,13 @@ export type ProgramLandingContent = {
   };
   /** No-code tools used in the program. The section is hidden when omitted. */
   tools?: { name: string; kicker: string; body: string; href: string }[];
+  /** Where students go after the program. The section is hidden when omitted. */
+  next?: {
+    title: string;
+    lead: string;
+    items: { kicker: string; title: string; body: string; href?: string; linkLabel?: string }[];
+    note?: string;
+  };
   ctaTitle: string;
   ctaBody: string;
 };
@@ -360,6 +367,34 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* Where students go next */}
+      {c.next && (
+        <section className="bg-white py-16">
+          <div className={container}>
+            <h2 className={h2}>{c.next.title}</h2>
+            <p className="mt-5 text-center text-sm text-slate-600">{c.next.lead}</p>
+            <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {c.next.items.map((n) => (
+                <div key={n.title} className="rounded-xl border border-slate-200 p-7">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-brand-600">{n.kicker}</p>
+                  <h3 className="mt-4 text-lg font-extrabold leading-snug">{n.title}</h3>
+                  <p className="mt-3 text-sm text-slate-600 leading-relaxed">{n.body}</p>
+                  {n.href && (
+                    <Link
+                      href={n.href}
+                      className="mt-4 inline-block text-sm font-bold text-brand-600 underline underline-offset-4 hover:text-brand-700"
+                    >
+                      {n.linkLabel ?? "Learn more"} →
+                    </Link>
+                  )}
+                </div>
+              ))}
+            </div>
+            {c.next.note && <p className="mt-8 text-center text-xs text-slate-600">{c.next.note}</p>}
           </div>
         </section>
       )}

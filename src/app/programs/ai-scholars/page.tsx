@@ -91,6 +91,31 @@ const projectSteps = [
   "Present the project to the cohort in the last session.",
 ];
 
+const next = {
+  title: "Where Junior AI Scholars go next",
+  lead: "The program is a starting point. These are three routes it prepares you for.",
+  items: [
+    {
+      kicker: "Compete",
+      title: "Olympiads and science fairs",
+      body: "Enter your group project in a school or national science fair, and use what you learned to prepare for the Bangladesh Artificial Intelligence Olympiad.",
+    },
+    {
+      kicker: "Apply",
+      title: "Applications abroad",
+      body: "Your project, your public GitHub repository and your mentor's written feedback give you real work to describe in an essay or an activities list.",
+    },
+    {
+      kicker: "Keep learning",
+      title: "Your next DeepBio program",
+      body: "Take your Python into biology with Pre-University Computational Biology now, and join the Bio-AI Scholars Program once you start university.",
+      href: "/programs/pre-university-computational-biology",
+      linkLabel: "See Pre-University Computational Biology",
+    },
+  ],
+  note: "Junior AI Scholars is a new program. These are the routes it prepares you for, not results from past cohorts.",
+};
+
 // Same figures as the home page stats (components/home/AcademyStats.tsx).
 const proof = [
   { value: "3K+", body: "mentees and learners trained, from medicine, biotechnology and computer science." },
@@ -161,6 +186,7 @@ export default function AiScholarsProgramPage() {
         phases,
         projectSteps,
         proof,
+        next,
         faqs,
         overline: "Online AI foundations · Class 9–12 · Bangladesh",
         h1: "Junior AI Scholars: learn AI from the ground up",
