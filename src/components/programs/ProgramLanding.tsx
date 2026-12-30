@@ -70,6 +70,8 @@ export type ProgramLandingContent = {
   briefTitle: string;
   summary: { kicker: string; title: string; body: string }[];
   briefAside?: ReactNode;
+  /** Drops the "Looking for something else?" section and the Compare AI programs buttons. */
+  hideOtherPrograms?: boolean;
   outcomesLead: string;
   outcomes: { title: string; body: string }[];
   whoFor: ReactNode[];
@@ -110,8 +112,8 @@ export type ProgramLandingContent = {
     items: { kicker: string; title: string; body: string; href?: string; linkLabel?: string }[];
     note?: string;
   };
-  ctaTitle: string;
-  ctaBody: string;
+  ctaTitle?: string;
+  ctaBody?: string;
 };
 
 // Brand rule: white ground, #226091 (brand-600) as the accent, #e3edf6 (brand-100) as the tint.
@@ -490,7 +492,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
       </section>
 
       {/* Other programs */}
-      <section className="bg-white pb-16">
+      {!c.hideOtherPrograms && <section className="bg-white pb-16">
         <div className={container}>
           <h2 className={h2}>Looking for something else?</h2>
           <div className="mt-10 grid md:grid-cols-2 gap-6">
@@ -517,10 +519,10 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
             </Link>
           </div>
         </div>
-      </section>
+      </section>}
 
       {/* Final CTA: the one full brand-blue band on the page */}
-      <section className="bg-brand-600 text-white py-16 text-center">
+      {c.ctaTitle && <section className="bg-brand-600 text-white py-16 text-center">
         <div className="max-w-xl mx-auto px-4 space-y-6">
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">{c.ctaTitle}</h2>
           <p className="text-sm text-brand-200 leading-relaxed">
@@ -530,12 +532,12 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
             <a {...apply} className={`${btn} bg-white text-brand-600 hover:bg-brand-100 sm:w-56`}>
               Apply now
             </a>
-            <Link href="/programs?track=ai" className={`${btn} border border-white text-white hover:bg-brand-700 sm:w-56`}>
+            {!c.hideOtherPrograms && <Link href="/programs?track=ai" className={`${btn} border border-white text-white hover:bg-brand-700 sm:w-56`}>
               Compare AI programs
-            </Link>
+            </Link>}
           </div>
         </div>
-      </section>
+      </section>}
     </main>
   );
 }

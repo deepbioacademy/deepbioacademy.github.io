@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import ProgramLanding from "@/components/programs/ProgramLanding";
 
 export const metadata: Metadata = {
@@ -191,15 +190,7 @@ export default function AiScholarsProgramPage() {
           </>
         ),
         briefTitle: "Junior AI Scholars in brief",
-        briefAside: (
-          <>
-            More interested in biology than in AI? Look at{" "}
-            <Link href="/programs/pre-university-computational-biology" className="font-bold text-brand-600 underline underline-offset-2">
-              Pre-University Computational Biology
-            </Link>{" "}
-            instead.
-          </>
-        ),
+        hideOtherPrograms: true,
         outcomesLead: "Four things to show your teachers, enter in a science fair or attach to an application.",
         curriculumTitle: "Sixteen sessions, from first Python cell to a working AI project",
         projectTitle: "How the group project works",
@@ -211,8 +202,6 @@ export default function AiScholarsProgramPage() {
         certificateBody: "Students who attend the classes and complete the group project receive a DeepBio Academy Certificate of Completion. Schools and admissions offices can confirm it online.",
         certificateValue: "32",
         certificateLabel: "Certified hours",
-        ctaTitle: "Ready to start learning AI?",
-        ctaBody: "We review applications as they arrive, and each cohort is kept small so every student gets a mentor's attention.",
       }}
     />
   );
