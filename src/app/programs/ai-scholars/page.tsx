@@ -93,7 +93,7 @@ const projectSteps = [
 
 const next = {
   title: "Where Junior AI Scholars go next",
-  lead: "The program is a starting point. These are three routes it prepares you for.",
+  lead: "The program is a starting point. These are two routes it prepares you for.",
   items: [
     {
       kicker: "Compete",
@@ -104,13 +104,6 @@ const next = {
       kicker: "Apply",
       title: "Applications abroad",
       body: "Your project, your public GitHub repository and your mentor's written feedback give you real work to describe in an essay or an activities list.",
-    },
-    {
-      kicker: "Keep learning",
-      title: "Your next DeepBio program",
-      body: "Take your Python into biology with Pre-University Computational Biology now, and join the Bio-AI Scholars Program once you start university.",
-      href: "/programs/pre-university-computational-biology",
-      linkLabel: "See Pre-University Computational Biology",
     },
   ],
   note: "Junior AI Scholars is a new program. These are the routes it prepares you for, not results from past cohorts.",

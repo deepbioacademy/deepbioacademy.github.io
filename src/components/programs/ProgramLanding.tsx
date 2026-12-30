@@ -377,7 +377,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
           <div className={container}>
             <h2 className={h2}>{c.next.title}</h2>
             <p className="mt-5 text-center text-sm text-slate-600">{c.next.lead}</p>
-            <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className={`mt-10 grid sm:grid-cols-2 gap-4 ${c.next.items.length > 2 ? "lg:grid-cols-3" : ""}`}>
               {c.next.items.map((n) => (
                 <div key={n.title} className="rounded-xl border border-slate-200 p-7">
                   <p className="text-[11px] font-bold uppercase tracking-wider text-brand-600">{n.kicker}</p>
