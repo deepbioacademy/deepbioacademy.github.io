@@ -185,9 +185,8 @@ const ALL_PROGRAMS: Program[] = [
     ],
     keyTopics: ["Python", "Machine Learning", "Neural Networks", "Image Classification", "Responsible AI"],
     href: "/programs/ai-scholars",
-    // no application form yet: paste the Google Form URL here and every Apply button for this program opens it
-    applyUrl: "/programs/ai-scholars",
-    status: "Admission Starting Soon"
+    applyUrl: "https://forms.gle/gYvbWpnwQcvUVmcE8",
+    status: "Admission Open"
   },
   {
     id: "ai-research-lab",
