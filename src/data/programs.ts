@@ -165,7 +165,7 @@ const ALL_PROGRAMS: Program[] = [
     subtitle: "Learn Python, machine learning and deep learning from zero, then build a group AI project. For Class 9–12 students in Bangladesh.",
     badge: "AI Foundations for Class 9–12",
     category: "AI Literacy",
-    duration: "25 Hours (10 Classes)",
+    duration: "32 Hours (16 Classes)",
     format: "Live Small Groups on Zoom",
     level: "Beginner (No Coding Needed)",
     audience: "Class 9–12 Students: SSC, HSC, O/A Level, Dakhil & Alim",

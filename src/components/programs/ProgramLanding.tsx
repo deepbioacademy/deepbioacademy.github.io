@@ -454,7 +454,7 @@ export default function ProgramLanding({ c }: { c: ProgramLandingContent }) {
                 <strong>Program fee:</strong> {c.fee ?? "To be announced"}
               </p>
               <p className="mt-3 text-sm text-slate-700 leading-relaxed">
-                Accepted students receive payment instructions by email.
+                Accepted students receive payment instructions and a weekly calendar by email.
               </p>
             </div>
             <div className="rounded-xl border border-slate-200 p-7">

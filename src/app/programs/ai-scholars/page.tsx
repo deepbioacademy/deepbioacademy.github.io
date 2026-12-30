@@ -5,14 +5,14 @@ import ProgramLanding from "@/components/programs/ProgramLanding";
 export const metadata: Metadata = {
   title: "Junior AI Scholars | Online AI Program for Class 9–12 Students in Bangladesh",
   description:
-    "A beginner AI program for school and college students in Bangladesh. Learn Python, machine learning and deep learning in Bangla, then build a group AI project. 25 hours of live classes, fully online.",
+    "A beginner AI program for school and college students in Bangladesh. Learn Python, machine learning and deep learning in Bangla, then build a group AI project. 32 hours of live classes, fully online.",
 };
 
 const pills = ["Class 9–12", "No coding needed", "Live on Zoom", "Taught in Bangla"];
 
 const glance = [
-  { value: "10", label: "Live classes", sub: "2.5 hours each, on Zoom" },
-  { value: "25", label: "Hours with mentors", sub: "Ten Fridays, or two weeks in the vacation" },
+  { value: "16", label: "Live classes", sub: "2 hours each, on Zoom" },
+  { value: "32", label: "Hours with mentors", sub: "Two classes a week for eight weeks" },
   { value: "5:1", label: "Students per mentor", sub: "Small groups in every class" },
 ];
 
@@ -23,7 +23,7 @@ const summary = [
     body: "Students in Class 9–12: SSC, HSC, O and A Level, Dakhil and Alim. No coding needed.",
   },
   { kicker: "Format", title: "Small groups", body: "Five students to one mentor, live on Zoom." },
-  { kicker: "Time", title: "25 hours", body: "Ten Fridays, or a two-week vacation intensive." },
+  { kicker: "Time", title: "32 hours", body: "Two classes a week for eight weeks." },
   { kicker: "You finish with", title: "A group AI project", body: "Plus written mentor feedback and a certificate." },
 ];
 
@@ -54,31 +54,30 @@ const whoFor = [
 ];
 
 const howItRuns = [
-  <><strong>Live on Zoom</strong>, 25 hours in total</>,
-  <><strong>Friday track</strong>: one 2.5-hour class every Friday for 10 weeks</>,
-  <><strong>Vacation intensive</strong>: weekday classes over 2 weeks, timed for the break after SSC and HSC exams</>,
+  <><strong>Live on Zoom</strong>, 32 hours in total</>,
+  <><strong>Two 2-hour classes a week</strong> for 8 weeks, 16 classes in all</>,
   <><strong>Taught in Bangla</strong>, with code and slides in English</>,
   <><strong>Recordings after every class</strong>, so a power cut or a dropped connection does not set you back</>,
 ];
 
 const phases = [
   {
-    sessions: "Sessions 1–2",
+    sessions: "Sessions 1–6",
     title: "Python from zero",
     body: "Write Python in Google Colab, explore real datasets and train your first model.",
   },
   {
-    sessions: "Sessions 3–5",
+    sessions: "Sessions 7–10",
     title: "Machine learning",
     body: "Predict numbers and categories, test whether a model is any good, and see how neural networks learn.",
   },
   {
-    sessions: "Sessions 6–8",
+    sessions: "Sessions 11–13",
     title: "Deep learning",
     body: "Train and tune neural networks, build an image classifier and begin your group project.",
   },
   {
-    sessions: "Sessions 9–10",
+    sessions: "Sessions 14–16",
     title: "Finish and present",
     body: "Discuss the responsible use of AI, complete the project and present it to the cohort.",
   },
@@ -123,7 +122,7 @@ const faqs = [
   },
   {
     q: "I have never written code. Can I keep up?",
-    a: "Yes. The first two sessions teach Python from zero, and each mentor works with only five students, so you can ask questions as you go.",
+    a: "Yes. The first six sessions teach Python from zero, and each mentor works with only five students, so you can ask questions as you go.",
   },
   {
     q: "How much maths do I need?",
@@ -131,11 +130,11 @@ const faqs = [
   },
   {
     q: "When are the classes?",
-    a: "You pick one of two tracks. The Friday track is one 2.5-hour class every Friday for 10 weeks. The vacation intensive covers the same 25 hours in weekday classes over 2 weeks.",
+    a: "Two 2-hour classes a week for 8 weeks, so 16 classes and 32 hours in total. Accepted students receive the weekly calendar by email.",
   },
   {
     q: "Will it clash with school, coaching or exams?",
-    a: "The Friday track takes one class a week plus some practice in between. If you have a board exam coming, choose the vacation intensive after it.",
+    a: "The program takes two 2-hour classes a week plus some practice in between. If you have a board exam coming, apply for a later cohort.",
   },
   {
     q: "What if my internet or electricity goes out during class?",
@@ -170,6 +169,8 @@ export default function AiScholarsProgramPage() {
           <><strong>No programming experience needed.</strong> Class 9 maths is enough.</>,
           <>A <strong>laptop or desktop</strong> with an internet connection.</>,
         ],
+        fee: "BDT 4,080, including payment charges",
+        deadline: "apply by 15 January 2027.",
         pills,
         glance,
         summary,
@@ -183,7 +184,7 @@ export default function AiScholarsProgramPage() {
         faqs,
         overline: "Online AI foundations · Class 9–12 · Bangladesh",
         h1: "Junior AI Scholars: learn AI from the ground up",
-        lead: "A beginner program for school and college students in Bangladesh. Learn Python, machine learning and deep learning in Bangla, then build a group AI project with your classmates. 25 hours of live classes, fully online.",
+        lead: "A beginner program for school and college students in Bangladesh. Learn Python, machine learning and deep learning in Bangla, then build a group AI project with your classmates. 32 hours of live classes, fully online.",
         glanceNote: (
           <>
             You finish with a <strong>group AI project</strong>, written mentor feedback and a certificate.
@@ -200,15 +201,15 @@ export default function AiScholarsProgramPage() {
           </>
         ),
         outcomesLead: "Four things to show your teachers, enter in a science fair or attach to an application.",
-        curriculumTitle: "Ten sessions, from first Python cell to a working AI project",
+        curriculumTitle: "Sixteen sessions, from first Python cell to a working AI project",
         projectTitle: "How the group project works",
         projectBody: [
-          "From the sixth session you work in a team of 3–4 on a problem your team chooses, using the methods from class.",
+          "From the eleventh session you work in a team of 3–4 on a problem your team chooses, using the methods from class.",
           "Pick something close to home. A team could teach a model to read handwritten Bangla digits, spot rice leaf disease in a phone photo, or forecast dengue cases from past years' figures.",
         ],
         proofTitle: "The academy behind Junior AI Scholars",
         certificateBody: "Students who attend the classes and complete the group project receive a DeepBio Academy Certificate of Completion. Schools and admissions offices can confirm it online.",
-        certificateValue: "25",
+        certificateValue: "32",
         certificateLabel: "Certified hours",
         ctaTitle: "Ready to start learning AI?",
         ctaBody: "We review applications as they arrive, and each cohort is kept small so every student gets a mentor's attention.",
