@@ -12,7 +12,7 @@ const pills = ["Class 9–12", "No coding needed", "Live on Zoom", "Taught in Ba
 const glance = [
   { value: "16", label: "Live classes", sub: "2 hours each, on Zoom" },
   { value: "32", label: "Hours with mentors", sub: "Two classes a week for eight weeks" },
-  { value: "5:1", label: "Students per mentor", sub: "Small groups in every class" },
+  { value: "10:1", label: "Students per mentor", sub: "Small groups in every class" },
 ];
 
 const summary = [
@@ -21,7 +21,7 @@ const summary = [
     title: "Beginners",
     body: "Students in Class 9–12: SSC, HSC, O and A Level, Dakhil and Alim. No coding needed.",
   },
-  { kicker: "Format", title: "Small groups", body: "Five students to one mentor, live on Zoom." },
+  { kicker: "Format", title: "Small groups", body: "Ten students to one mentor, live on Zoom." },
   { kicker: "Time", title: "32 hours", body: "Two classes a week for eight weeks." },
   { kicker: "You finish with", title: "A group AI project", body: "Plus written mentor feedback and a certificate." },
 ];
@@ -121,7 +121,7 @@ const faqs = [
   },
   {
     q: "I have never written code. Can I keep up?",
-    a: "Yes. The first six sessions teach Python from zero, and each mentor works with only five students, so you can ask questions as you go.",
+    a: "Yes. The first six sessions teach Python from zero, and each mentor works with a group of ten students, so you can ask questions as you go.",
   },
   {
     q: "How much maths do I need?",

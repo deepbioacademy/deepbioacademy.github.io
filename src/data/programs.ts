@@ -180,7 +180,7 @@ const ALL_PROGRAMS: Program[] = [
     highlights: [
       "Python from zero in Google Colab, with nothing to install",
       "Machine learning and deep learning taught in Bangla",
-      "Five students to one mentor in every class",
+      "Ten students to one mentor in every class",
       "Group AI project, written mentor feedback and a certificate"
     ],
     keyTopics: ["Python", "Machine Learning", "Neural Networks", "Image Classification", "Responsible AI"],
